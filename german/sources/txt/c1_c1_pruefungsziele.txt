@@ -1,0 +1,2237 @@
+GOETHE-ZERTIFIKAT C1
+
+            PRÜFUNGSZIELE
+        TESTBESCHREIBUNG
+         A1   A2   B1    B2     C1     C2
+
+                        Stand: Februar 2008
+Quellen
+ALTE (Hrsg.) (1994): The ALTE Code of Practice. ALTE Document 3.
+Cambridge: University of Cambridge Local Examinations Syndicate (auch im Internet unter www.alte.org).
+ALTE/Council of Europe (Hrsg.) (1996): Gemeinsame europäische Rahmenrichtlinien für den Fremdsprachenunterricht.
+Praktische Anleitung für Prüfer. CC-LANG (96) 10. Strasbourg: Council of Europe.
+Bachman, L.F., Palmer, A.S. (1996): Language Testing in Practice. Oxford: Oxford University Press.
+Council of Europe (Hrsg.) (2003): Relating Language Examinations to the Common European Framework of
+Reference for Languages: Learning, Teaching, Assessment. DGIV/EDU/LANG 5. Strasbourg: Council of Europe.
+Council of Europe (Hrsg.) (2005): Relating Language Examinations to the Common European Framework of
+Reference for Languages: Learning, Teaching, Assessment. Reading and Listening Items and Tasks: Pilot Samples
+illustrating the common reference levels in English, French, German, Italian and Spanish. CD-ROM.
+Strasbourg: Council of Europe.
+Europarat (Hrsg.) (2001): Gemeinsamer europäischer Referenzrahmen für Sprachen: lernen, lehren, beurteilen.
+Berlin: Langenscheidt.
+Glaboniat, M. et al. (2005): Profile deutsch. A1 – C2 (Version 2.0). Berlin: Langenscheidt.
+Goethe-Institut (Hrsg.) (2006): Goethe-Zertifikat B2. Modellsatz. München.
+Goethe-Institut (Hrsg.) (2006): Goethe-Zertifikat C1. Modellsatz. München.
+Milanovic, M. (Hrsg.) (1998) Multilingual glossary of language testing terms. Cambridge, Cambridge University Press.
+North, B. (2007) The CEFR Levels: Key Points and Key Problems. Präsentation ALTE Konferenz Sèvres.
+Weitere Informationen über
+– ALTE: www.alte.org
+– Gemeinsamer europäischer Referenzrahmen: www.coe.int/portfolio
+
+
+
+
+Impressum
+
+© Goethe-Institut
+
+1. Auflage 2007
+2., überarbeitete Auflage Januar 2008
+3., überarbeitete Auflage Februar 2008
+
+Herausgeber: Goethe-Institut Zentrale, Bereich 311
+Postfach 19 04 19 · D-80604 München
+
+Autorin Handbuch: Dr. Sibylle Bolton,
+Konzeption Handbuch: Dr. Michaela Perlmann-Balme
+Verantwortlich Modellsatz: Albert Daniels
+Überarbeitungen: Prof. Dr. Evelyn Frey
+Berater: Prof. Dr. Jürgen Quetz, Johann Wolfgang Goethe-Universität Frankfurt
+Prof. Dr. Rüdiger Grotjahn, Ruhr Universität Bochum
+Redaktion: Michaela Stoffers
+
+Gestaltung: Felix Brandl Graphik-Design | München
+Druck: Color-Offset GmbH, München
+Inhalt
+
+
+Vorwort                                                             2
+
+1        Das Goethe-Institut als Prüfungsinstitution                3
+1.1      Mitglied der Association of Language Testers in Europe     3
+1.2      Mitarbeit beim Europarat                                   3
+1.3      Internationale Qualitätsstandards bei Sprachprüfungen      3
+1.4      Prüfungen des Goethe-Instituts im europäischen Vergleich   7
+
+2        Das Goethe-Zertifikat C1 im Überblick                      8
+2.1      Prüfungsteile und Dauer                                    9
+2.2      Prüfungsergebnisse und Zeugnis                             9
+2.3      Prüfungsorte und -termine                                  9
+
+3        Niveausbestimmung in Bezug auf den
+         Gemeinsamen europäischen Referenzrahmen                    10
+3.1      Qualitatives Verfahren                                     10
+3.2      Quantitatives Verfahren                                    13
+
+4        Prüfungsinhalte                                            14
+4.1      Kommunikationsfähigkeit                                    14
+4.2      Fertigkeiten                                               16
+4.2.1    Rezeption: Strategien des Lese- und Hörverstehens          17
+4.2.2    Produktion: Schreiben und Sprechen                         17
+4.2.3    Interaktion: Sprechen                                      18
+4.3      Prüfungsthemen                                             18
+4.4      Wortschatz und Grammatik                                   20
+4.5      Sprachliches Können im Vergleich zum
+         Zertifikat Deutsch und dem Niveau B2                       20
+
+5        Prüfungsziele und -formen                                  21
+5.1      Leseverstehen                                              21
+5.2      Hörverstehen                                               24
+5.3      Schriftlicher Ausdruck                                     26
+5.4      Mündlicher Ausdruck                                        28
+
+6        Modellsatz                                                 31
+
+
+
+
+                        Goethe-Zertifikat C1 Handbuch   061210           Seite 1
+                                                                                    GOETHE-ZERTIFIKAT   C1
+                                                                                                  Prüfungsziele
+
+
+
+
+          Vorwort
+
+          Die vorliegende Broschüre wendet sich an Lehrende und Institutionen,
+          die Unterricht in Deutsch als Fremdsprache anbieten und Teilnehmende
+          auf das Goethe-Zertifikat C1 vorbereiten wollen.
+
+          Kapitel 1 der Broschüre gibt einen Einblick in den Prozess der
+          Entwicklung, Erstellung und Durchführung zentraler Prüfungen des
+          Goethe-Instituts und zeigt diese im europäischen Vergleich.
+
+          Kapitel 2 erläutert alle wichtigen Teilnahmevoraussetzungen, wie z.B.
+          Alter und sprachliches Niveau und gibt Informationen zu Prüfungsorten
+          und -terminen.
+
+          Kapitel 3 beschreibt die Verfahren, die angewendet wurden, um die
+          Prüfung auf den Gemeinsamen europäischen Referenzrahmen für
+          Sprachen zu positionieren.
+
+          Kapitel 4 erläutert das sog. Konstrukt, d.h., die konzeptionellen Grundlagen
+          der Prüfung, wie z.B. die Prüfungsinhalte und -themen und das vorausgesetzte
+          sprachliche Können.
+
+          Kapitel 5 schließlich legt dar, welche Ziele den Aufgaben des
+          Goethe-Zertifikats C1 zugrunde liegen und welche Formen den Teilnehmenden
+          in der Prüfung begegnen werden.
+
+          Kapitel 6 enthält einen Prüfungssatz mit Lösungsschlüssel und Transkription
+          der Hörtexte. Dieser Modelltest steht auch im Internet zur Verfügung unter
+          www.goethe.de/lrn/prj/pba/gc1/mat/deindex.htm.
+
+
+
+          München, im Mai 2007
+
+          Sibylle Bolton
+          Albert Daniels
+          Michaela Perlmann-Balme
+
+
+
+
+Seite 2                                         Goethe-Zertifikat C1 Handbuch   061210
+Handbuch
+Testbeschreibung
+
+
+
+
+           1   Das Goethe-Institut als Prüfungsinstitution
+
+           Das Goethe-Institut widmet sich im Auftrag der Bundesrepublik der Pflege der deutschen
+           Sprache im Ausland sowie der internationalen kulturellen Zusammenarbeit. Im Rahmen
+           dieses satzungsgemäßen Auftrags führt das Goethe-Institut seit seiner Gründung im Jahre
+           1951 nicht nur Sprachkurse, sondern seit 1962 auch Sprachprüfungen durch.
+           Heute umfasst das Prüfungsportfolio 16 Prüfungen für verschiedene Zielgruppen.
+           Im Jahre 2006 haben knapp 100.000 Teilnehmende in mehr als 80 Ländern Prüfungen
+           des Goethe-Instituts abgelegt.
+
+           1.1 Mitglied der Association of Language Testers in Europe
+           Das Goethe-Institut ist Gründungsmitglied der ALTE (Association of Language Testers in
+           Europe). Dieser Verband der europäischen Sprachtestanbieter besteht seit 1990 und hat
+           derzeit 31 Mitglieder, die Tests in 26 europäischen Sprachen erstellen und durchführen.
+
+           Die ALTE hat sich folgende Ziele gesetzt:
+              die Vereinheitlichung von Niveaustufen zur Förderung der internationalen
+              Anerkennung von Sprachzertifikaten in Europa,
+              die Vereinheitlichung von Qualitätskriterien für alle Phasen der Prüfungserstellung
+              und -abwicklung, d. h. Testkonstruktion, Prüfungsdurchführung, Bewertung,
+              Zertifizierung, Auswertung und Datenspeicherung,
+              die Zusammenarbeit in gemeinsamen Projekten sowie den Austausch von Erfahrungen
+              und Fachwissen.
+
+           1.2 Mitarbeit beim Europarat
+           Die ALTE wurde 2003 als Nichtregierungsorganisation (NGO) in den Europarat aufgenom-
+           men und berät diesen laufend in Fragen der Leistungsmessung und Zertifizierung. 2006 hat
+           ALTE als NGO den Status als beratende Institution bei den Vereinten Nationen erhalten.
+
+           Im Auftrag des Europarats hinterlegen die Mitglieder der ALTE, darunter auch das Goethe-
+           Institut, illustrative Beispiele zu den Niveau-Stufen des Referenzrahmens für die Sprachen
+           Englisch, Deutsch, Französisch, Italienisch und Spanisch. Diese illustrativen Beispiele
+           verdeutlichen, welche sprachlichen Leistungen auf den sechs Stufen des Gemeinsamen
+           europäischen Referenzrahmens für Sprachen zu erwarten sind.
+
+           Das Goethe-Institut stellte Beispielmaterialien zum Lese- und Hörverstehen sowie zum
+           Sprechen und Schreiben bereit. Die CD mit Beispielen zum Lese- und Hörverstehen ist
+           beim Europarat erhältlich. Die Beispielmaterialien zum Schreiben finden sich auf der
+           Website des Europarats www.coe.int/portfolio unter Material illustrating the CEFR levels
+           und die Beispielmaterialien zum Sprechen werden demnächst als DVD vom Europarat
+           herausgegeben.
+
+           Diese Materialien zu den vier Fertigkeiten enthalten auch Beispiele für die Niveaustufe C1
+           und verdeutlichen damit die Anforderungen, die im Goethe-Zertifikat C1 gestellt werden.
+
+           1.3 Internationale Qualitätsstandards bei Sprachprüfungen
+           Jedes Mitglied unterzeichnete den ALTE Code of Practice (ALTE 1994) und verpflichtete
+           sich mit seiner Unterschrift, diese Richtlinien zur Qualitätssicherung einzuhalten.
+           Das bedeutet, dass alle Mitglieder bei der Prüfungserstellung und -durchführung die
+           folgenden 17 Mindeststandards einhalten müssen:
+
+
+
+                                   Goethe-Zertifikat C1 Handbuch   061210                               Seite 3
+                                                                                                                  GOETHE-ZERTIFIKAT                 C1
+                                                                                                                                              Prüfungsziele
+
+
+                              Minimalstandards zur Sicherstellung von Qualität in Prüfungen der ALTE
+
+              Prüfungsentwicklung
+
+          1. Stellen Sie sicher, dass Ihre Prüfung sich auf ein theoretisches 4. Stellen Sie sicher, dass die verschiedenen Testsätze einer
+             Konstrukt bezieht, z.B. auf ein Modell der kommunikativen           Prüfung, die an unterschiedlichen Terminen durchgeführt
+             Kompetenz.                                                          werden, vergleichbar sind. Dies betrifft sowohl den
+          2. Beschreiben Sie die Ziele der Prüfung sowie die                     Prüfungsinhalt und die Durchführung als auch die Noten-
+             Verwendungssituationen und die Adressaten, für die die              gebung, die Festsetzung der Bestehensgrenze und die
+             Prüfung geeignet ist.                                               statistischen Werte der Aufgaben.
+          3. Definieren Sie die Anforderungen, die Sie an die Auswahl         5. Wenn Ihre Prüfung sich auf ein externes Referenzsystem
+             und das Training von Testkonstrukteuren stellen. Beziehen           bezieht (z.B. den Gemeinsamen europäischen Referenz-
+             Sie das Urteil von Experten in Form von Gutachten sowohl            rahmen), stellen Sie sicher, dass Sie diesen Bezug durch ein
+             in die Prüfungsentwicklung als auch in die Revision ein.            angemessenes methodisches Vorgehen nachweisen.
+
+              Durchführung und Logistik
+
+          6. Stellen Sie sicher, dass alle Prüfungszentren, die Ihre         8. Stellen Sie sicher, dass Ihre Organisation der Prüfungsdurch-
+             Prüfung durchführen, anhand von klaren und transparenten            führung eine angemessene Unterstützung der Kunden
+             Kriterien ausgewählt werden und dass ihnen die Prüfungs-            vorsieht (z.B. Telefon-Hotline, Internet-Service).
+             ordnung bekannt ist.                                            9. Gewährleisten Sie die Sicherheit und Vertraulichkeit der
+          7. Stellen Sie sicher, dass die Prüfungsunterlagen in einwand-         Prüfungsergebnisse und Zeugnisse sowie aller damit verbun-
+             freier Form und auf sicherem Postweg an die lizenzierten            denen Daten. Stellen Sie sicher, dass Sie die gültigen Daten-
+             Prüfungszentren verschickt werden, dass die Organisation            schutzbestimmungen einhalten und dass Sie die Kandidaten
+             der Prüfungsdurchführung einen sicheren und nachvollzieh-           über ihre Rechte – auch hinsichtlich Einsicht ihrer Prüfungs-
+             baren Umgang mit allen Prüfungsunterlagen erlaubt, und              unterlagen – informieren.
+             dass die Vertraulichkeit aller Daten und Unterlagen             10. Stellen Sie sicher, dass Sie bei der Durchführung Ihrer
+             garantiert ist.                                                     Prüfungen Vorkehrungen treffen für Kandidaten mit
+                                                                                 Behinderungen.
+
+              Bewertung und Benotung
+
+          11. Stellen Sie sicher, dass die Bewertung der Leistungen der          wie die Zuverlässigkeit der Bewertung hergestellt wird
+              Kandidaten so korrekt und zuverlässig ist, wie die Art der         und wie Informationen über die Qualität der Prüfer/
+              Prüfung es erforderlich macht.                                     Bewerter zum schriftlichen und mündlichen Ausdruck
+          12. Stellen Sie sicher, dass Sie einen Nachweis darüber                erfasst und analysiert werden.
+              erbringen können, wie die Bewertung durchgeführt wird,
+
+              Analyse der Ergebnisse
+
+          13. Führen Sie Erprobungen mit einer repräsentativen und           14. Stellen Sie sicher, dass die Erprobungsdaten für die statisti-
+              angemessenen Population durch, um Daten zur Prüfung                schen Analysen (z.B. um die Schwierigkeit und die Trenn-
+              zu erhalten und zu analysieren. Weisen Sie nach, dass die          schärfe der einzelnen Items und die Reliabilität sowie den
+              Ergebnisse der Teilnehmer eine Folge ihrer Leistungsfähig-         Messfehler der gesamten Prüfung zu ermitteln) mithilfe von
+              keit sind und nicht durch andere Faktoren verursacht               repräsentativen und angemessenen Populationen gewonnen
+              werden, wie z.B. Muttersprache, Herkunftsland,                     werden.
+              Geschlecht, Alter und ethnische Zugehörigkeit.
+
+              Kommunikation mit Beteiligten
+
+          15. Stellen Sie sicher, dass Sie den Kandidaten und den                den Nachweis, den die Prüfung erbringt, und über die
+              Prüfungszentren die Prüfungsergebnisse schnell und auf             Reliabilität der Prüfung.
+              klare Weise mitteilen.                                         17. Stellen Sie Ihren Kunden klare Informationen zur
+          16. Informieren Sie Ihre Kunden (Testzentren, Kandidaten) über         Verfügung, die es ihnen ermöglichen, die Ergebnisse zu
+              den angemessenen Einsatz der Prüfung, die Prüfungsziele,           interpretieren und den Leistungsnachweis angemessen zu
+                                                                                 verwenden.
+
+
+
+Seite 4                                                                       Goethe-Zertifikat C1 Handbuch   061210
+Handbuch
+Testbeschreibung
+
+
+
+
+           Das Goethe-Institut wendet die Qualitätsstandards der ALTE in folgender Weise an:
+
+           Der Testentwicklungsbereich in der Zentrale des Goethe-Instituts ist verantwortlich für die   Auswahl von
+           Auswahl der Testmaterialien. Diese werden aus einer breiten Auswahl von relevanten            Prüfungsmaterialien
+           Quellen entnommen. Dazu zählen Bücher, Zeitungen, Zeitschriften, Broschüren und Radio-
+           sendungen. Für die Auswahl der Materialien erhalten die Testautorinnen und -autoren
+           detaillierte Vorgaben, die folgende Aspekte umfassen:
+
+              zu prüfende Fertigkeiten
+              sprachliche Komplexität
+              Themen
+              kulturspezifische Besonderheiten
+
+           Diese Aufgabe wird von ausgebildeten Testautorinnen und -autoren ausgeführt. Dabei            Erstellen von
+           handelt es sich um Personen mit Lehrerfahrung in Kursen auf der Niveaustufe C1.               Prüfungsaufgaben
+           Sie erarbeiten Aufgaben für die einzelnen Subtests und legen diese Entwürfe einer Test-
+           redaktion vor. Die Testredaktion wird von einer Referentin/einem Referenten der Zentrale
+           geleitet.
+
+           Erprobungen und statistische Analysen sichern die Stabilität und Konsistenz der Prüfungen.    Erprobung von
+           Die Testentwürfe werden unter Prüfungsbedingungen in Klassen an Goethe-Instituten             Prüfungsmaterialien
+           weltweit und an Volkshochschulen in Deutschland erprobt. Jede Erprobung wird mit circa
+           200 Teilnehmenden durchgeführt. Die Ergebnisse dieser Erprobungen werden analysiert
+           und ausgewertet. Als Ergebnis der Auswertung werden einzelne unbefriedigende Aufgaben
+           modifiziert oder, falls erforderlich, verworfen und ersetzt.
+
+           Die schriftlichen Prüfungsarbeiten werden lokal, d.h. am jeweiligen Prüfungszentrum auf       Korrektur und
+           der Grundlage einheitlicher Kriterien von jeweils zwei Korrektoren/Korrektorinnen unab-       Bewertung
+           hängig voneinander bewertet. Auch die Leistung in der mündlichen Prüfung wird von zwei
+           Prüfenden unabhängig voneinander bewertet.
+
+           Die Bewertenden sowie die Prüfenden werden in Schulungsseminaren aus- und fort-               Ausbildung der
+           gebildet. Solche Trainingsseminare finden entweder in der Zentrale des Goethe-Instituts       Prüfenden
+           oder dezentral an Goethe-Instituten und bei Prüfungslizenznehmern statt.
+
+           Bei Bestehen der Prüfung werden die Prüfungsergebnisse in Form von Punkten, Noten und         Prüfungsergebnisse
+           Prädikaten (sehr gut, gut, befriedigend, ausreichend) ausgewiesen. Erfolgreiche Teilneh-
+           mende erhalten nach der Prüfung eine Zeugnisurkunde.
+
+           Um zu garantieren, dass die Prüfungen weltweit einheitlich durchgeführt und bewertet          Kontrolle und
+           werden, führt die Zentrale des Goethe-Instituts Standardkontrollen bei den Prüfungszen-       Sicherheit
+           tren durch. Die Fachaufsicht über alle Goethe-Institute und Prüfungslizenznehmer im In-
+           land liegt bei Bereich 412, im Ausland bei Bereich 311 der Zentrale.
+
+           Die Geheimhaltung der Prüfungsmaterialien und der Datenschutz bei der Prüfungsdurch-          Geheimhaltung
+           führung werden an jedem Prüfungszentrum von der/dem mit der Durchführung von                  Datenschutz
+           Prüfungen betrauten Mitarbeiterin/Mitarbeiter garantiert.
+
+
+
+
+                                  Goethe-Zertifikat C1 Handbuch   061210                                                  Seite 5
+                                                                                                       GOETHE-ZERTIFIKAT        C1
+                                                                                                                          Prüfungsziele
+
+
+
+
+                           Arbeitsschritte der Prüfungserstellung
+                           Die Prüfungen des Goethe-Instituts werden zentral entwickelt. Die Prüfungserstellung folgt
+                           einem festgelegten Ablauf an Arbeitsschritten:
+
+
+
+
+                                                 Auftrag zur Erstellung
+                                                 der Prüfungsaufgaben
+
+                       A                                                                                    B
+                                                Bearbeitung / Redaktion
+                                                 der Prüfungsaufgaben
+
+          Erprobungsfassung von                                                                Erprobungsfassung von
+           offenen / produktiven                                                             geschlossenen / rezeptiven
+                 Aufgaben                                                                            Aufgaben
+                                                        Revision
+                                                      der Entwürfe
+           Erprobung in Kursen                                                                    Erprobung in Kursen
+
+                Bewertung                            Aussortieren                                  Statistische Analyse
+          der Kandidatenbeispiele                 ungeeigneter Items                              der Prüfungsaufgaben
+
+
+                                                    Einstellen in die
+                                                      Materialbank
+
+
+
+                                                   Zusammenstellen
+                                                  des Prüfungssatzes
+
+
+
+
+                           Eine Arbeitsgruppe innerhalb der ALTE, die Working Group on the Code of Practice, der
+                           auch das Goethe-Institut angehört, entwickelte ein Monitoring-System, das die Einhaltung
+                           der Mindeststandards bei allen Mitgliedern überwacht.
+
+
+
+
+Seite 6                                                           Goethe-Zertifikat C1 Handbuch    061210
+Handbuch
+Testbeschreibung
+
+
+
+
+                            1.4 Prüfungen des Goethe-Instituts im europäischen Vergleich
+                            Im Rahmen eines Forschungsprojekts unter der Leitung von Cambridge ESOL (English for Speakers
+                            of other Languages), positionierten die ALTE-Mitglieder durch detaillierte Analysen ihre Prüfungen
+                            zunächst auf die Stufen der ALTE und später auf die sechs Stufen des Gemeinsamen europäischen
+                            Referenzrahmens (siehe Quellen).
+
+
+                              ALTE Breakthrough          ALTE Stufe 1            ALTE Stufe 2      ALTE Stufe 3      ALTE Stufe 4      ALTE Stufe 5
+
+
+                                  A1                       A2                     B1                 B2                C1                C2
+            Deutsch          Start                  Start                  Zertifikat           Goethe-           Goethe-           Zentrale
+                             Deutsch 1              Deutsch 2              Deutsch              Zertifikat B2     Zertifikat C1     Oberstufen-
+                                                                                                                                    prüfung,
+                                                                                                                                    Kleines
+                                                                                                                                    Deutsches
+                                                                                                                                    Sprachdiplom
+
+            Englisch                                Key English            Preliminary          First             Certificate in    Certificate of
+                                                    Test (KET)             English Test         Certificate in    Advanced          Proficiency in
+                                                                           (PET)                English (FCE)     English (CAE)     English (PCE)
+
+            Französisch      Diplôme                Diplôme                Diplôme              Diplôme           Diplôme           Diplôme
+                             d’Etudes               d’Etudes               d’Etudes             d’Etudes          Approfondi        Approfondi
+                             en Langue              en Langue              en Langue            en Langue         de Langue         de Langue
+                             Française              Française              Française            Française         Française         Française
+                             DELF/A1                DELF/A2                DELF/B1              DELF/B2           DALF/C1           DALF/C2
+
+            Italienisch                             Certificato di         Certificato di       Certificato di    Certificato di    Certificato di
+                                                    Conoscenza             Conoscenza           Conoscenza        Conoscenza        Conoscenza
+                                                    della Lingua           della Lingua         della Lingua      della Lingua      della Lingua
+                                                    Italiana,              Italiana,            Italiana,         Italiana,         Italiana,
+                                                    Livello 1              Livello 2            Livello 3         Livello 4         Livello 5
+
+            Spanisch                                                       Diploma de           Diploma de                          Diploma de
+                                                                           Español,             Español,                            Español,
+                                                                           Nivel Inicial        Nivel                               Nivel Superior
+                                                                                                Intermedio
+
+            Portugiesisch                           Certificado            Diploma              Diploma           Diploma           Diploma
+                                                    Inicial de             Elementar de         Intermédio de     Avançado de       Universitário
+                                                    Português              Português            Português         Português         de Português
+                                                    Língua                 Língua               Língua            Língua            Língua
+                                                    Estrangeira            Estrangeira          Estrangeira       Estrangeira       Estrangeira
+                                                    (CIPLE)                (DEPLE)              (DIPLE)           (DAPLE)           (DUPLE)
+
+
+                             Die vollständige Übersicht findet sich unter
+                             www.alte.org/can_do/framework/table.php
+
+                             Prüfungen für spezielle Zielgruppen, wie z.B. Studenten
+                             oder Berufstätige, finden sich in gesonderten Übersichten.
+
+
+
+
+                                      Goethe-Zertifikat C1 Handbuch     061210                                                                 Seite 7
+                                                                                                GOETHE-ZERTIFIKAT   C1
+                                                                                                              Prüfungsziele
+
+
+
+
+                  2 Das Goethe-Zertifikat C1 im Überblick
+
+Art der Prüfung   Das Goethe-Zertifikat C1 dient zur Feststellung qualifizierter Kenntnisse des Deutschen.
+                  Es wird weltweit nach einheitlichen Standards durchgeführt. Die Prüfung verwendet
+                  gedruckte Prüfungsunterlagen, d.h. sie wird nicht als elektronische Prüfung durchgeführt.
+
+Bedeutung         Das Goethe-Zertifikat C1 wird zentral erarbeitet, hergestellt und versandt. Es tritt ab Herbst
+                  2007 an die Stelle der Zentralen Mittelstufenprüfung (ZMP), die weltweit einen hohen
+                  Bekanntheitsgrad hatte und von Arbeitgebern in vielen Ländern als Nachweis allgemein-
+                  sprachlicher Deutschkenntnisse auf fortgeschrittenem Niveau geschätzt wurde. Das Zeugnis
+                  des bestandenen Goethe-Zertifikats C1 befreit ausländische Studierende an einer Reihe
+                  deutscher Universitäten und Studienkollegs von der sprachlichen Zulassungsprüfung.
+
+Zielgruppen       Das Goethe-Zertifikat C1 richtet sich an erwachsene Lernende des Deutschen als Fremd-
+                  sprache auf fortgeschrittenem Sprachniveau. Das Mindestalter für die Teilnahme an der
+                  Prüfung beträgt 16 Jahre. Ausnahmen sind nach besonderer Genehmigung möglich.
+
+Voraussetzung     Das Goethe-Zertifikat C1 ist allen Interessenten zugänglich, die über fortgeschrittene
+                  Kenntnisse der deutschen Sprache verfügen, unabhängig davon, ob sie vorher einen Sprach-
+                  kurs besucht haben oder nicht. Im Rahmen von Intensivkursen des Goethe-Instituts lassen
+                  sich die für die Prüfung notwendigen Kenntnisse und Fähigkeiten in circa 800 bis 1000
+                  Unterrichtseinheiten zu jeweils 45 Minuten erwerben.
+
+Sprachniveau      Mit erfolgreichem Bestehen des Goethe-Zertifikats C1 haben Teilnehmende nachgewiesen,
+                  dass ihnen die überregionale deutsche Standardsprache geläufig ist. Sie zeigen, dass sie
+                  die deutsche Sprache sicher verwenden und ihre persönlichen Belange im privaten,
+                  gesellschaftlichen, akademischen und beruflichen Leben adäquat ausdrücken können.
+
+                  Sie können:
+
+                     längere Redebeiträge, Radiosendungen und Vorträge ohne allzu große Mühe verstehen,
+
+                     eine breite Palette von Texten verstehen, darunter längere, komplexere Sachtexte,
+                     Kommentare und Berichte,
+
+                     sich in Aufsätzen über komplexe Sachverhalte schriftlich klar und strukturiert
+                     ausdrücken und ein dem Leser angemessenes Register wählen,
+
+                     sich mündlich spontan und fließend ausdrücken, Stellungnahmen abgeben, Gedanken
+                     und Meinungen präzise formulieren und eigene Beiträge ausführlich darstellen.
+
+
+
+
+Seite 8                                                     Goethe-Zertifikat C1 Handbuch   061210
+Handbuch
+Testbeschreibung
+
+
+
+
+           2.1 Prüfungsteile und Dauer
+           Das Goethe-Zertifikat C1 besteht aus einer schriftlichen Gruppenprüfung mit den Subtests
+           Leseverstehen, Hörverstehen und Schriftlicher Ausdruck sowie aus einer mündlichen
+           Prüfung, die als Paarprüfung vorgesehen ist, in begründeten Fällen aber auch als Einzel-
+           prüfung durchgeführt werden kann.
+
+           Die Prüfungsdauer ist in allen Subtests vorgegeben. Die schriftliche Gruppenprüfung dauert
+           drei Stunden und zehn Minuten, die mündliche Prüfung ca. 15 Minuten.
+
+              Leseverstehen:                     70 Minuten
+              Hörverstehen:                      40 Minuten
+              Schriftlicher Ausdruck:            80 Minuten
+              Mündliche Prüfung:                 ca. 15 Minuten (Paar)
+                                                 ca. 10 Minuten (Einzel)
+
+           2.2 Prüfungsergebnisse und Zeugnis
+           In jedem der vier Subtests können maximal 25 Punkte erreicht werden. Alle vier Subtests
+           tragen mit 25% zum Gesamtergebnis bei.
+
+           Um die Prüfung zu bestehen, müssen in der schriftlichen Gruppenprüfung, also den
+           Subtests Leseverstehen, Hörverstehen und Schriftlicher Ausdruck, mindestens 60% der
+           möglichen Punkte erreicht werden, d.h. 45 von maximal 75 Punkten. In der mündlichen
+           Prüfung müssen mindestens 15 von maximal 25 Punkten erreicht werden.
+
+           Teilnehmende, die die schriftliche und mündliche Prüfung erfolgreich abgelegt haben,
+           erhalten ein Zeugnis. Diese Urkunde führt die Ergebnisse/ Punkte, die in jedem Subtest
+           erzielt wurden sowie die Gesamtpunktzahl und Gesamtnote in Form eines Prädikats auf.
+           Außerdem enthält das Zeugnis auf der Rückseite Kannbeschreibungen der Leistungen, die
+           für die Stufe C1 kennzeichnend sind.
+
+           Bei Nichtbestehen kann die Prüfung wiederholt werden. Sie kann beliebig oft, allerdings
+           nur als Ganzes, wiederholt werden.
+
+           2.3 Prüfungsorte und -termine
+           Die Prüfung kann an 143 Goethe-Instituten im In- und Ausland
+           sowie bei einer etwa noch einmal so großen Zahl an lizenzierten
+           Prüfungszentren abgelegt werden. Im Ausland verwenden die
+           Prüfungszentren des Goethe-Instituts das Qualitätssiegel:
+
+           Die Prüfungstermine werden an jedem einzelnen Prüfungszentrum festgelegt. In der Regel
+           kann das Goethe-Zertifikat C1 an jedem Prüfungszentrum mindestens einmal im Jahr, an
+           den Goethe-Instituten in Deutschland mehrmals im Jahr jeweils am Ende der entsprechen-
+           den Kurse abgelegt werden.
+
+           Personen, die das Goethe-Zertifikat C1 ablegen möchten, wenden sich an das Prüfungs-
+           zentrum in ihrer Nähe. Bei der Anmeldung ist eine Prüfungsgebühr zu entrichten.
+           Das Prüfungszentrum legt die Fristen für die Anmeldung sowie die am Ort geltende
+           Prüfungsgebühr fest.
+
+
+
+
+                                  Goethe-Zertifikat C1 Handbuch   061210                                Seite 9
+                                                                                               GOETHE-ZERTIFIKAT    C1
+                                                                                                              Prüfungsziele
+
+
+
+
+                     3   Niveaubestimmung in Bezug auf den
+                         Gemeinsamen europäischen Referenzrahmen
+
+                     Um diese neue Sprachprüfung auf den Referenzrahmen zu positionieren, wurden Verfahren
+                     angewendet, die vom Europarat im Manual (siehe Quellen) vorgeschlagen werden. Dabei
+                     wurde ein zweistufiges Verfahren eingesetzt: Zunächst das Expertenurteil als qualitatives
+                     und dann statistische Analysen als quantitatives Verfahren.
+
+                     3.1 Qualitatives Verfahren
+                     In der Entwicklungsphase des Goethe-Zertifikat C1 ermöglichte die detaillierte Beschrei-
+                     bung der Prüfungsziele, der Inhalte und der Aufgabenformate einen sorgfältigen Abgleich
+                     der Prüfung mit den Kannbeschreibungen des Referenzrahmens für die Stufe C1 (vgl. S. 64-
+                     86). Dieser Abgleich wurde ergänzt durch Gutachten von externen Experten.
+
+                     Außerdem wurden die ausgewählten Prüfungsziele und -inhalte verglichen mit den Kann-
+                     beschreibungen für C1 in Profile deutsch (siehe Quellen), die sich auf den Referenzrahmen
+                     des Europarats stützen.
+
+                     Bei der Entwicklung des Goethe-Zertifikat C1 hatten die folgenden Kannbeschreibungen
+                     aus dem Referenzrahmen Einfluss auf die Auswahl der Texte und die Aufgaben zum Lese-
+                     und Hörverstehen:
+
+Leseverstehen           Kann lange, komplexe Texte im Detail verstehen, auch wenn diese nicht dem eigenen
+allgemein            Spezialgebiet angehören, sofern schwierige Passagen mehrmals gelesen werden können.
+
+Zur Orientierung        Kann lange und komplexe Texte rasch durchsuchen und wichtige Einzelinformationen
+lesen                auffinden.
+
+Informationen und       Kann ein weites Spektrum langer, komplexer Texte, denen man im gesellschaftlichen,
+Argumentation        beruflichen Leben oder in der Ausbildung begegnet, verstehen und dabei feinere Nuancen
+verstehen            auch von explizit oder implizit angesprochenen Einstellungen und Meinungen erfassen.
+
+Hörverstehen            Kann genug verstehen, um längeren Redebeiträgen über nicht vertraute abstrakte und
+allgemein            komplexe Themen zu folgen, wenn auch gelegentlich Details bestätigt werden müssen,
+                     insbesondere bei fremdem Akzent.
+                        Kann ein breites Spektrum idiomatischer Wendungen und umgangssprachlicher Aus-
+                     drucksformen verstehen und Registerwechsel richtig beurteilen.
+                        Kann längeren Reden und Gesprächen folgen, auch wenn diese nicht klar strukturiert
+                     sind und wenn Zusammenhänge nicht explizit ausgedrückt sind.
+
+Gespräche zwischen       Kann komplexer Interaktion Dritter in Gruppendiskussionen oder Debatten leicht
+Muttersprachlern     folgen, auch wenn abstrakte, komplexe, nicht vertraute Themen behandelt werden.
+verstehen
+
+Radiosendungen          Kann ein breites Spektrum an Tonaufnahmen und Radiosendungen verstehen, auch
+und Tonaufnahmen     wenn nicht unbedingt Standardsprache gesprochen wird; kann dabei feinere Details,
+verstehen            implizit vermittelte Einstellungen oder Beziehungen zwischen Sprechenden erkennen.
+
+
+
+
+Seite 10                                                   Goethe-Zertifikat C1 Handbuch   061210
+Handbuch
+Testbeschreibung
+
+
+
+
+           Außerdem hatten die folgenden Kannbeschreibungen aus dem Referenzrahmen Einfluss auf
+           die Aufgaben in den Subtests zum schriftlichen und mündlichen Ausdruck.
+
+              Kann klare, gut strukturierte Texte zu komplexen Themen verfassen und dabei die           Schriftliche
+           entscheidenden Punkte hervorheben, Standpunkte ausführlich darstellen und durch Unter-       Produktion allgemein
+           punkte oder geeignete Beispiele oder Begründungen stützen und den Text durch einen
+           angemessenen Schluss abrunden.
+
+              Kann klare, gut strukturierte Ausführungen zu komplexen Themen schreiben und dabei        Berichte und
+           zentrale Punkte hervorheben.                                                                 Aufsätze schreiben
+              Kann Standpunkte ausführlich darstellen und durch Unterpunkte, geeignete Beispiele
+           oder Begründungen stützen.
+
+              Kann sich klar und präzise ausdrücken und sich flexibel und effektiv auf die Adressaten   Schriftliche
+           beziehen.                                                                                    Interaktion
+                                                                                                        allgemein
+
+              Kann komplexe Sachverhalte klar und detailliert beschreiben und darstellen und dabei      Mündliche
+           untergeordnete Themen integrieren, bestimmte Punkte genauer ausführen und alles mit          Produktion allgemein
+           einem angemessenen Schluss abrunden.
+
+               Kann komplexe Sachverhalte klar und detailliert darstellen. Kann Sachverhalte ausführ-   Zusammenhängen-
+           lich beschreiben und Geschichten erzählen, kann untergeordnete Themen integrieren,           des monologisches
+           bestimmte Punkte genauer ausführen und alles mit einem angemessenen Schluss abrunden.        Sprechen
+
+               Kann sich beinahe mühelos spontan und fließend ausdrücken. Beherrscht einen großen       Mündliche
+           Wortschatz und kann bei Wortschatzlücken problemlos Umschreibungen gebrauchen;               Interaktion
+           offensichtliches Suchen nach Worten oder der Rückgriff auf Vermeidungsstrategien             allgemein
+           sind selten; nur begrifflich schwierige Themen können den natürlichen Sprachfluss
+           beeinträchtigen.
+
+              Kann im Detail verstehen, wenn über abstrakte, komplexe Themen auf fremden                Muttersprachliche
+           Fachgebieten gesprochen wird, muss jedoch manchmal Einzelheiten bestätigen lassen,           Gesprächspartner
+           besonders wenn mit wenig vertrautem Akzent gesprochen wird.                                  verstehen
+
+             Kann komplexen Gruppendiskussionen leicht folgen und auch dazu beitragen, selbst           Informelle
+           wenn abstrakte, komplexe und wenig vertraute Themen behandelt werden.                        Diskussion
+                                                                                                        (unter Freunden)
+
+              Kann uneingeschränkt an einem Interview teilnehmen, sowohl als Interviewer/in als         Interviewgespräche
+           auch als Interviewte/r; kann die diskutierte Frage flüssig und ohne fremde Hilfe ausführen
+           und entwickeln; kann gut mit Einwürfen umgehen.
+
+
+
+
+                                  Goethe-Zertifikat C1 Handbuch   061210                                               Seite 11
+                                                                                                  GOETHE-ZERTIFIKAT       C1
+                                                                                                                    Prüfungsziele
+
+
+
+
+                      Auch die Formulierung der Kriterien, mit denen die schriftlichen und mündlichen
+                      Leistungen im Goethe-Zertifikat C1 bewertet werden, bezieht sich auf die entsprechenden
+                      Kannbeschreibungen des Referenzrahmens (vgl. S. 110–125).
+
+Kohärenz und             Kann klar, sehr fließend und gut strukturiert sprechen und zeigt, dass er/sie die Mittel
+Kohäsion              der Gliederung sowie der inhaltlichen und sprachlichen Verknüpfung beherrscht.
+
+Flüssigkeit              Kann sich beinahe mühelos spontan und fließend ausdrücken; nur begrifflich
+(mündlich)            schwierige Themen können den natürlichen Sprachfluss beeinträchtigen.
+
+Sprecherwechsel          Kann aus einem geläufigen Repertoire von Diskursmitteln eine geeignete Wendung
+                      auswählen und der eigenen Äußerung voranstellen, um das Wort zu ergreifen oder um Zeit
+                      zu gewinnen und das Wort zu behalten, während er/sie überlegt.
+
+Spektrum                 Kann aus seinen/ihren umfangreichen Sprachkenntnissen Formulierungen auswählen,
+sprachlicher Mittel   mit deren Hilfe er/sie sich klar ausdrücken kann, ohne sich in dem, was er/sie sagen
+(allgemein)           möchte, einschränken zu müssen.
+
+Wortschatzspektrum       Beherrscht einen großen Wortschatz und kann bei Wortschatzlücken problemlos
+                      Umschreibungen gebrauchen; offensichtliches Suchen nach Worten oder der Rückgriff
+                      auf Vermeidungsstrategien sind selten. Gute Beherrschung idiomatischer Ausdrücke und
+                      umgangssprachlicher Wendungen.
+
+Wortschatz-              Gelegentliche kleinere Schnitzer, aber keine größeren Fehler im Wortgebrauch.
+beherrschung
+
+Grammatische             Kann beständig ein hohes Maß an grammatischer Korrektheit beibehalten.
+Korrektheit           Fehler sind selten und fallen kaum auf.
+
+Beherrschung der          Die Gestaltung, die Gliederung in Absätze und die Zeichensetzung sind konsistent und
+Orthografie           hilfreich.
+                          Die Rechtschreibung ist, abgesehen von gelegentlichem Verschreiben, richtig.
+
+Beherrschung der         Kann die Intonation variieren und so betonen, dass Bedeutungsnuancen zum Ausdruck
+Aussprache und        kommen.
+Intonation
+
+
+
+
+Seite 12                                                      Goethe-Zertifikat C1 Handbuch   061210
+Handbuch
+Testbeschreibung
+
+
+
+
+           3.2 Quantitatives Verfahren
+           Der Modellsatz für das Goethe-Zertifikat C1 wurde an Goethe-Instituten im Ausland (u.a.
+           Budapest, Thessaloniki und Warschau) sowie an Volkshochschulen in Bayern und Baden-
+           Württemberg mit insgesamt über 200 Probanden erprobt. Die Ergebnisse aus den
+           Erprobungen wurden mit Hilfe von klassischer Itemanalyse und Rasch-Analyse von dem
+           Validation Office der ALTE-Partner ausgewertet. Mit Hilfe dieser statistischen Analysen
+           wurden die Güte einer jeden Aufgabe sowie die Güte des gesamten Prüfungsentwurfs
+           ermittelt. Außerdem wurde die Angemessenheit der Schwierigkeit im Hinblick auf die
+           Niveaustufe C1 untersucht.
+
+           Diejenigen Aufgaben, die sich in der Erprobung als statistisch problematisch erwiesen im
+           Hinblick auf Schwierigkeit, Reliabilität oder Trennschärfe, wurden revidiert bzw. durch
+           solche mit besseren statistischen Werten ersetzt.
+
+           Durch die sprachenübergreifenden Analysen und Vergleiche mit anderen Sprachen konnte
+           die Positionierung weiter fundiert werden.
+
+           Cambridge ESOL hat in Zusammenarbeit mit dem Europarat in einem Forschungsprojekt
+           die Spanne der Schwierigkeitswerte für jede der sechs Stufen des Referenzrahmens
+           ermittelt. Diese Schwierigkeitsspannen gelten gleichermaßen für die Prüfungen in Deutsch,
+           Englisch, Italienisch und Portugiesisch.
+
+
+
+
+                                  Goethe-Zertifikat C1 Handbuch   061210                               Seite 13
+                                                                                                     GOETHE-ZERTIFIKAT                 C1
+                                                                                                                                 Prüfungsziele
+
+
+
+
+           4      Prüfungsinhalte
+
+           4.1 Kommunikationsfähigkeit
+           Das Goethe-Zertifikat C1 stellt die sprachlichen Fähigkeiten der Teilnehmenden fest. Die
+           Prüfung simuliert dazu eine Reihe von exemplarischen Situationen und Anlässen, in denen
+           ein Erwachsener Deutsch hört, spricht, liest oder schreibt. Diese Situationen und Anlässe
+           können sich sowohl auf die Verwendung des Deutschen in einem deutschsprachigen Land
+           als auch des Deutschen als Verkehrs- und Verhandlungssprache beziehen.
+
+           Geprüft werden Kenntnisse und Fertigkeiten, die von einem Lernenden mit fortgeschritte-
+           nen allgemeinsprachlichen Deutschkenntnissen zur Bewältigung des privaten, beruflichen
+           und öffentlichen Lebens erwartet werden können. Bedürfnisse besonderer Zielgruppen,
+           deren Bewältigung fachspezifisches Wissen voraussetzt, bleiben bewusst unberücksichtigt.
+
+           Die Prüfungsaufgaben orientieren sich an der realen Sprachverwendung. Grundlage der
+           Aufgaben zum Lesen und Hören sind Texte, die aus wichtigen deutschsprachigen Medien
+           wie Tageszeitungen, Zeitschriften und Rundfunk stammen. Aufgaben, in denen der/die
+           Teilnehmende sprechen soll, umfassen Produktion und Interaktion mit einem Gesprächs-
+           partner. Die sprachliche Handlungsfähigkeit wird geprüft, indem sie auf den/die
+           Gesprächspartner/in, die Kommunikationssituation sowie den Zweck der Kommunikation
+           bezogen wird.
+
+           Bei der Entwicklung seiner Prüfungen bezieht sich das Goethe-Institut auf das Modell der
+           Kommunikationsfähigkeit von Bachman und Palmer (1996). Nach diesem Modell unterteilt
+           sich die Kommunikationsfähigkeit bzw. das Sprachwissen in organisatorisches und pragma-
+           tisches Wissen, das sich jeweils folgendermaßen weiter unterteilt:
+
+
+                                                              Sprachwissen
+                        Organisatorisches Wissen                                              Pragmatisches Wissen
+
+               Grammatisches                 Textwissen:                    Funktionales                   Soziolinguistisches
+               Wissen:                                                      Wissen:                        Wissen:
+
+               – Lexik                       – rhetorische                  – kognitiv                     – Konventionen des
+               – Syntax                        Organisation                 – affektiv                       Sprachgebrauchs
+               – Morphologie                 – Kohäsion                     – manipulativ                  – Dialekt
+               – Orthografie                                                – heuristisch                  – Sprachvarianten
+               – Aussprache                                                 – kreativ                      – Register
+               – Intonation                                                                                – Natürlichkeit
+
+           nach: Bachman/Palmer 1996, S.68
+
+
+           Zur Bewältigung der Anforderungen, die in der Prüfung gestellt werden, benötigen die Kan-
+           didaten demnach Kenntnisse in zwei Bereichen:
+
+                   organisatorisches Wissen (grammatisches Wissen und Textwissen) und
+                   pragmatisches Wissen (funktionales und soziolinguistisches Wissen)
+
+           Diese zwei Bereiche sind fertigkeitsübergreifend und liegen einzelnen Prüfungsaufgaben in
+           unterschiedlicher Weise zugrunde.
+
+
+
+Seite 14                                                      Goethe-Zertifikat C1 Handbuch      061210
+Handbuch
+Testbeschreibung
+
+
+
+
+           Grammatik und Wortschatz werden rezeptiv in den beiden Subtests Leseverstehen (LV)            Grammatisches
+           und Hörverstehen (HV) sowie produktiv in den beiden Subtests Schriftlicher Ausdruck (SA)      Wissen
+           und Mündlicher Ausdruck (MA) geprüft.
+
+           Bewertet wird das grammatische Wissen beim schriftlichen und mündlichen Ausdruck
+           mit dem Kriterium Ausdrucksfähigkeit beziehungsweise Ausdruck und mit den Kriterien
+           Korrektheit sowie Aussprache und Intonation.
+
+           Bei der Bearbeitung von verschieden strukturierten Lese- und Hörtexten benötigen die Teil-    Textwissen
+           nehmenden ein Verständnis davon, wie Texte aufgebaut sind. Sie müssen zentrale Aussagen
+           von unwesentlichen Einzelheiten unterscheiden und in der Lage sein, Lese- bzw. Hörstile
+           anzuwenden, die der jeweiligen Textsorte angemessen sind. Außerdem sollen sie durch den
+           sinnvollen Aufbau schriftlicher und mündlicher Äußerungen ihre Fähigkeit zur Planung
+           einer sprachlichen Äußerung beweisen.
+
+           Bei der Bewertung des schriftlichen Ausdrucks wird das Textwissen mit dem Kriterium
+           Textaufbau bewertet. Im mündlichen Ausdruck wird es mit dem Kriterium Kohärenz und
+           Flüssigkeit bewertet.
+
+           Zur Bewältigung der Anforderungen, die in der Prüfung gestellt werden, reicht es nicht aus,   Funktionales Wissen
+           die Regeln der deutschen Grammatik zu beherrschen und über den nötigen Wortschatz und
+           das nötige Textwissen zu verfügen. Man muss auch die kommunikative Funktion von Äuße-
+           rungen verstehen, in einer bestimmten Situation die eigene Absicht ausdrücken und text-
+           sorten- und situationsadäquat kommunizieren können sowie ein Gespür dafür haben, was
+           über die formale Korrektheit hinaus die Angemessenheit einer Äußerung ausmacht.
+
+           Das soziolinguistische Wissen betrifft den partner- und situationsangemessenen Gebrauch       Soziolinguistisches
+           der Sprache sowie das Verstehen idiomatischer und alltagssprachlicher Redewendungen.          Wissen
+           Dies bedeutet auch, ein Gespür für Sprachvarianten zu haben sowie für Register und Natür-
+           lichkeit und die Fähigkeit zu besitzen, kulturelle Bezüge zu verstehen. Es beinhaltet auch
+           die Fähigkeit, Sprache bezogen auf verschiedene Situationen, Kommunikationspartner und
+           -orte angemessen zu verwenden, z.B. durch den Einsatz eines angemessenen Registers
+           beim Gespräch.
+
+           Funktionales und soziolinguistisches Wissen werden rezeptiv und produktiv geprüft.
+           Beim Lese- und Hörverstehen müssen die Teilnehmenden die kommunikative Funktion
+           einer Äußerung bzw. eines Textes verstehen. Beim schriftlichen und mündlichen Ausdruck
+           müssen sie die Sprache je nach kommunikativem Ziel, Gesprächspartner und Kontext
+           flexibel und angemessen gebrauchen.
+
+           Funktionales und soziolinguistisches Wissen werden beim schriftlichen Ausdruck unter
+           dem Kriterium Ausdrucksfähigkeit mitbewertet. Beim mündlichen Ausdruck werden sie
+           mit dem Kriterium Diskussionsfähigkeit bewertet, wie folgende Tabelle zeigt:
+
+
+
+
+                                  Goethe-Zertifikat C1 Handbuch   061210                                               Seite 15
+                                                                                      GOETHE-ZERTIFIKAT     C1
+                                                                                                      Prüfungsziele
+
+
+
+
+           Neben dem organisatorischen und pragmatischen Wissen benötigen die Teilnehmenden
+           außerdem die Fähigkeit zur Kompensation. Bei der Rezeption von Texten sollen sie in der
+           Lage sein, unbekanntes Vokabular aus dem Kontext zu erschließen. In den produktiven
+           Prüfungsteilen sollen sie Lücken in der eigenen Ausdrucksfähigkeit durch die Anwendung
+           von Paraphrasen und Synonymen überbrücken können.
+
+           4.2 Fertigkeiten
+           In der Prüfung werden die vier Fertigkeiten Leseverstehen, Hörverstehen, Schriftlicher
+           Ausdruck und Mündlicher Ausdruck getestet. Jeder der vier Subtests ist in verschiedene
+           Aufgaben untergliedert. In jeder Aufgabe wird eine andere Teilfertigkeit geprüft.
+           Der Subtest Leseverstehen zum Beispiel ist in drei Aufgaben untergliedert, wobei jede
+           Aufgabe eine andere Textsorte anbietet. Die diesen Textsorten zugeordneten Aufgaben
+           überprüfen verschiedene Lesestile: Aufgabe 1 das globale und detaillierte Lesen zur Ent-
+           nahme der Hauptaussagen und Einzelheiten, Aufgabe 2 das interpretierende Lesen zum
+           Erkennen von Aussagen und Standpunkten. In Aufgabe 3 übernimmt das Lesen lediglich
+           die Funktion einer Mittlerfertigkeit: Geprüft wird das sprachliche Wissen im Bereich
+           Wortschatz und Strukturen.
+
+           Dem Prüfungsaufbau liegt eine getrennte Überprüfung von rezeptiver und produktiver
+           Sprachbeherrschung zugrunde. Die im Lese- und Hörverstehen verwendeten Items sind
+           entweder geschlossen oder halb offen, d.h. sie setzen keine produktiven Fertigkeiten im
+           engeren Sinne voraus. Dem wird bei der Korrektur in folgender Weise Rechnung getragen:
+           Wenn zur Lösung eines halb offenen Items zum Beispiel Notizen gemacht werden sollen,
+           werden diese nur nach inhaltlichen Gesichtspunkten, nicht nach formaler Richtigkeit
+           bewertet.
+
+
+Seite 16                                          Goethe-Zertifikat C1 Handbuch   061210
+Handbuch
+Testbeschreibung
+
+
+
+
+           4.2.1 Rezeption: Strategien des Lese- und Hörverstehens
+           Teilnehmende weisen nach, dass sie in kurzer Zeit größere Textmengen bewältigen.
+           Zugleich zeigen sie, dass sie mit einer Vielzahl von Textsorten umgehen können. Als
+           Lesetexte können in einer Prüfung zum Beispiel Zeitungs- und Zeitschriftenartikel sowie
+           Auszüge aus allgemein verständlichen Sachbüchern vorgegeben werden. Die Hörtexte sind
+           auf dieser Stufe ebenfalls länger und komplexer als auf der Stufe B2. Sie basieren auf
+           Radiosendungen, Interviews, Features und dergleichen.
+
+           Die rezeptiven Fertigkeiten unterteilen sich in das Verstehen von schriftlichen und
+           mündlichen Texten. Prüfungsziel ist bei beiden Rezeptionsbereichen, festzustellen,
+           inwieweit Teilnehmende in der Lage sind,
+              die in schriftlichen oder mündlichen Texten enthaltenen Informationen
+           zu erfassen und
+              Aussagen und Standpunkte des Autors bzw. Sprechers zu erkennen.
+
+           Hinzu kommt im Subtest Leseverstehen die Fähigkeit, unvollständige schriftliche Texte
+           sinngemäß und korrekt zu ergänzen.
+
+           Die Teilnehmenden sollen mehrere Texte aus verschiedenen Quellen und von unterschied-
+           licher Intention selbstständig, d.h. ohne Verwendung von Hilfsmitteln erschließen. Da die
+           Intensität des Lesens oder des Hörens beziehungsweise das Maß der Informationsentnahme
+           je nach Textsorte unterschiedlich hoch ist, wird in der Prüfung die Fähigkeit zur
+           Anwendung verschiedener Rezeptionsstrategien geprüft: Im Einzelnen handelt es sich um
+           globales, selegierendes und detailliertes Lesen/Hören und Verstehen.
+
+           Ziel des globalen Textverstehens ist, die Hauptaussagen eines Textes, die generelle Position
+           des Autors oder die Hauptlinien der Argumentation aufzunehmen. Beim detaillierten Text-
+           verstehen geht es darum, auch Einzelheiten des Textes zu verstehen. Es setzt ein gründ-
+           liches und genaues Lesen/Hören voraus. Auch das richtige Erfassen von in Texten implizit
+           enthaltenen Standpunkten und Meinungen gehört zu dieser Strategie. Beim selektiven
+           Hörverstehen geht es dagegen um das rasche Auffinden punktueller Informationen in
+           einem Text. Hier steht somit die gezielte Auswahl aus einer Fülle von Informationen im
+           Vordergrund.
+
+           4.2.2 Produktion: Schreiben und Sprechen
+           Der/die Teilnehmende weist nach, dass er/sie sich zu einem Thema kohärent und flüssig
+           äußern kann. Prüfungsziel bei beiden Fertigkeiten ist festzustellen, inwieweit der/die
+           Teilnehmende in schriftlicher oder mündlicher Form
+
+              etwas beschreiben kann,
+              Meinungen äußern kann,
+              Stellung nehmen kann,
+              Beispiele geben kann,
+              Möglichkeiten ausdrücken kann,
+              vergleichen und kontrastieren kann,
+              klassifizieren kann.
+
+           In Aufgabe 1 des schriftlichen Ausdrucks äußern sich die Teilnehmenden schriftlich in circa
+           200 Wörtern zu einem Thema. Es werden zwei Themen vorgegeben, aus denen sie eins
+           auswählen sollen.
+
+
+
+                                   Goethe-Zertifikat C1 Handbuch   061210                                 Seite 17
+                                                                                      GOETHE-ZERTIFIKAT       C1
+                                                                                                        Prüfungsziele
+
+
+
+
+           In Aufgabe 1 der mündlichen Prüfung halten die Teilnehmenden einen kurzen Vortrag
+           (circa drei bis vier Minuten). Hilfsmittel wie z.B. Mobiltelefone oder Wörterbücher sind
+           nicht erlaubt.
+
+           4.2.3 Interaktion: Sprechen
+           In Aufgabe 2 der mündlichen Prüfung interagiert der/die Teilnehmende mit einem /einer
+           Gesprächspartner/in, um gemeinsam zu einer Entscheidung zu kommen oder eine Lösung
+           auszuhandeln. Bei einer Paarprüfung sind die Gesprächspartner andere Teilnehmende, bei
+           einer Einzelprüfung ist es der/die Prüfende. Als Prüfungsziel ist festzustellen, inwieweit
+           der/die Teilnehmende
+
+              Informationen erfragen und geben kann,
+              auf die Bitte nach Information reagieren kann,
+              Meinungen/Vorlieben ausdrücken kann,
+              zustimmen und ablehnen kann,
+              Vorschläge machen kann,
+              Möglichkeiten ausdrücken kann,
+              Ziele/Zwecke verbalisieren kann.
+
+           4.3     Prüfungsthemen
+           Das Goethe-Zertifikat C1 prüft sprachliches Handeln innerhalb eines breiten thematischen
+           und situativen Spektrums. Grundlage der folgenden Auswahl ist der Themenkatalog des
+           Gemeinsamen europäischen Referenzrahmens für Sprachen (vgl. S. 58).
+
+           Das inhaltliche Niveau der Themen orientiert sich an den Kenntnissen eines allgemein
+           gebildeten Zeitungslesers. Bei der Auswahl von Prüfungstexten wird darauf geachtet, dass
+           kein Fachwissen vorausgesetzt wird. Auch Wissen historischer Art wird nicht zur Grund-
+           lage der Textauswahl gemacht. Vorausgesetzt wird dagegen eine Vertrautheit mit der
+           europäischen Lebenswelt.
+
+
+
+
+Seite 18                                          Goethe-Zertifikat C1 Handbuch   061210
+Handbuch
+Testbeschreibung
+
+
+
+
+           Folgende Themen können im Goethe-Zertifikat C1 behandelt werden:
+
+
+             (1) Persönliche Daten und Verhältnisse                         (8) Erziehung, Ausbildung, Lernen
+             z. B. Charaktermerkmale und äußere                             z. B. Schulbildung, Erziehung,
+             Erscheinung von Personen,                                      Berufsqualifikation, private und öffentliche
+             Auskünfte über berufliche Tätigkeit,                           Bildungsinstitutionen u. Ä.
+             Ausbildung oder Studium u. Ä.
+
+
+
+             (2) Wohnen, Umwelt                                             (9) Konsum, Handel
+             z. B. die Beschreibung der Ausstattung und                     z. B. Konsumverhalten, Infrastruktur,
+             Einrichtung von Räumen, Erkenntnisse über                      gesetzliche Regelungen u. Ä.
+             den Menschen und seine Umwelt u. Ä.
+
+
+
+             (3) tägliches Leben, Arbeit                                    (10) Ernährung
+             z. B. die Charakterisierung von Lebens- und                    z. B. gesunde Nahrungsmittel, Ernährung
+             Arbeitsgewohnheiten, die Beschreibung von                      der Weltbevölkerung u. Ä.
+             Verantwortlichkeiten u. Ä.
+
+
+
+             (4) Freizeit, Unterhaltung                                     (11) Dienstleistungen
+             z. B. Erläuterungen zu intellektuellen und                     z. B. den Umgang mit Telekommunikation,
+             künstlerischen Interessen, die Beschäftigung                   u. Ä.
+             mit den Massenmedien, Kino,
+             Ausstellungen, Sport u. Ä.
+
+
+
+             (5) Reise                                                      (12) Orte
+             z. B. öffentliche und private Verkehrsmittel,                  z. B. die Spezifizierung von regionalen
+             Urlaub, Unterbringung, Tourismus u. Ä.                         Besonderheiten, Landschaften u. Ä.
+
+
+             (6) Beziehungen zu anderen Menschen, Kultur,                   (13) Sprache, Kommunikation
+             Tradition                                                      z. B. Spracherwerb, Fremdsprachen,
+             z. B. das Verhältnis der Geschlechter und                      moderne Technologien der Kommunikation
+             der Generationen zueinander, Konventionen                      u. Ä.
+             des sozialen Umgangs u. Ä.
+
+
+
+             (7) Gesundheit und Hygiene                                     (14) Klima
+             z. B. Fragen der gesunden Lebensweise, der                     z. B. lokales und globales
+             medizinischen Versorgung, Versicherungen                       Klima, Klimaveränderungen u. Ä.
+             u. Ä.
+
+
+
+
+                                   Goethe-Zertifikat C1 Handbuch   061210                                                  Seite 19
+                                                                                        GOETHE-ZERTIFIKAT        C1
+                                                                                                           Prüfungsziele
+
+
+
+
+            4.4 Wortschatz und Grammatik
+            Von den Teilnehmenden wird erwartet, dass sie wichtige Strukturen des Deutschen sicher
+            beherrschen und dass sie über einen Wortschatz verfügen, der es ihnen ermöglicht, nicht
+            nur Aussagen informativen Inhalts zu machen, sondern darüber hinaus auch Meinungen,
+            Erfahrungen und Gefühle differenziert und flüssig auszudrücken. Sie zeigen, dass sie in der
+            Lage sind, die Fremdsprache ihren persönlichen Erfordernissen gemäß adäquat einzuset-
+            zen. Sie sind außerdem in der Lage, Texte ohne Hilfe eines Wörterbuches zu erschließen.
+
+            Wortschatz- und Grammatikinventare zum Goethe-Zertifikat C1 gibt es aus folgenden
+            Gründen nicht:
+
+                Auf dieser Stufe läßt sich keine verbindliche Eingrenzung des Wortschatzes vornehmen,
+            da authentische Texte verwendet werden. Zu betonen ist, dass diese Texte eine große Zahl
+            von Wörtern aufweisen, die sich aus bereits bekannten Wörtern zusammensetzen, ableiten
+            und inhaltlich erschließen lassen. Von den Teilnehmenden wird erwartet, dass sie über
+            die nötigen Strategien zum Erschließen dieser Wörter und das entsprechende strukturelle
+            Wissen zur Wortbildung verfügen.
+
+               Die Texte der Prüfung enthalten kein fachspezifisches Vokabular das zum Lösen der
+            Aufgabe notwendig wäre. Deshalb bedarf es keiner besonderen Vorbereitung auf die
+            Prüfung, die über das hinausgeht, was in Sprachkursen und Lehrwerken der Stufe C1 an
+            Lexik und grammatischen Strukturen vermittelt wird.
+
+            4.5 Sprachliches Können im Vergleich zum Goethe-Zertifikat B2
+            Erfolgreiche Teilnehmende am Goethe-Zertifikat C1 sind hinsichtlich ihres sprachlichen
+            Könnens Teilnehmenden am Goethe-Zertifikat B2 dahingehend überlegen, dass sie lesend
+            und hörend eine größere Bandbreite von komplexen Texten zu abstrakten Themen auch im
+            Detail verstehen können.
+
+Schreiben   In der schriftlichen Kommunikation verwenden sie eine größere Bandbreite syntaktischer
+            Strukturen und zeigen sich im Einsatz der sprachlichen Mittel flexibler. Sie sind in der
+            Lage, Sachverhalte klar, gut strukturiert und detailliert zu schildern und dabei auch ihre
+            persönliche Interpretation der Geschehnisse einfließen zu lassen. Zudem gelingt ihnen ein
+            differenzierterer Umgang mit mehr oder weniger formellen Registern.
+
+Sprechen    In der mündlichen Kommunikation enthalten ihre Äußerungen einen höheren Informa-
+            tionswert und sind flüssiger, d.h. sie produzieren längere Äußerungen in kürzerer Zeit, als
+            dies auf der Stufe des Goethe-Zertifikats B2 möglich ist. Darüber hinaus sind sie in der La-
+            ge, die sprachlichen Mittel mit mehr Sicherheit und Leichtigkeit anzuwenden. Ihnen ist ei-
+            ne stärkere Nuancierung beim Ausdruck von persönlichen Reaktionen, sei es nun intellek-
+            tueller oder emotionaler Art, möglich.
+
+            Merkmale einer Leistung auf dem Niveau C1 sind:
+              Gute Beherrschung eines breiten Vokabelrepertoires, die es erlaubt, Lücken durch
+              Umschreibungen geschickt zu umschiffen,
+              Ausdruck ist flüssig, spontan, fast mühelos,
+              spricht klar, fließend, gut strukturiert und zeigt dabei Kontrolle über Textmuster
+              und Satzverbindungen.
+
+
+
+
+Seite 20                                            Goethe-Zertifikat C1 Handbuch   061210
+Handbuch
+Testbeschreibung
+
+
+
+
+           5. Prüfungsziele und -formen
+
+           5.1 Leseverstehen
+           Der Subtest dauert 70 Minuten. Darin zeigen die Teilnehmenden, dass sie Lesetexte
+           verschiedener Art verstehen können. Unterschiedliche Lesestile werden an dazu geeigneten
+           authentischen Texten geprüft. Die Texte sind von unterschiedlicher Länge, wobei insgesamt
+           circa 1500 Wörter zu verarbeiten sind.
+
+           Die Texte werden verschiedenen Quellen entnommen, z.B. Zeitungen, Zeitschriften,
+           Sachbüchern und Broschüren. Dabei werden in den Texten verschiedene kommunikative
+           Ziele realisiert, z.B. informieren, erklären, beschreiben, empfehlen, anleiten. Zielpublikum
+           des Originaltextes ist eine allgemein gebildete muttersprachliche Leserschaft.
+
+           Der Subtest Leseverstehen gliedert sich in drei Aufgaben und umfasst insgesamt 30 Items.
+           Den drei Aufgaben sind folgende Aufgabentypen zugeordnet:
+
+              Vervollständigung einer Textzusammenfassung
+              Notizen in ein Raster eintragen
+              Lückentext mit Multiple-Choice-Items (viergliedrig)
+
+           Die Verwendung von Hilfsmitteln wie Wörterbuch oder Mobiltelefon ist nicht gestattet.
+
+
+
+
+                                   Goethe-Zertifikat C1 Handbuch   061210                                 Seite 21
+                                                                                            GOETHE-ZERTIFIKAT   C1
+                                                                                                          Prüfungsziele
+
+
+
+
+               Leseverstehen, Aufgabe 1:
+               Entnahme von Hauptaussagen und Einzelheiten
+
+Prüfungsziel   Aufgabe 1 prüft das Verstehen eines schriftlichen Textes hinsichtlich der darin enthaltenen
+               Hauptaussagen sowie die Fähigkeit zur gezielten Entnahme von wichtigen Einzelheiten.
+
+Prüfungsform   Diese Aufgabe besteht aus einem Lesetext von insgesamt circa 400 Wörtern Länge mit
+               informativem Charakter. Mögliche Textvorlagen sind z. B. Zeitschriftenartikel, Passagen
+               aus einem Sachbuch u.a. Als Vorgabe für die Textergänzung (Summary Cloze) erhalten die
+               Teilnehmenden den vollständigen Text sowie eine Kurzfassung des Textes von circa 150
+               Wörter Länge, die zehn Lücken enthält. Sie sollen diese Lücken den Informationen des
+               vollständigen Textes entsprechend ergänzen. Die Items sind parallel zum Lückentext
+               platziert und folgen in der Anordnung dem Textaufbau.
+
+Arbeitszeit    25 Minuten
+
+Bewertung      Jede richtige Lösung wird mit einem Punkt bewertet. Punkte werden nur für Lösungen
+               ohne inhaltlich entstellende Orthografie- oder Grammatikfehler vergeben.
+
+
+               Leseverstehen, Aufgabe 2:
+               Erkennen von Meinungen oder Standpunkten
+
+Prüfungsziel   Aufgabe 2 prüft das Verstehen eines Textes hinsichtlich der darin enthaltenen expliziten
+               und impliziten Meinungen oder Standpunkte.
+
+Prüfungsform   Diese Aufgabe besteht aus vier argumentativen oder wertenden Lesetexten zu einem
+               Thema. Die vier Texte haben zusammen eine Länge von circa 800 Wörtern. Als Textsorten
+               werden z. B. Leserbriefe oder Kommentare aus Zeitungen, Zeitschriften u.a. angeboten.
+               Die Teilnehmenden sollen die passenden Informationen in Form von Stichwörtern in ein
+               Raster eintragen. Die Texte sowie das Raster mit den zehn Items sind auf gegenüberliegen-
+               den Seiten platziert. Die Items sind im Verhältnis zu den Texten zufällig angeordnet.
+
+Arbeitszeit    30 Minuten
+
+Bewertung      Es werden nur die Lösungen berücksichtigt, die richtig zugeordnet sind. Es können ganze
+               oder halbe Punkte gegeben werden.
+
+               Richtiger Stichpunkt              richtig zugeordnet                   1 Punkt
+               partiell richtiger Stichpunkt     richtig zugeordnet                   0,5 Punkte
+               Richtiger Stichpunkt              falsch zugeordnet                    0 Punkte
+
+               Punkte werden nur vergeben, wenn die Orthografie- oder Grammatikfehler das
+               Verstehen des Inhalts nicht beeinträchtigen.
+
+
+
+
+Seite 22                                              Goethe-Zertifikat C1 Handbuch     061210
+Handbuch
+Testbeschreibung
+
+
+
+
+           Leseverstehen, Aufgabe 3:
+           Syntaktisch und semantisch korrekte Textergänzung
+
+           Aufgabe 3 prüft die Fähigkeit, semantische Zusammenhänge so zu rekonstruieren, dass die             Prüfungsziel
+           gewählte Lösung in die Struktur des Textes passt und der Lexik des Textes angemessen ist.
+           Strukturen, die hier geprüft werden, sind z.B. Verben (Semantik, Tempus und Modus),
+           Modalverben, Konnektoren, temporale, kausale, modale, lokale Angaben oder Pronomen.
+
+           Diese Aufgabe besteht aus einem Text von circa 280 Wörtern Länge, der zehn Lücken                   Prüfungsform
+           enthält. Als Textvorlage dient ein authentischer journalistischer Text. Die Teilnehmenden
+           sollen die zehn Lücken durch die Wahl der richtigen Textergänzung füllen. Zu jeder Lücke
+           wird ein viergliedriges Multiple-Choice-Item angeboten. Die Items sind parallel zum Text
+           platziert und folgen in der Anordnung dem Textaufbau.
+
+                                                                                                15 Minuten     Arbeitszeit
+
+                                                         Jede richtige Lösung wird mit 0,5 Punkten bewertet.   Bewertung
+
+
+
+
+                                  Goethe-Zertifikat C1 Handbuch   061210                                                      Seite 23
+                                                                                      GOETHE-ZERTIFIKAT     C1
+                                                                                                      Prüfungsziele
+
+
+
+
+           5.2 Hörverstehen
+           Der Subtest dauert etwa 40 Minuten. Darin zeigen die Teilnehmenden, dass sie zwei
+           Hörtexte verschiedener Art verstehen können. Unterschiedliche Hörstile werden an dazu
+           geeigneten authentischen Texten geprüft.
+
+           Die beiden Texte aus den Bereichen Alltagskommunikation und Medien geben natürlich
+           gesprochene Sprache wieder. Sie sind selbstständig, d.h. ohne Verwendung von
+           Hilfsmitteln, zu erschließen. Einer der Texte ist dialogisch angelegt, der zweite weist
+           monologische Passagen auf. Die Gesamtlänge beider Texte beträgt circa 2200 Wörter.
+
+           Die Texte sind verschiedenen Quellen entnommen und repräsentieren verschiedene
+           Textsorten, z.B. Gespräch, Telefonat, Radiobericht oder Radiointerview. Zielpublikum der
+           Radiosendung ist in der Regel eine allgemein gebildete Zuhörerschaft; Fachkenntnisse
+           werden nicht vorausgesetzt. Hauptintentionen der Sprechenden sind z.B. informieren,
+           erklären, berichten, beschreiben, argumentieren, anleiten und Gefühle ausdrücken.
+           Als situative Einbettung sind dem Telefonat bzw. dem Gespräch Angaben über Kommuni-
+           kationspartner, -ort und -ziel und bei der Radiosendung Angaben zum Thema des Textes
+           vorangestellt.
+
+           Der Subtest Hörverstehen gliedert sich in zwei Aufgaben und umfasst insgesamt 20 Items.
+           Folgende Aufgabentypen werden angeboten:
+
+              Notizen machen und
+              Multiple-Choice-Items (dreigliedrig).
+
+
+
+
+Seite 24                                          Goethe-Zertifikat C1 Handbuch   061210
+Handbuch
+Testbeschreibung
+
+
+
+
+           Hörverstehen, Aufgabe 1:
+           Selektive Informationsentnahme
+
+           Aufgabe 1 prüft die Fähigkeit zur raschen und gezielten Mitschrift von Informationen aus            Prüfungsziel
+           einem Gespräch in Form von Notizen.
+
+           Diese Aufgabe besteht aus einem Gespräch von circa drei Minuten Länge. Das Gespräch ist             Prüfungsform
+           in authentischem Tempo gesprochen und weist einen relativ hohen Informationsgehalt auf.
+           Kommunikationspartner können Privatpersonen oder Geschäftsleute sein, wie z.B.
+           Veranstalter und Immobilienmakler. Nachdem die Teilnehmenden die zehn Items vor dem
+           Hören einmal gelesen haben, machen sie sich während des Hörens zu jedem der Items
+           stichwortartige Notizen. Der Text wird nur einmal im Ganzen gehört. Die Items folgen in
+           der Anordnung dem Textverlauf.
+
+                                                                                                12 Minuten     Arbeitszeit
+
+                Jede richtige Lösung wird mit einem Punkt bewertet. Punkte werden nur für Lösungen             Bewertung
+                              ohne inhaltlich entstellende Orthografie- oder Grammatikfehler vergeben.
+
+
+
+
+           Hörverstehen, Aufgabe 2:
+           Entnahme von Hauptaussagen und Einzelheiten
+
+           Aufgabe 2 prüft die Fähigkeit, die in einem gesprochenen Text enthaltenen Hauptaussagen             Prüfungsziel
+           und wichtige Einzelheiten zu verstehen.
+
+           Diese Aufgabe besteht aus einer Rundfunksendung vom Typ Magazin, Reportage, Interview               Prüfungsform
+           u.a. von circa zehn Minuten Dauer. Der Text ist in authentischem Tempo gesprochen,
+           passagenweise monologisch strukturiert und basiert auf einer gesprochenen Vorlage.
+           Neben Informationen kommen auch Meinungen zum Ausdruck. Kommunikationspartner
+           sind z.B. ein Radiosprecher und ein Experte.
+
+           Der Text wird zweimal gehört. Vor dem ersten Hören lesen die Teilnehmenden die zehn
+           Fragen im Stamm der jeweiligen Multiple-Choice-Items. Nachdem der Text einmal als
+           Ganzes abgespielt wurde, hören sie den Text in Abschnitten noch einmal. Beim zweiten
+           Hören lesen sie vor jedem Textabschnitt die dazugehörigen Items und wählen beim Hören
+           aus drei vorgegebenen Auswahlantworten diejenige aus, die den Textinhalt adäquat
+           wiedergibt.
+
+                                                                                                25 Minuten     Arbeitszeit
+
+                                                         Jede richtige Lösung wird mit 1,5 Punkten bewertet.   Bewertung
+
+
+
+
+                                  Goethe-Zertifikat C1 Handbuch   061210                                                      Seite 25
+                                                                                     GOETHE-ZERTIFIKAT     C1
+                                                                                                     Prüfungsziele
+
+
+
+
+           5.3 Schriftlicher Ausdruck
+           Der Subtest dauert 80 Minuten. Darin zeigen die Teilnehmenden, dass sie zwei schriftliche
+           Texte verschiedener Art erstellen können.
+
+           Der schriftliche Ausdruck wird in zwei Aufgaben mit unterschiedlichem Grad an
+           Lenkung geprüft. In Aufgabe 1 sollen die Teilnehmenden sich schriftlich zu einem Thema
+           äußern, in Aufgabe 2 sollen sie einzelne Äußerungen aus dem informellen in das formelle
+           Register übertragen. Die beiden Texte haben eine Gesamtlänge von circa 300 Wörtern.
+
+           Die Verwendung von Hilfsmitteln wie Wörterbuch oder Mobiltelefon ist nicht erlaubt.
+
+
+
+
+Seite 26                                         Goethe-Zertifikat C1 Handbuch   061210
+Handbuch
+Testbeschreibung
+
+
+
+
+           Schriftlicher Ausdruck, Aufgabe 1:
+           Freies Schreiben
+
+           Aufgabe 1 prüft die Fähigkeit zum Verfassen eines schriftlichen Textes zu einem vorgegebe-   Prüfungsziel
+           nen Thema. Dabei sollen sich die Teilnehmenden ausführlich, kohärent sowie partner- und
+           situationsadäquat schriftlich äußern.
+
+           Auf der Basis von jeweils fünf Leitpunkten sollen die Teilnehmenden einen Text von circa     Prüfungsform
+           200 Wörtern Länge verfassen. Das Thema wählen sie aus zwei kurz charakterisierten
+           Angeboten aus. Als Stimulus kann z.B. eine Grafik dienen. Kommunikative Ziele des
+           Schreibens sind zusammenfassen, vergleichen, informieren, beschreiben und Stellung
+           nehmen. Fachkenntnisse, wie sie etwa bei speziellen Geschäftsbriefen vorauszusetzen sind,
+           werden nicht erwartet.
+
+                                                                                         65 Minuten     Arbeitszeit
+
+
+           Schriftlicher Ausdruck, Aufgabe 2:
+           Registeradäquate Ausdrucksweise
+
+           Aufgabe 2 prüft, in welchem Maße die Teilnehmenden in der Lage sind, sich auf der Basis      Prüfungsziel
+           eines vorgegebenen Textes und gesteuert durch ein formelles Register korrekt sowie
+           partner- und situationsadäquat schriftlich auszudrücken.
+
+           Diese Aufgabe kombiniert zwei Fertigkeiten: Lesen und gelenktes Schreiben. Die Vorlage       Prüfungsform
+           für die Aufgabe zur registeradäquaten Ausdrucksweise besteht aus einer informellen E-Mail
+           oder einem informellen Brief sowie einem Lückentext, der in formellem Register abgefasst
+           ist. Die Teilnehmenden sollen die zehn Lücken im zweiten Text so füllen, dass die
+           Konventionen des formellen Registers eingehalten werden.
+
+           Die Vorlagen haben insgesamt eine Länge von circa 280 Wörtern. Adressaten sind
+           Institutionen des öffentlichen Lebens, Konferenzgäste, Geschäftspartner u.a. Fach-
+           kenntnisse, wie sie etwa bei speziellen Geschäftsbriefen vorauszusetzen sind, werden nicht
+           erwartet.
+
+                                                                                         15 Minuten     Arbeitszeit
+
+
+
+
+           Jede richtige Lösung wird mit 0,5 Punkten bewertet (siehe S. 40).                            Bewertung
+           Die Leistung des/der Teilnehmenden im Schriftlichen Ausdruck wird von jeweils zwei
+           geschulten Korrektoren/Korrektorinnen unabhängig voneinander anhand von vier
+           Kriterien bewertet.
+
+
+
+
+                                   Goethe-Zertifikat C1 Handbuch   061210                                              Seite 27
+                                                                                       GOETHE-ZERTIFIKAT       C1
+                                                                                                         Prüfungsziele
+
+
+
+
+           5.4 Mündlicher Ausdruck
+           Die mündliche Prüfung wird in der Regel als Paarprüfung, bei Bedarf aber auch als Einzel-
+           prüfung durchgeführt. Dieser Subtest dauert etwa 15 Minuten und die Teilnehmenden
+           sollen zeigen, dass sie sich auf der Basis von zwei Sprechanlässen mündlich ausdrücken
+           können. Dabei werden verschiedene kommunikative Ziele realisiert: z.B. beschreiben,
+           interpretieren, vergleichen, Stellung nehmen, Vorschläge machen, auf Äußerungen des
+           Gesprächspartners/der Gesprächspartnerin eingehen und eine Einigung erzielen.
+
+           Die Teilnehmenden sollen zeigen, dass sie in der Lage sind, sich klar strukturiert, flüssig
+           sowie situations- und partnerangemessen zu komplexen Themen zu äußern. Während die
+           erste Aufgabe monologisch angelegt ist, simuliert die zweite Aufgabe ein Problemlösungs-
+           gespräch, das auf spontanes, partnerorientiertes dialogisches Sprechen ausgerichtet ist.
+           Die Sprechanlässe und Stimuli sind verbaler Natur.
+
+           Unmittelbar vor der mündlichen Prüfung erhalten die Teilnehmenden eine Vorbereitungs-
+           zeit von 15 Minuten. In der Vorbereitungszeit können sie sich mit dem Material vertraut
+           machen und sich dazu Notizen machen. Die Verwendung von Hilfsmitteln wie Wörterbuch
+           oder Mobiltelefon ist nicht erlaubt.
+
+           Der Subtest Mündlicher Ausdruck gliedert sich in zwei Aufgaben.
+
+
+
+
+Seite 28                                           Goethe-Zertifikat C1 Handbuch   061210
+Handbuch
+Testbeschreibung
+
+
+
+
+           Mündlicher Ausdruck, Aufgabe 1:
+           Produktion
+
+           Aufgabe 1 prüft die Fähigkeit, sich zusammenhängend und frei mündlich auszudrücken.                Prüfungsziel
+           Auf der Basis eines Themas mit fünf Leitpunkten soll eine flüssige und gut strukturierte
+           Äußerung produziert werden. Die Teilnehmenden sollen zeigen, dass sie in der Lage sind,
+           über ein komplexes Thema circa drei bis vier Minuten zu sprechen, indem sie Beispiele aus
+           ihrer persönlichen Erfahrung schildern, Stellung nehmen, Vor- und Nachteile erläutern und
+           das Thema auf die Verhältnisse in ihrem Heimatland beziehen.
+
+           Auf diese Aufgabe können die Teilnehmenden sich anhand des Aufgabenblattes vor-                    Prüfungsform
+           bereiten, in der Prüfung allerdings müssen sie ihre Ausführungen frei vortragen, d.h. sie
+           dürfen nicht einen zusammenhängenden Text vom Blatt ablesen. Die Vorlage präsentiert
+           ein Thema sowie fünf Leitpunkte, die als Strukturierungshilfe für den Vortrag gedacht sind.
+           Die Leitpunkte sind nur als Anregung gedacht, d.h. die Teilnehmenden müssen nicht
+           zwingend auf alle Punkte eingehen. Außerdem müssen sie sich nicht an die vorgegebene
+           Reihenfolge der Leitpunkte halten.
+
+           In der Paarprüfung erhält jede/r Teilnehmende ein anderes Thema.
+
+                                                                     circa vier Minuten pro Teilnehmendem/r   Prüfungszeit
+
+
+           Mündlicher Ausdruck, Aufgabe 2:
+           Interaktion
+
+           Aufgabe 2 prüft die Fähigkeit zum spontanen Sprechen, zum Eingehen auf einen                       Prüfungsziel
+           Gesprächspartner/eine Gesprächspartnerin und zum Finden einer Lösung. Die Teilnehmen-
+           den sollen zeigen, dass sie in der Lage sind, die Vorgaben zu sichten und zu vergleichen
+           sowie Stellung dazu zu nehmen, Vorschläge zu machen und zu begründen, auf Gegen-
+           vorschläge zu reagieren, ihm/ihr Ratschläge zu geben, gemeinsam mit ihm/ihr Alternativen
+           abzuwägen und schließlich mit ihm/ihr zu einer Entscheidung zu kommen.
+
+           Diese Aufgabe besteht aus einem Gespräch, in dem zwei Teilnehmende (Paarprüfung)
+           oder eine/ein Teilnehmende/r mit einem der beiden Prüfenden (Einzelprüfung) auf der                Prüfungsform
+           Grundlage einer Vorgabe eine handlungsbezogene Aufgabe bearbeiten sollen, zum Beispiel
+           Angebote für ein Praktikum diskutieren.
+           Die Aufgabe wird durch drei Leitpunkte gelenkt.
+
+                                                                                         circa zehn Minuten
+                                                                                                              Prüfungszeit
+
+
+
+           Die Leistung eines/r jeden Teilnehmenden wird von zwei geschulten Prüfenden                        Bewertung
+           unabhängig voneinander anhand von fünf Kriterien bewertet (siehe S. 39).                           Aufgabe 1 und 2
+
+
+
+
+                                  Goethe-Zertifikat C1 Handbuch   061210                                                     Seite 29
+                                               GOETHE-ZERTIFIKAT   C1
+                                                             Prüfungsziele
+
+
+
+
+Seite 30   Goethe-Zertifikat C1 Handbuch   061210
+Handbuch
+Testbeschreibung
+
+
+
+
+                   6   Modellsatz
+
+                       Auf den folgenden Seiten finden sich Abbildungen
+                       der Prüfungsaufgaben mit den dazugehörigen
+                       Antwortbogen und Lösungen,
+                       die Kriterien, nach denen die produktiven Leistungen
+                       bewertet werden, sowie ein Beispiel einer Kandidaten-
+                       leistung mit Bewertung und Kommentierung.
+
+
+
+
+                                                                           Seite 31
+                                                                                                     GOETHE-ZERTIFIKAT            C1        Leseverstehen
+           Aufgabe 1      Dauer 25 Minuten                                                                                     Modellsatz   Kandidatenblätter
+Seite 32
+
+
+
+           Ergänzen Sie im folgenden Text die fehlenden Informationen.
+           Lesen Sie dazu den Artikel auf der gegenüberliegenden Seite. Schreiben Sie Ihre Lösungen zuerst auf dieses Blatt,
+           und übertragen Sie diese am Ende auf den Antwortbogen (1–10).                                                                                                    Das Geschäft mit den Etiketten
+                                                                                                                                                            Wie etikettiert man am sinnvollsten Medikamente? Mit Lösungsvorschlägen in seinem Koffer
+                                                                                                                                                            reist Robert Unglert zu Pharmaproduzenten in Deutschland, Österreich und der Schweiz.
+
+              Robert Unglert macht sein Geschäft mit        (0)   auf diversen Medikamenten.            0 Etiketten                                         Robert Unglert macht sein Geschäft nicht mit dem, was in der Packung drin ist, sondern mit
+                                                                                                                                                            dem, was auf der Packung drauf steht: Die Etiketten, die sein Arbeitgeber, die Schreiner GmbH &
+              Seine Kunden sind      (1)   in Deutschland, Österreich und der Schweiz. Zu               1                                                   Co. KG produziert, findet man auf vielen Medikamenten, so zum Beispiel auf Infusionsflaschen,
+              den Spezialitäten der Firma von Herrn Unglert gehören Etiketten auf Medi-                                                                     wie sie in Krankenhäusern und Kliniken verwendet werden. Das Unternehmen hat dafür speziel-
+                                                                                                                                                            le Etiketten mit integrierter Aufhängevorrichtung für die Infusionsflaschen entwickelt. Ärzte und
+              kamentenflaschen. Die Etiketten dienen zugleich zum (2)             der Infusions-        2                                                   Krankenschwestern finden damit die Aufhängevorrichtung immer genau dort, wo sie auch ge-
+                                                                                                                                                            braucht wird, nämlich direkt an der Medikamentenflasche.
+              flaschen und werden in vielen Kliniken verwendet.
+              Herr Unglert ist als   (3)     für die Kennzeichnung von Pharma-Produkten                                                                     Robert Unglert ist spezialisiert auf Lösungen für die Kennzeichnung von Pharmaprodukten und
+                                                                                                        3                                                   arbeitet seit Jahren mit Stammkunden zusammen. Regelmäßig fährt der 34-Jährige zu seinen
+              verantwortlich, er berät aber auch Kunden und ist für den Verkauf und die                                                                     Kunden von Berlin nach Bern und ist auch Gastgeber, wenn diese auf Besuch ins bayerische
+                                                                                                                                                            Oberschleißheim kommen. „Zwei Wochen unterwegs, zwei Wochen im Büro“ lautet seine Devi-
+                (4)    von Produkten zuständig. Für besonders wichtig hält Herr Unglert,                4                                                   se. Das, was ihn an seiner Arbeit am meisten fasziniert, ist sein direkter Einfluss auf die Kauf-
+                                                                                                                                                            entscheidung des Kunden: „Ich bin Berater, Verkäufer und Produktentwickler in einer Person.
+              dass die    (5)    mit seinen Gesprächspartnern gut funktioniert. Er muss die             5                                                   Ob ich es schaffe, den Kunden von unserem Produkt zu überzeugen, liegt einzig und allein
+              Sprache des Gegenübers beherrschen, um an die wichtigsten (6)              heran-         6                                                   daran, wie gut ich mit meinem Gesprächspartner kommunizieren kann“, erklärt Robert Unglert.
+
+              zukommen. Außerdem muss er sich durch persönliche Kontakte und mit                                                                            Je nachdem, welchen fachlichen Hintergrund sein Gesprächspartner mitbringt, muss er die
+                                                                                                                                                            Sprache des Gegenübers beherrschen. Besonders beim technischen Gespräch muss man sein
+              Hilfe von    (7)    über das Marktgeschehen auf dem Laufenden halten. Für                 7                                                   Fach sehr gut beherrschen, ansonsten kommt man gar nicht erst an die relevanten Informationen
+              seinen Erfolg ist es besonders wichtig, dass er weiß, welches Medikament                                                                      des Kunden heran. Marketingmanagern muss er aber ebenso gut erklären können, welche Vortei-
+                                                                                                                                                            le ihnen das Etikett für ihre Verkaufsstrategie bringt.
+                (8)    kommt.                                                                           8
+                                                                                                                                                            Aber auch über das Fachgespräch hinaus: Er muss über das Marktgeschehen generell informiert
+              Herr Unglert hat in München Mathematik und Physik studiert, bevor er bei                                                                      sein. Über Fachzeitschriften, Internet und persönliche Kontakte hält sich Robert Unglert ständig
+              der Firma Schreiner als Patentmanager        (9)    . Nachdem er sich auf zahl-                                                               auf dem Laufenden, welches Medikament zum Beispiel demnächst auf den Markt kommt, um
+                                                                                                        9
+                                                                                                                                                            dann für diese neuen Produkte Etiketten zu entwickeln. Bei Impfstoffen beispielsweise ist es hilf-
+              reichen Seminaren (10)         hatte, ging er schließlich in den Außendienst              10                                                  reich, wenn in mehrfacher Ausführung Etiketten am Fläschchen kleben, die die Ärztin oder der
+                                                                                                                                                            Arzt dann jeweils zur Dokumentation ins Impfbuch und in die Patientenkarte kleben kann.
+              und arbeitet seither in eigener Regie.
+                                                                                                                                                            In die Produktionsprozesse unterschiedlicher Etikettendrucke und Verpackungsmaterialien hat
+                                                                                                                                                            sich der gebürtige Münchner im Laufe seiner ersten Berufsjahre selber eingearbeitet. Nach
+                                                                                                                                                            seinem Mathematikstudium mit Nebenfach Physik an der Ludwig-Maximilians-Universität in
+                                                                                                                                                            München konnte er bei seinem heutigen Arbeitgeber zunächst als Patent- und Informationsmana-
+                                                                                                                                                            ger einsteigen. „Nach zwei Jahren habe ich mich dann immer stärker für die technische Seite in-
+                                                                                                                                                            teressiert“, erzählt er. Er nutzte auch die Möglichkeiten, in seiner Firma in der Forschung und
+                                                                                                                                                            Entwicklung mitzuarbeiten. Später besuchte er Fortbildungsseminare zum Thema Vertriebstätig-
+                                                                                                                                                            keit, bis er schließlich ganz in den Außendienst wechselte und seither in eigener Regie Kunden
+                                                                                                                                                            betreut.
+
+                                                                                                                                                            (Uni-Magazin)
+                                                                                                        GOETHE-ZERTIFIKAT     C1        Leseverstehen
+                                                                                                                           Modellsatz   Kandidatenblätter
+
+
+           Aufgabe 2       Dauer 30 Minuten                                                                                                                                                                                     Aufgabe 2          Dauer 30 Minuten
+                                                                                                                                                                                                        Beispiel
+           Lesen Sie bitte die vier Texte. In welchen Texten (A –D) gibt es Aussagen zu den Themenschwerpunkten 1–5 ?
+                                                                                                                                                                             hat alles in einem Chat. Wir haben dann ein bisschen hin und her geschrieben.
+                                                                                                                                                   Text B   Melli Angefangen
+                                                                                                                                                                  Meine Art gefiel ihm sehr gut, mein Bild nicht so.
+           1. Äußere Erscheinung des Partners / der Partnerin
+           2. gemeinsame Interessen                                                                                                                         Dann haben wir telefoniert, und es hat mächtig geknistert zwischen uns. Wir haben zwei Monate lang
+                                                                                                                                                            telefoniert, mächtig E-Mails ausgetauscht und sind uns so immer näher gekommen. Haben festgestellt,
+           3. Charakter / Verhalten des Partners / der Partnerin
+                                                                                                                                                            dass wir sehr ähnlich ticken, beide absolute Rap-Fans sind, alte Alben von den „Stones“ sammeln und
+           4. Eigene Wunsch- / Erwartungshaltung an den Partner / die Partnerin                                                                             am liebsten nachts spazieren gehen. Dann haben wir uns getroffen und zwei unbeschreiblich schöne
+           5. Bewertung der Beziehung danach – aus Sicht des Autors / der Autorin                                                                           Tage miteinander verbracht. Total umgeworfen hat mich, wie lieb und zärtlich er im Umgang mit mir
+                                                                                                                                                            war.
+           Bei jedem Themenschwerpunkt sind ein, zwei oder drei Stichpunkte möglich, insgesamt aber nicht mehr als                                          Danach bin ich in Urlaub gefahren. Kam zehn Tage später wieder und ... wir hatten uns irgendwie ver-
+           zehn. Schreiben Sie die Antworten direkt auf den Antwortbogen.                                                                                   loren. Er hatte sehr viele Probleme, außerdem funkte seine Ex-Freundin heftig dazwischen. Ich wurde
+                                                                                                                                                            zu einer absoluten Vertrauensperson für ihn. Allerdings war die Bedingung: Vertrauen voll, Liebe nein.
+           Bitte beachten Sie auch die Beispiele.                                                                                                           Nach drei weiteren Monaten war ich nervlich fix und fertig. Da hat meine Freundin massiv ein-
+                                                                                                                                                            gegriffen. „Lass sie in Ruhe. Lös deine Probleme selber“, hat sie zu ihm gesagt. Danach hab ich es mit
+                                                                                                                                                            einem anderen Mann versucht. Aber das blieb an der Oberfläche.
+                        0 Beispiel: Art des Kennenlernens                                                                                                   Nun bin ich wieder allein.
+            Text    A        ––––––––
+
+            Text    B      in einem Chat
+                                                                                                                                                                       Anfang hatte ich so meine Schwierigkeiten, mich auf ihn einzulassen. Denn von der
+                                                                                                                                                   Text C   Marina Am
+                                                                                                                                                                   Optik her war er eigentlich nicht wirklich mein Typ. Hinzu kam, dass ich mich ein
+            Text    C        ––––––––
+                                                                                                                                                            halbes Jahr vorher erst von jemandem getrennt hatte, und irgendwie hatte ich das Gefühl, noch nicht
+            Text    D      kam in unsere Klasse                                                                                                             wieder so weit zu sein, eine neue Beziehung einzugehen. Ich ließ ihn über meine Zweifel nicht im
+                                                                                                                                                            Unklaren. Doch er erklärte mir schon nach relativ kurzer Zeit, er habe sich total in mich verliebt.
+                                                                                                                                                            Wir hatten eine wirklich schöne Zeit, auch wenn wir uns nicht allzu oft sahen. Häufig hielt er Verab-
+                                                                                                                                                            redungen nicht ein, verschob sie oder sagte sie aus irgendwelchen Gründen ganz ab. Ich war oft sehr
+                        Was macht die große Liebe aus? Die anhaltende Dauer, die Heftigkeit, oder gar das traurige Ende?                                    kurz davor, mich wieder von ihm zu trennen. Manche Dinge, die er mir erzählte, kamen mir außerdem
+                        Darauf wird jeder eine andere Antwort finden. Vielleicht sind es nur einige romantische Abende,                                     sehr suspekt vor. Aber ich habe ihn nie wirklich darauf angesprochen. Vielleicht wollte ich die Wahr-
+                        ehe alles wieder vorbei ist. Vielleicht aber hält sie auch ein ganzes Leben.                                                        heit gar nicht wissen, denn ich fühlte, dass ich ihn liebte.
+                                                                                                                                                            Dann erfuhr ich, dass er nicht – wie er vorgegeben hatte – geschieden war, sondern noch mit seiner
+                                                                                                                                                            Frau und den Kindern zusammen lebte. Es endete schließlich alles in einem sehr bösen Streit, bei dem
+                                                                                                                                                            ich dann auch noch Angst vor ihm bekam, weil er sehr aggressiv wurde. Die Person, die ich für die
+                                                                                                                                                            Liebe meines Lebens gehalten hatte, existierte überhaupt nicht. Ich kann bis heute nicht verstehen, wie
+                                          erste große Liebe habe ich mit knapp dreizehn Jahren erlebt, und sie                                              ein Mensch so viel lügen und trotzdem noch ruhig schlafen kann. Nach einem solchen Erlebnis wird es
+           Text A           Jenny Meine
+                                  sollte fast zwei Jahre dauern. Für mich war es Liebe auf den ersten Blick. Ich                                            schwer werden, einem Mann erneut Vertrauen zu schenken.
+                            sah ihn zum ersten Mal und habe mich unsterblich verliebt. Daran hat sich bis heute nichts
+                            geändert.
+                            Ich denke, ich habe niemals wieder jemanden so bedingungs- und vorbehaltlos geliebt wie                                                                                                                Beispiel
+                            ihn. Es ging nicht um Kompromisse im alltäglichen Miteinanderleben – da war einfach nur
+                            diese tiefe Emotion. Hätte er sie doch nur auf der gleichen Ebene erwidert! Aber aus lauter
+                                                                                                                                                                             Jetzt, gut zehn Jahre später habe ich endlich meine große Liebe gefunden oder
+                            Verzweiflung, dass er mich nicht „wollte“, kam ich nach zwei Jahren schweren Herzens zu                                Text D      Chris         besser: Wieder gefunden. Damals kam sie in unsere Klasse und ich lernte sie als
+                            dem Ergebnis, dass ich mich „entlieben“ musste, denn meine Kraft war am Ende, die
+                                                                                                                                                               eine sehr gute „Freundin“ kennen, denn sie hörte einem echt zu und man konnte ihr einfach
+                            Vernunft musste siegen.
+                                                                                                                                                               alles anvertrauen. Im Laufe der Zeit aber merkte ich, dass sich von meiner Seite aus mehr als nur
+                            Jetzt bin ich verheiratet, habe Kinder, führe eine harmonische Ehe, liebe meinen Mann über
+                                                                                                                                                               Freundschaft entwickelt hatte. Sie hat wohl sehr genau gespürt, was ich ihr gegenüber empfand,
+                            alles. Vor kurzem habe ich nach 15 Jahren meine erste Liebe wieder getroffen – und es ist
+                                                                                                                                                               reagierte aber nicht. Als sie dann zwei Jahre später endlich doch den von mir so lange ersehnten
+                            nicht nur die Erinnerung an damals, die nachwirkt, die Gefühle sind ähnlich innig und
+                                                                                                                                                               Schritt tat und mir ihre Liebe gestand, war’s leider zu spät: Ich hatte mich dummerweise gerade
+                            vertraut. Unabhängig von meinen jetzigen Lebensumständen und obwohl ich auch heute
+                                                                                                                                                               wieder mit meiner Ex zusammengetan. Die Sache mit meiner Ex hielt aber nicht lange. Es fing
+                            keine Beziehung mit ihm anfangen könnte: Durch diese zwei Jahre damals bin ich geworden,
+                                                                                                                                                               erneut an zu kriseln, und ich trennte mich wieder von ihr. Ich war emotional ziemlich daneben
+                            was ich heute bin. So gesehen wird er mich ein Leben lang begleiten.
+                                                                                                                                                               und wandte mich an meine beste Freundin.
+                                                                                                                                                               Es kam, was kommen musste: Nach einer Weile gestand sie mir, dass sie mich noch immer liebt.
+                                                                                                                                                               Sie hatte seit damals keinen anderen gehabt. Und mir wurde auch klar, dass sich im Grunde an
+                                                                                                                                                               meinen Gefühlen für sie nichts geändert hatte. Jetzt sind wir schon ein ganzes Jahr zusammen.
+Seite 33                                                                                                                                                       Bei so vielen Umwegen und mit dieser Basis sollte es eigentlich für immer reichen.
+                                                                                                 Leseverstehen
+                                                                                                 Kandidatenblätter
+Seite 34
+
+           Aufgabe 3    Dauer 15 Minuten
+
+           Lesen Sie bitte den folgenden Text, und wählen Sie bei den Aufgaben 21–30 die Wörter, ( a , b , c oder d ),
+           die in den Satz passen. Es gibt jeweils nur eine richtige Antwort.
+           Übertragen Sie Ihre Lösungen anschließend auf den Antwortbogen.
+
+
+
+             Lernen mit PC und Internet – Unabhängig von Zeit und Ort
+
+             Alles online! PC und Internet werden im (0) von E-Learning             Beispiel: (0)
+             (Lernen mit Internet) eingesetzt. In der Praxis (21) das für die   a   Rahmen      Lösung: a
+             Teilnehmer, dass sie von zu Hause oder vom Arbeitsplatz aus        b   Rand
+                                                                                c   Gebiet
+             lernen können.
+                                                                                d   Gesichtspunkt
+             Online lernen (22) heute immer mehr Möglichkeiten und
+             Freiheiten. Neben dem Lernort kann auch das Lerntempo                  21                      26
+             ganz individuell dem Arbeitsalltag angepasst werden. Und da-       a   verheißt          a     entschiedenen
+             zu muss man kein Computerspezialist sein. Grundkenntnisse          b   bedeutet          b     bewussten
+             sind (23) , aber auch absolute PC-Neulinge werden zu Kurs-         c   befindet          c     entschlossenen
+             beginn von erfahrenen Kursleitern („Tutoren“) eingewiesen.         d   vermittelt        d     bestimmten
+             Jeder E-Learning-Kurs besteht aus zwei Phasen: Die erste Kurs-
+                                                                                    22                      27
+             phase beginnt vor Ort in einer Schule oder einem Institut mit
+                                                                                a   macht auf         a     mussten
+             einem Lehrer, eben dem sogenannten Tutor.                          b   öffnet            b     sollten
+             Dieser nutzt moderne Medien wie das Internet, um den               c   eröffnet          c     könnten
+             Lernstoff effizient zu vermitteln. (24) ist er auch der ganz       d   beginnt           d     würden
+             persönliche Trainer jedes Kursteilnehmers. Die zweite Kurs-
+             phase findet dann zu Hause oder am Arbeitsplatz direkt vor             23                      28
+                                                                                a   im Vorteil        a     darauf
+             dem Computer statt.
+                                                                                b   von Vorteil       b     damit
+              (25) zum E-Learning treffen sich die Kursteilnehmer mit           c   eine Bedeutung    c     davon
+             ihrem Tutor zu (26) Terminen regelmäßig in ihrer Schule oder       d   von Sinnen        d     dazu
+             im Institut. Neben Beratungsgesprächen, Konferenzen,
+             Hinweisen per E-Mail können sich die Schüler mit ihrem                 24                      29
+             Lehrer auch direkt über Chat, also über ein Gespräch am            a   Ehedem            a     Erst bald
+             Computer, austauschen. Bei der Ausstattung des PC, mit dem         b   Seitdem           b     Schon einmal
+                                                                                c   Nachdem           c     Schon bald
+             der Kursteilnehmer online lernen möchte, (27) bestimmte
+                                                                                d   Zudem             d     Erst neulich
+             Mindeststandards vorhanden sein: Fragen (28) beantworten
+             die Tutoren.                                                           25                      30
+              (29) beginnt wieder der Kurs „Europäischer Computerführer-        a   Zuzüglich         a     Umfassende
+             schein“. Dieser „Führerschein“ ist ein international               b   Beiläufig         b     Weite
+             anerkanntes Zertifikat, das vielseitiges Computerwissen            c   Zunehmend         c     Umgehende
+                                                                                d   Ergänzend         d     Umgängliche
+             bescheinigt. Der Kurs eignet sich für alle Einsteiger oder
+             Anwender mit Grundkenntnissen. In 200 Kursstunden
+             können dann auch Sie zum „Computerführerschein“
+             kommen. (30) Informationen gibt es im Internet unter
+             www.hwk-btz-online.de
+                                                                          GOETHE-ZERTIFIKAT             C1
+                                                                          Modellsatz · Kandidatenblätter
+
+
+
+                                    Aufgabe 2 (11–20)
+                                                1. Äußere Erscheinung des/r Partners/in
+                                    Text   A
+
+
+                                    Text   B
+
+
+                                    Text   C
+
+
+                                    Text   D
+
+
+                                                2. gemeinsame Interessen
+                                    Text   A
+
+
+                                    Text   B
+
+
+                                    Text   C
+
+
+                                    Text   D
+
+
+                                                3. Charakter / Verhalten des Partners / der Partnerin
+                                    Text   A
+
+
+                                    Text   B
+
+
+                                    Text   C
+
+
+                                    Text   D
+
+
+                                                4. Eigene Wunsch- / Erwartungshaltung an den/die Partner/in
+                                    Text   A
+
+
+                                    Text   B
+
+
+                                    Text   C
+
+
+                                    Text   D
+
+
+                                                5. Bewertung der Beziehung danach – aus der Sicht des/r Autors/in
+                                    Text   A
+
+
+                                    Text   B
+
+
+                                    Text   C
+
+
+                                    Text   D
+
+
+                                   max. 10 Punkte:
+           C1_Mod_LV2_Kand_Rueck
+Seite 35
+                                               1. Prüfende                             2. Prüfende                  Datum
+                                                                                              GOETHE-ZERTIFIKAT   C1      Leseverstehen
+                                                                                                             Modellsatz   Kandidatenblätter
+Seite 36
+
+           Aufgabe 1       Dauer 12 Minuten                                                                                                                                                                      Aufgabe 2         Dauer 25 Minuten
+
+           Notieren Sie Stichworte. Sie hören den Text einmal.                                                                       Sie hören den Text zweimal, zunächst einmal ganz, danach ein zweites Mal in Abschnitten.
+           Übertragen Sie Ihre Lösungen anschließend auf den Antwortbogen (1–10) .                                                   Kreuzen Sie die richtige Antwort ( a , b oder c ) an, und übertragen Sie am Ende die Lösungen
+                                                                                                                                     auf den Antwortbogen (11–20) .
+           Beispiele:        (01) Die Kochschule Glimm bietet über   30 verschiedene
+                                                                   __________________________________
+                                                                                     Kochseminare an.
+                                                                                                                                     Beispiel:            Paul Maar
+                             (02) Wie viele Personen können an so einem Seminar teilnehmen?
+                                                                                                                                                     a    glaubt, dass die heutigen Schulabsolventen schlecht lesen können.
+                                    Pro Seminar gibt es maximal 12 Teilnehmer
+                                  _________________________________________________ .                                                                b    ist Gast beim 5. Berliner Literaturfestival.
+                                                                                                                                                     c    ist Vater des bei Kindern bekannten Sams.                   Lösung: c
+
+
+
+                                                                                                                                            erreicht P. Maar bei seinen Lesungen die      a   Er fertigt Skizzen von den Kindern an.
+                                                                                                                                     11 Wie
+                                                                                                                                        Aufmerksamkeit seiner Zuhörer?                    b   Er greift zu einem Trick, um die Aufmerksamkeit der
+              1         Kochen ist nach Meinung von Frau Glimm das                                                                                                                            Kinder nach vorn zu holen.
+                        größte . . . . . . . .                                                                                                                                            c   Er unterstützt seinen Vortrag immer mit Zeichnungen.
+
+
+              2         Das sogenannte Start-Seminar ist . . . . . . . . . . .
+                        für den Besuch der weiteren Seminare.                                                                                                                             a   Dass die Mehrheit der anwesenden Kinder liest.
+                                                                                                                                     12 Was stellt P. Maar bei seinen Lesungen fest?      b   Dass ein Drittel der deutschen Schüler Lesen für
+                                                                                                                                                                                              Zeitverschwendung hält.
+              3         Womit kocht man in der Kochschule                                                                                                                                 c   Dass sich die Kinder ihre Bücher in der Bibliothek
+                        Glimm ausschließlich?                                                                                                                                                 ausleihen.
+
+
+              4         Nennen Sie den Inhalt von zwei der
+                        angebotenen Kochseminare!                                                                                                                                         a   Besser als Vorlesen ist, selbst kleine Geschichten zu
+                                                                                                                                     13 Was sagt P. Maar zum Vorlesen?                        erfinden.
+              5         Bei den Weinseminaren lernt man vor allem,                                                                                                                        b   Der frühe Kontakt zum Buch ist für Kinder ungeheuer
+                        . . . . . . . . . , aber nicht nur.                                                                                                                                   wichtig.
+                                                                                                                                                                                          c   Er hält es für wichtig, dass schon ganz kleinen Kindern
+                                                                                                                                                                                              vorgelesen wird.
+              6         Für die Teilnahme an einem Weinseminar
+                        zahlt man . . . . . .
+
+                                                                                                                                               hält P. Maar Geschichten erzählen für      a   Weil das Kind dadurch lernt, was eine Geschichte ist.
+              7         Bei den Wein-Reisen erfolgt die Anreise . . . . . .                                                          14 Warum
+                                                                                                                                        wichtig?                                          b   Weil Kinder so lernen, dass eine Geschichte ein gutes
+                                                                                                                                                                                              Ende hat.
+                        Außer Koch- und Weinseminaren und                                                                                                                                 c   Weil ein kleines Kind Geschichten für seine
+              8                                                                                                                                                                               Entwicklung braucht.
+                        Wein-Reisen organisiert man an der
+                        Kochschule Glimm auch . . . . . .
+
+
+              9         Nennen Sie zwei Produkte aus dem Angebot                                                                            vollzieht sich der Schritt vom Zuhören        a   Wer gut und aufmerksam zugehört hat, wird
+                                                                                                                                     15 Wie
+                                                                                                                                        zum Selberlesen?                                      automatisch zum passionierten Leser.
+                        dieser Tage!
+                                                                                                                                                                                          b   Wer im Vorschulalter regelmäßig Geschichten hört, will
+                                                                                                                                                                                              die später selber lesen.
+            10          Unter www.glimm.at findet man eine ausführliche                                                                                                                   c   In der Schulzeit erfährt ein Kind, dass es seine
+                                                            .......                                                                                                                           geliebten Geschichten jetzt selber lesen kann.
+                                                                                                                                                                                                           GOETHE-ZERTIFIKAT         C1
+                                                                                                   GOETHE-ZERTIFIKAT               C1
+                                                                                                                                Modellsatz
+                                                                                                                                                                                                           Modellsatz · Kandidatenblätter
+           Aufgabe 2     Dauer 25 Minuten
+
+
+
+                                                                                                                                                                    Familienname
+
+                Was unterscheidet eine Geschichte im            a   Die vorgelesene Geschichte prägt sich besser ein.                                               Vorname
+           16   Fernsehen von vorgelesenen oder erzählten       b   Geschichten vorlesen oder erzählen dauert viel länger.
+                                                                                                                                                                    Geburtsdatum                               Geburtsort                                          Prüfungsteilnehmer-Nr.:
+                Geschichten?                                    c   Geschichten im Fernsehen lassen sich besser
+                                                                                                                                                                    Prüfungsort /
+                                                                    nacherzählen.                                                                                   Institution
+
+                                                                                                                                                                    Datum
+
+
+
+
+                                                                a   hat es der Erzähler in der Hand, ob sich die Kinder                                                                   Hörverstehen · Antwortbogen
+           17 Bei der gelesenen oder erzählten Geschichte ...       düstere, schreckliche Bilder ausmalen.
+                                                                b   malt sich das Kind die Bilder dazu in der Fantasie selbst
+                                                                    aus.                                                                                             Aufgabe 1                                                                                                         Punkte
+                                                                c   wird die Fantasie durch die Bilder in der Geschichte
+                                                                    vorgeformt.                                                                                       1
+
+                                                                                                                                                                      2
+
+                                                                                                                                                                      3
+                                                                a   Bücher ohne Bilder werden meist ungelesen in die
+           18 Was sagt P. Maar zu Buchillustrationen?               Bibliothek zurückgebracht.                                                                        4
+                                                                b   Kinder wollen Illustrationen in ihren Büchern.
+                                                                c   In der Bücherei wird das Regal mit nicht illustrierten                                            5
+                                                                    Büchern kaum beachtet.
+                                                                                                                                                                      6
+
+                                                                                                                                                                      7
+
+                                                                a   Kinder brauchen Geschichten aus ihrer eigenen                                                     8
+           19 Was ist für Kinder wichtig zu lesen?                  Alltagswelt.
+                                                                b   Kinder sollten das lesen, was ihrer Neigung entspricht.                                           9
+                                                                c   Kinder tauchen beim Lesen gern in eine Fantasiewelt ein.
+                                                                                                                                                                     10
+
+
+
+                                                                                                                                                                     Aufgabe 2                                                                     Aufgabe 1 max. 10 Punkte:
+                  für Geschichten schätzt P. Maar selbst am     a   Geschichten, die Alltagswelt und Fantasie miteinander                                                                                                                              (1–10)
+           20 Was
+              meisten?                                              verquicken.                                                                                      11     a         b      c        16   a    b       c
+                                                                b   Geschichten, die vor allem witzig sind.
+                                                                c   Geschichten, in denen das Kind die Hauptperson                                                          a         b      c             a    b       c
+                                                                                                                                                                     12                               17
+                                                                    begleiten kann.
+                                                                                                                                                                     13     a         b      c        18   a    b       c
+                                                                                                                                                                                                                                      Aufgabe 2 Lösungen:                    x 1,5 =
+                                                                                                                                                                            a         b      c             a    b       c
+                                                                                                                                                                                                                                         (11–20)
+                                                                                                                                                                     14                               19
+
+                                                                                                                                                                     15     a         b      c        20   a    b       c           Gesamtergebnis Hörverstehen:                    /25 Punkte
+                                                                                                                                                                                                                                                  Aufgaben 1 + 2
+
+Seite 37                                                                                                                                     C1_Mod_Hörverst_Kand
+
+                                                                                                                                                                                    1. Prüfende                       2. Prüfende                      Datum
+                                                                                                          GOETHE-ZERTIFIKAT                C1        Hörverstehen
+                                                                                                                                        Modellsatz   Prüferblätter
+Seite 38
+
+           Transkription zum Hörverstehen       Aufgabe 1
+
+           Telefongespräch über Koch- und Weinseminare
+
+
+           Julia Glimm:     Kochschule Glimm, guten Tag!                                                                                                         Emil Schmank:   Veranstalten Sie auch Wein-Reisen?
+           Emil Schmank:    Ach, guten Tag, Frau Glimm. Mein Name ist Emil Schmank. Ich habe Ihre Nummer von Herrn Gundila,                                      Julia Glimm:    Das muss Ihnen Herr Gundila verraten haben. Ja, die organisiert auch mein Mann, seine Reisen sind ein
+                            Karl Gundila, bekommen.                                                                                                                              unvergessliches Erlebnis.
+           Julia Glimm:     Ah ja, Herr Gundila hat schon ein paar unserer Kurse besucht …                                                                       Emil Schmank:   Reist man da mit einem Bus?
+           Emil Schmank:    … und war sehr zufrieden. Deswegen hat er mich sofort an Sie verwiesen, als ich ihm neulich erzählte,                                Julia Glimm:    Nein, die Anreise erfolgt mit dem eigenen Auto. Vor Ort fahren wir dann mit dem Bus zu den Wein-
+                            dass ich jetzt, wo ich pensioniert bin und viel Zeit habe, gern Seminare über gutes Essen und gute Weine                                             gütern. Wir wohnen in kleinen, feinen Hotels mit außergewöhnlicher Atmosphäre. Die Restaurants mit
+                            besuchen würde.                                                                                                                                      den Degustationsmenüs sind ganz besondere Geheimtipps.
+           Julia Glimm:     Dann sind Sie bei uns an der richtigen Adresse, Herr Schmank, denn Genießen, so meinen wir, gehört zu                                Emil Schmank:   Und was sind so Ihre Lieblings-Reiseziele?
+                            den schönsten Dingen der Welt. Gutes Essen, dazu der passende Wein, was will man mehr?                                               Julia Glimm:    Bei uns in Österreich die Wachau, die Steiermark und das Burgenland, Piemont und Trentino in Italien,
+           Emil Schmank:    Fangen wir mit dem Essen an. Herr Gundila war von der Vielfalt Ihrer Kochseminare beeindruckt.                                                       und natürlich auch die Region um Bordeaux in Frankreich.
+           Julia Glimm:     Völlig zu Recht. Kochen ist das größte Vergnügen, und wir bieten über 30 verschiedene Themenschwer-                                  Emil Schmank:   Da würde ich auch gerne hinfahren. Gibt es sonst noch etwas Interessantes, was Sie mir mitteilen könnten?
+                            punkte an.                                                                                                                           Julia Glimm:    O ja, ich möchte Sie unbedingt auf unsere Einkaufstage hinweisen.
+           Emil Schmank:    Und wie sieht das im Einzelnen aus?                                                                                                  Emil Schmank:   Einkaufstage? Was gibt es da zu kaufen? Wein?
+           Julia Glimm:     Pro Kurs gibt es maximal 12 Teilnehmer, doch meistens sind es 6 bis 8. Oft kommen kleine Gruppen ge-                                 Julia Glimm:    Nee nee, nicht bloß Wein. Den natürlich auch, aber in erster Linie geht es um Produkte aus biologischem
+                            schlossen zu uns, das macht dann noch mehr Spaß, weil man einander schon gut kennt.                                                                  Anbau, eben die Produkte, die wir auch bei unseren Kursen verwenden.
+           Emil Schmank:    Und wie lange dauert das?                                                                                                            Emil Schmank:   Und die gibt es nicht im Supermarkt oder im Bioladen?
+           Julia Glimm:     Alle Seminare sind Ein-Tages-Seminare, sie fangen um 9 Uhr an und gehen bis 15 Uhr. Natürlich finden                                 Julia Glimm:    Diese außergewöhnliche Qualität kann man nicht überall in Österreich bekommen. Deshalb holen wir
+                            Sie in der Regel an Wochenenden statt, aber manchmal gibt es auch mittwochs etwas.                                                                   zweimal im Jahr, jeweils an einem Wochenende – Freitag, Samstag und Sonntag von 14 bis 20 Uhr – die
+           Emil Schmank:    Und ist die Reihenfolge festgelegt, in der man diese Kurse besuchen muss?                                                                            Lieferanten zu uns ins Haus. So haben Sie die Gelegenheit, alles konzentriert auf einem Platz kaufen zu
+           Julia Glimm:     Eigentlich nicht. Nur das sogenannte Start-Seminar muss als Erstes besucht werden. Es ist sozusagen                                                  können.
+                            Voraussetzung für alle weiteren Treffen. Wir kochen ein 4-gängiges Menü, sprechen über die Qualität der                              Emil Schmank:   Und das wäre?
+                            Lebensmittel, die Einkaufsquellen und das richtige Werkzeug in der Küche.                                                            Julia Glimm:    Käsespezialitäten aus dem Tölzer Kasladen, Wildlachs aus Alaska, frisches Gemüse vom Ökohof
+           Emil Schmank:    Verstehe. Und sonst?                                                                                                                                 Feldinger, frei laufende Wildmasthühner, Bio-Brot, Süßes aus der Konditorei Braun in Hallein und, wie
+           Julia Glimm:     Also, bei uns lernen und üben Sie Tricks, die in keinem Kochbuch zu finden sind. Aber das Wichtigste ist:                                            gesagt, unser gesamtes Weinsortiment.
+                            es wird nur mit hochwertigen, regionalen Grundprodukten gekocht, nach dem Motto „Für uns ist das                                     Emil Schmank:   Eine letzte Frage: Wie kann ich erfahren, wann was stattfindet?
+                            Beste gerade gut genug“.                                                                                                             Julia Glimm:    Eine ausführliche Terminübersicht finden Sie auf unserer Website, www.glimm.at. Wenn Sie Fragen ha-
+           Emil Schmank:    Und ich nehme mal an, dass das alles nicht kostenlos ist?                                                                                            ben oder sich zu einem der Seminare anmelden wollen, können Sie uns eine E-Mail schicken oder uns
+           Julia Glimm:     Natürlich nicht. Das Start-Seminar kostet 75 Euro, alle weiteren Seminare kosten jeweils 115 Euro.                                                   anrufen.
+           Emil Schmank:    Erzählen Sie mir doch bitte was zu den Inhalten Ihrer Veranstaltungen.                                                               Emil Schmank:   Vielen Dank für die freundliche Beratung, Frau Glimm. Sie werden bestimmt wieder von mir hören.
+           Julia Glimm:     Also … Wir fangen mit Brotbacken an, machen weiter mit kalten Vorspeisen und Salaten, warmen Vorspei-                                Julia Glimm:    Würde mich echt freuen, Herr Schmank. Und richten Sie Herrn Gundila herzliche Grüße aus!
+                            sen und Suppen, Nudelgerichten, diversen Fleisch- und Fischgerichten, Geflügel und Wild und schließen                                                Auf Wiederhören!
+                            ab mit kalten Desserts, Torten und Kuchen.                                                                                           Emil Schmank:   Werde ich gerne tun. Auf Wiederhören, Frau Glimm!
+           Emil Schmank:    Herr Gundila hatte recht, bei Ihnen ist wirklich alles dabei.
+           Julia Glimm:     Und da, wie gesagt, zum guten Essen ein guter Wein passt, organisiert mein Mann Jakob entsprechende
+                            Wein-Seminare, um aus Weinliebhabern Weinkenner zu machen.
+           Emil Schmank:    Da lernt man also, welcher Wein zu welchem Essen passt?
+           Julia Glimm:     Nicht nur. Man wird auch vertraut gemacht mit den einzelnen Weinanbaugebieten und den typischen
+                            Sorten und Weinen. Der Jakob ist ein profunder Weinkenner. Er informiert Sie über die neuesten Trends
+                            und entdeckt die besten Winzer, die bislang noch Geheimtipps sind.
+           Emil Schmank:    Und wie sind diese Wein-Seminare konzipiert?
+           Julia Glimm:     Ähnlich wie die Koch-Kurse. Das heißt, es gibt das Basis-Weinseminar, als Grundstock für die weiteren
+                            Kurse, in deren Mittelpunkt jeweils Weine aus Österreich, Italien, Frankreich, Spanien und Portugal und
+                            aus der Neuen Welt stehen.
+           Emil Schmank:    Sind das auch eintägige Veranstaltungen?
+           Julia Glimm:     Ja, von 13 bis 19 Uhr. Die Teilnahme kostet übrigens jeweils 115 Euro. Und bei uns können Sie die besten
+                            italienischen und österreichischen Weine auch direkt kaufen.
+                                                                                                                    GOETHE-ZERTIFIKAT                   C1        Hörverstehen
+                                                                                                                                                     Modellsatz   Prüferblätter
+
+
+           Transkription zum Hörverstehen          Aufgabe 2
+
+           Die Bedeutung des Vorlesens für Kinder
+
+
+           Maja           … am Samstag, da kommt das „Sams“. Das Sams ist ein freches kleines Wesen in einem Taucheranzug, mit                                                                                                                      (Fragen 17 – 20)
+           Ellmenreich:   Schweinsnase und blauen Wunschpunkten im Gesicht. Der Kinderbuch-Klassiker von Paul Maar, millionenfach                                             Ellmenreich:   Also eine nicht wirklich zu gebrauchende Konkurrenz, die aus dem Fernsehen kommt!
+                          gekauft, gelesen, vorgelesen, gemalt.                                                                                                               Maar:          Ja, also viel, viel tiefer und elementarer ist die gelesene oder die erzählte Geschichte, bei der sich das Kind seine
+                          Am Sams und an Paul Maar kann es also nicht liegen, dass laut Pisa-Studie 25 Prozent der Schulabsolventen                                                          Bilder selber schaffen muss. Also wenn ich in einer Geschichte erzähle – jetzt nehme ich ein Märchen von
+                          schlecht lesen können. Beim 5. Literaturfestival in Berlin liest Paul Maar heute Nachmittag, jetzt aber ist er zu                                                  einem Prinzen, der sich in einem dunklen Dornenwald verirrt und kaum noch hinauskommt. Dann muss sich das
+                          Gast hier. Ich freue mich ganz besonders, guten Morgen.                                                                                                            Kind den Wald vorstellen. Und jedes Kind wird diesen düsteren Dornenwald gerade so schrecklich machen, wie es
+                                                                               (Fragen 11–13)                                                                                                ihn noch aushalten kann. Anders beim Fernsehen: Da sehen alle Kinder denselben Wald und je nachdem, wie der
+           Maar:          Guten Morgen.                                                                                                                                                      Regisseur entschieden hat, ist es ein lichter oder eher ein dunkler Wald. Und die Fantasie wird gewissermaßen vor-
+           Ellmenreich:   Herr Maar, ist das so eine klassische Autorenlesung heute Nachmittag? Sie an einem Tisch mit einem Glas Wasser                                                     geformt.
+                          vor einem Mikrofon und einer ganzen Menge aufmerksam hörender Zuschauer und Zuhörer?                                                                Ellmenreich:   Sie sind nicht nur Autor, sie sind auch Illustrator und haben viele Ihrer Bücher selbst mit Bildern ausgestattet, ha-
+           Maar:          Es wird wahrscheinlich so in diese Richtung gehen. Das einzige, was mich vielleicht von einem anderen Schriftstel-                                                 ben das Sams zum Beispiel gemalt. Ist das so eine Art Starthilfe, so ein Bild, um die Fantasie erst richtig in Gang
+                          ler unterscheidet, ist die Tatsache, dass da auf der Bühne ein Flipchart steht. Ich habe gehört, es werden etwa 400                                                zu bringen?
+                          Kinder im Saal sitzen; und um die Aufmerksamkeit nach vorne zu holen, da genügt es oft, eine kleine Skizze zu ma-                                   Maar:          Ja, es gibt eine Untersuchung, dass Kinder Bücher, die nicht illustriert sind, ablehnen. Ich habe das selbst auch beob-
+                          chen, und die Kinder staunen manchmal mit offenem Mund tatsächlich, so schnell kann der zeichnen oder so toll.                                                     achtet in Büchereien; nach meiner Lesung in der Stadtbibliothek beobachte ich natürlich ein bisschen die Kinder. Es
+                          Und dann gucken sie und dann schauen sie schon nach vorne und dann kann man anfangen vorzulesen. Es ist einfa-                                                     kommt sehr auf das Titelbild an. Die Kinder ziehen das Buch aus dem Regal, schauen es an und stellen es wieder
+                          cher, als wenn ich sage: Hallo, ich bin Paul Maar, jetzt lese ich euch etwas vor.                                                                                  hin, ohne sich überhaupt darum zu kümmern, wovon die Geschichte handelt und wer das geschrieben hat. Und
+           Ellmenreich:   Sie haben also Zuhörer und Zuschauer. Das sind aber ja nicht immer gleich begeisterte Leser. Einer Untersuchung                                                    wenn sie das auch noch durchblättern und dann feststellen, da sind ja gar keine Bilder drin, dann kommt das sofort
+                          zufolge sagt ein Drittel der deutschen Schüler, Lesen sei Zeitverschwendung. Was macht das Lesen so unattraktiv                                                    wieder zurück.
+                          für Kinder Ihrer Meinung nach?                                                                                                                      Ellmenreich:   Welche Geschichten haben Sie geschrieben, was ist das Wichtige, was muss man Kindern erzählen? Und was müs-
+           Maar:          Also, ich lerne natürlich immer nur die Kinder kennen, die gerne lesen. Wenn ich nachmittags in die Stadtbibliothek                                                sen Kinder lesen?
+                          komme, um vorzulesen, dann weiß ich, es sind die Kinder, die sowieso zweimal in der Woche sich Bücher auslei-                                       Maar:          Was müssen Kinder lesen? Das, würde ich sagen, kann man nicht festlegen. Es gibt sicherlich Kinder, die hauptsäch-
+                          hen. Und die lerne ich kennen. Etwas anderes ist es, wenn ich in Klassen vorlese. Dann - wenn ich mich dann mit                                                    lich Sachbücher lesen und es ist dann genau richtig für sie, weil sie so veranlagt sind. Wieder andere Kinder wollen
+                          den Kindern unterhalte, dann stelle ich fest, also zwei Drittel der Kinder kennen meine Bücher oder lesen über-                                                    sich in den Geschichten möglichst wieder erkennen. Und andere lieben fantastische Geschichten, wo sie einfach
+                          haupt. Es läuft meistens so, wenn ich sage, wer von euch liest, dann melden sich erst mal alle. Und wenn ich dann                                                  vielleicht auch aus einer schwierigen Situation ausweichen können in eine Fantasiewelt, in der es ein gutes Ende
+                          aber nachfrage, was hast du denn gelesen? Und dann stellt sich schon heraus, na ja, eigentlich gar nichts, ja, oder                                                gibt.
+                          ein Comicheft habe ich angeschaut zuletzt. Ich stelle nur fest, dass dieses Vorlesen in der Klasse manchmal so ein                                                 Ich kann von mir selbst sagen, ich liebe Geschichten, die realistisch anfangen, wo ich erst versuche, eine ganz nor-
+                          richtiges Aha-Erlebnis ist für einige Kinder.                                                                                                                      male, realistische Alltagssituation ziemlich präzise zu beschreiben. Das Kind weiß dann: Wer ist die Hauptperson?
+           Ellmenreich:   So ein Anstoß, der fehlt in vielen Familien. Eine andere Studie der Stiftung Lesen, die sagt aus, dass nur noch in                                                 Wo wohnt sie? Wie wohnt sie? Was hat sie für einen Beruf? Was hat sie für Eigenschaften? Und in diese ganz nor-
+                          jeder dritten Familie vorgelesen wird. Ist also eigentlich keine Hoffnung in Sicht für Kinder, denen nicht vorgele-                                                male Welt kommt dann irgendein fantastisches Element und verändert die Wirklichkeit. Und hinterher, wenn dieses
+                          sen wird?                                                                                                                                                          Wesen wieder geht, hat es die Menschen verändert zurückgelassen.
+           Maar:          Na ja, es ist schon schwierig, also ich finde, dass Vorlesen ungeheuer wichtig ist. Man soll selbst schon zwei- oder                                               Und ich denke, das ist auch noch etwas, was ich beherzige bei meinen Geschichten: Ich denke, man sollte mit sehr
+                          dreijährigen Kindern winzige Geschichten erzählen, am besten frei erzählen, damit man nicht immer in das Buch                                                      viel Witz und mit viel Humor eine Geschichte erzählen.
+                          blicken muss. Wenn man keine erfinden kann, dann könnte man ja vielleicht eine einfache Geschichte vorher erst                                      Ellmenreich:   Der Kinder- und Jugendbuchautor Paul Maar, Erfinder des rüsselnasigen Sams.
+                          lesen als Erwachsener, als Großvater, als Eltern, als Tante und sie dann frei erzählen.                                                                            Ich danke Ihnen ganz herzlich.
+                                                                               (Fragen 14 – 16)
+                                                                                                                                                                                                                                                                                           Deutschlandradio Kultur
+                          Also Geschichten erzählen ist insofern sehr wichtig – meine ich, das ist meine Überzeugung – als ein kleines Kind
+                          ja noch gar nicht wissen kann, was das ist, eine Geschichte. Also, es hört Alltagsdialoge, es hört Gespräche, aber das
+                          sind ja alles keine Geschichten. Es muss sich erst im Kopf so ein Muster bilden, eine Geschichte hat einen Anfang,
+                          hat einen Höhepunkt, dann geht es zum Schluss. Und wie bei einer Symphonie, wo man schon bei den letzten fünf,
+                          sechs Takten merkt, so, jetzt kommt der Schluss, so ist es auch bei Geschichten, dass man merkt, aha, jetzt kommt
+                          das gute Ende.
+                          Und wenn man einem Kind fünf, zehn oder auch zwanzig Geschichten erzählt hat zwischen dem dritten und dem
+                          fünften oder dem sechsten Lebensjahr, ich glaube, da entsteht fast so etwas wie eine Sucht, diese Geschichten wei-
+                          ter zu hören, andere Geschichten zu hören. Und wenn dann mit sechs, sieben oder acht das Geschichtenerzählen
+                          aufhört und das Kind aber begreift, ich kann ja Geschichten nachlesen, weil ich inzwischen lesen kann, dann ist
+                          das, glaube ich, der goldene Weg, der Königsweg zum Buch.
+           Ellmenreich:   Ich denke manchmal, das ist so eine Art Sollbruchstelle, der Schritt vom guten und aufmerksamen Zuhören zum
+                          wirklich passionierten „Selberlesen“, den schafft nicht jeder.
+           Maar:          Es schafft nicht jeder, ich weiß auch nicht, ob es jeder schaffen muss. Es ist natürlich so, dass es sehr viel einfacher
+                          ist, den Fernseher anzustellen, sich davor zu setzen und sich eine Geschichte anzuschauen. Wobei es halt auch, weil
+                          Sie diese Untersuchung erwähnen, Untersuchungen gibt, dass man Kindern eine Geschichte vorliest und eine
+                          Geschichte im Fernsehen zeigt, und nach vier Wochen, nach acht Wochen, nach zwei Monaten sie nacherzählen
+                          lässt. Die erzählte oder vorgelesene Geschichte bleibt viel länger und viel präziser im Gedächtnis.
+Seite 39
+                                                                                                    GOETHE-ZERTIFIKAT   C1      Schriftlicher Ausdruck
+           Aufgabe 1B    Dauer: 65 Minuten                                                                         Modellsatz   Kandidatenblätter                                                                        Aufgabe 2        Dauer: 15 Minuten
+Seite 40
+
+
+
+                                                                                                                                           Frau Hanna Wiechert aus Fürth hat gestern eine Aktentasche mit wichtigen Dokumenten in einem Taxi liegen las-
+                                                                                                                                           sen. Heute hat ihr der Taxifahrer die Tasche persönlich übergeben. Aus diesem Grund schreibt Frau Wiechert heute
+                                                                                                                                           zwei Briefe: einen an ihre Schwester in Kiel und einen an den städtischen Taxi-Verband.
+                                                                                                                                           Für die Aufgaben 1–10 füllen Sie die Lücken. Verwenden Sie dazu eventuell die Informationen aus dem ersten
+                                                                                                                                           Brief. Schreiben Sie Ihre Lösungen auf den Antwortbogen. In jede Lücke passen ein oder zwei Wörter.
+
+
+
+
+                                                                                                                                                           Glück gehabt !
+
+
+                                                                                                                                                Liebe Karin,
+                                                                                                                                                wie geht’s, wie steht’s? Alles in Ordnung? Du merkst, ich bin heute besonders guter Laune. Gestern
+                                                                                                                                                Abend sah es jedoch ganz anders aus: Ich war nämlich am Vormittag geschäftlich in Nürnberg und als ich
+                                                                                                                                                um halb elf aus dem Zug stieg, war ich so müde, dass ich nicht auf die Straßenbahn warten wollte.
+                                                                                                                                                Ich stieg in ein Taxi und ließ mich nach Hause fahren. Beim Aussteigen ist es dann passiert: Ich habe
+                                                                                                                                                meine Handtasche gepackt und meine Aktentasche, voll mit wichtigen Geschäftspapieren, lag noch auf
+                                                                                                                                                dem Rücksitz!
+                                                                                                                                                Ich habe sofort die Polizei verständigt. Die hat mir die Nummer vom Fundbüro gegeben, aber um diese
+                                                                                                                                                Uhrzeit war schon alles zu. Heute Morgen wollte ich zum Bahnhof fahren und mein Glück erneut versu-
+                                                                                                                                                chen, da klingelte es an meiner Tür. Ich mache auf und wer steht vor mir? Der Taxifahrer von gestern mit
+                                                                                                                                                meiner Aktentasche in der Hand! Ich hätte ihn umarmen und küssen können, so glücklich war ich.
+           Schreiben Sie eine Stellungnahme zu folgenden Punkten:                                                                               Sei umarmt
+                                                                                                                                                deine vergessliche Schwester
+                                                                                                                                                Hanna
+                        Freizeitverhalten                            Unterschiede zwischen
+                        der älteren Generation                       Jungen und Mädchen
+
+                                                                                                                                                    Beispiel (0)   : geehrte
+                                 Ergebnisse                                             Persönliche                                                 An den Taxi-Verband in Fürth
+                   Vergleich der                                                                         ten
+                                  atland                                                Freizeitaktivitä                                            Sehr (0) Damen und Herren,
+                   mit dem Heim
+                                                    Ergebnisse der Grafik                                                                           heute (1) ich mich an Sie, um einen Ihrer Mitarbeiter zu loben. Es kommt ja heutzutage nur
+                                                                                                                                                    noch (2) vor, dass man sich auf hilfreiche Mitmenschen (3) kann. Herr Köbe gehört
+                                                                                                                                                      (4) diesen hilfsbereiten Menschen.
+                                                                                                                                                    Ich hatte gestern Nacht auf der Heimfahrt mit dem Taxi meine Aktentasche auf den Rücksitz
+                                                                                                                                                    gelegt und dort liegen (5) . Der Fahrer hätte die Tasche ohne Weiteres wegwerfen, für sich
+                                                                                                                                                    behalten oder sonst etwas damit tun (6) . Stattdessen war es ihm (7) , sie mir persönlich
+                Hinweise:                                                                                                                           zu übergeben. Da es schon spät war, hat er sich (8) sofort bei mir gemeldet, sondern bis
+                Bei der Beurteilung wird u. a. darauf geachtet,                                                                                     zum nächsten Morgen gewartet, um mir die Tasche nach Hause zu bringen. (9) nur alle so
+                – ob Sie alle Inhaltspunkte berücksichtigt haben,                                                                                   denken und handeln würden wie Herr Köbe!
+                – wie korrekt Sie schreiben,                                                                                                        Mit besten (10) von einer zufriedenen Kundin
+                – wie gut Sätze und Abschnitte sprachlich miteinander verknüpft sind.                                                               Ihre
+                                                                                                                                                    Hanna Wiechert
+                Schreiben Sie mindestens 200 Wörter.
+                                                                                                  GOETHE-ZERTIFIKAT             C1        Handbuch
+                                                                                                                          Prüfungsziele   Testbeschreibung
+
+
+           Beispiele zur Kandidatenbewertung                                                                                                                                                                                               Beispiel 1 – Tanja – Bewertung
+
+           Beispiel 1                                                                                                                                                                                                                 19 Punkte       Ergebnis
+           – Tanja
+                                          Laut der Statistik mögen die meisten Jugendliche zwischen 12 und 25                                        Ein Beispiel für eine sehr gute Leistung.                                                        Kommentar
+                                          Jahren sich mit Leuten treffen und fernsehen.                                                              Die Teilnehmende hat einen flüssig lesbaren, in sich klar strukturierten Text verfasst.
+                                          Diese Freizeitbeschäftigungen erfreuen sich großer Beliebtheit sowohl                                      Insgesamt hat die Teilnehmende trotz der Kürze des Textes eine überzeugende Leistung
+                                                                                                                                                     ihrer Sprachbeherrschung auf C1-Niveau gezeigt.
+                                          bei Mädchen, als auch bei Jungen. Auf dem dritten Platz sind Bücher,
+                                          wobei sie mehr von Mädchen gelesen werden (32%).
+                                          Es lassen sich auch andere Unterschiede zwischen Jungen und                                                        Kriterium                                       Kommentar                                      Bewertung
+                                          Mädchen erkennen. Die überwiegende Mehrheit von Mädchen
+                                          schoppt gern (27%) und unternimmt etwas mit der Familie (21%),                                              Inhaltliche               Die Textlänge ist gerade noch ausreichend.                                 3 Punkte
+                                          während Jungen sich mehr fürs Internet, Computer interessieren                                              Vollständigkeit           Nur ein Inhaltspunkt (Freizeitverhalten der älteren Generation) wird
+                                          (34 und 33). Sport ist bei den beiden Geschlechter sehr beliebt,                                                                      zu knapp, alle anderen werden ausreichend behandelt.
+                                          obwohl die Anzahl der sportinteressierten Jungen ein bisschen
+                                                                                                                                                      Textaufbau und            Der Text liest sich flüssig und ist klar strukturiert.                     5 Punkte
+                                          überwiegt.                                                                                                  Kohärenz                  Eine eindeutige Einleitung fehlt zwar, aber dies fällt kaum auf.
+                                          Meiner Meinung nach ist diese Grafik typisch für die jungen Leute                                                                     Deswegen kein Punktabzug.
+                                          überall auf der Welt, denn es sind hier die verbreitesten und
+                                                                                                                                                      Ausdrucksfähigkeit        Der Wortschatz des Textes ist dem Niveau entsprechend gewählt              5 Punkte
+                                          beliebtesten Freizeitaktivitäten von Jugendlichen dargestellt, die
+                                                                                                                                                                                (erfreuen sich großer Beliebtheit; die Anzahl überwiegt;
+                                          unabhängig von der Nationalität sind.                                                                                                 Herausforderungen, die man meistern muss) und es gibt keine
+                                          Heutzutage bleibt den jungen Menschen ziemlich wenig Zeit für ihre                                                                    falsch verwendeten Ausdrücke.
+                                          Lieblingsbeschäftigungen übrig. Es gibt nämlich so viele
+                                          Herausforderungen, die man meistern muss und im Vergleich zu der                                            Korrektheit               Es treten nur sehr vereinzelt Fehler auf (bei beiden Geschlechter).        6 Punkte
+                                                                                                                                                                                Nach Diskussion Entscheidung für sechs Punkte.
+                                          älteren Generation stehen die Jugendliche mehr unter dem Zeitdruck.
+                                          Ich persönlich verbringe meine Freizeit so, wie die anderen jungen
+                                          Leute überall auf der Welt. Am liebsten treffe ich mich mit den
+                                          Freunden oder lese.
+
+
+
+
+                                                                                                                  193 Wörter
+
+
+
+
+Seite 41
+                                                                                                                       GOETHE-ZERTIFIKAT             C1        Schriftlicher Ausdruck
+                                                                                                                                                  Modellsatz   Prüferblätter
+Seite 42
+
+           Bewertungskriterien Mündlicher Ausdruck                                                                                                                                                                                        Bewertungskriterien Schriftlicher Ausdruck        Aufgabe 1
+
+           Mündlicher Ausdruck       2,5 Punkte            2 Punkte              1,5 Punkte                 1 Punkt              0 Punkte                                      I                       4 Punkte            3 Punkte            2 Punkte            1 – 0,5 Punkte         0 Punkte
+                                                                                                                                                                               Inhaltliche
+           I Erfüllung der                                                                                                                                                     Vollständigkeit
+           Aufgabenstellung
+           1. Produktion         sehr gut und          gut und sehr         gut und ausführlich      unvollständige         viel zu kurz bzw.                                  Inhaltspunkte       alle              vier                 drei                  ein bis zwei           Thema verfehlt
+              Inhaltliche        sehr ausführlich      ausführlich          genug                    Äußerung               fast keine zusam-                                  schlüssig und       Inhaltspunkte     Inhaltspunkte        Inhaltspunkte         Inhaltspunkte bzw.
+              Angemessenheit                                                                         und zu kurz            menhängenden                                       angemessen                                                                       alle Inhaltspunkte
+              Ausführlichkeit                                                                                               Sätze                                              dargestellt                                                                      nur ansatzweise
+
+           2. Interaktion        sehr gut              gut und              Gesprächsfähigkeit       Beteiligung nur        große                                              II                      5 Punkte            4 Punkte            3 Punkte             2 – 1 Punkte          0 Punkte
+              Gesprächs-         und sehr interaktiv   interaktiv           vorhanden, aber nicht    auf Anfrage            Schwierigkeiten,                                   Textaufbau
+              fähigkeit                                                     sehr aktiv                                      sich überhaupt                                     + Kohärenz
+                                                                                                                            am Gespräch zu
+                                                                                                                            beteiligen                                           Gliederung des    liest sich sehr   liest sich noch      liest sich stellen-   Aneinanderreihung      über weite
+                                                                                                                                                                                 Textes            flüssig           flüssig              weise sprunghaft,     von Sätzen fast        Strecken
+           II Kohärenz und       sehr gut und          gut und zusam-       nicht immer              stockende              abgehackte                                           Konnektoren,                                             und einige fehler-    ohne logische          unlogischer
+           Flüssigkeit           klar zusammen-        menhängend,          zusammenhängend          bruchstückhafte        Sprechweise, sodass                                  Kohärenz                                                 hafte Konnektoren     Verknüpfung            Text
+              Verknüpfungen      hängend,              noch                                          Sprechweise,           zentrale Aussagen
+              Sprechtempo        angemessenes          angemessenes                                  beeinträchtigt die     unklar bleiben                                     III                     5 Punkte            4 Punkte            3 Punkte             2 – 1 Punkte          0 Punkte
+              Flüssigkeit        Sprechtempo           Sprechtempo                                   Verständigung                                                             Ausdrucks-
+                                                                                                     stellenweise                                                              fähigkeit
+
+           III Ausdruck          sehr gut mit wenig    über weite           vage und allgemeine      situations-            einfachste                                           Wortschatz-       sehr gut und      gut und              stellenweise gut      begrenzte              Text in großen
+               Wortwahl          Umschreibungen        Strecken             Ausdrucksweise,          unspezifische          Ausdrucksweise                                       spektrum          angemessen        angemessen           und angemessen        Ausdrucksfähigkeit,    Teilen völlig
+               Umschreibungen    und wenig             angemessene          die bestimmte            Ausdrucksweise         und häufig                                           Wortschatz-                                                                    Kommunikation          unverständlich
+               Wortsuche         Wortsuche             Ausdrucksweise,      Bedeutungen nicht        und größere Zahl       schwere Fehlgriffe,                                  beherrschung                                                                   stellenweise gestört
+                                                       jedoch einige        genügend                 von Fehlgriffen        die das Verständnis
+                                                       Fehlgriffe           differenziert                                   oft behindern                                      IV                      6 Punkte         5 – 4 Punkte           3 Punkte             2 – 1 Punkte          0 Punkte
+                                                                                                                                                                               Korrektheit
+           IV Korrektheit        nur sehr vereinzel-   stellenweise         häufige Regelverstöße,   überwiegend Regel-     die große Zahl der
+              Morphologie        te Regelverstöße      Regelverstöße mit    die das Verständnis      verstöße, die das      Regelverstöße                                        Morphologie       nur sehr kleine   einige Fehler, die   einige Fehler, die    häufige Fehler,        Text wegen
+              Syntax                                   Neigung zur          noch nicht               Verständnis erheb-     verhindert das                                       Syntax            Fehler            das Verständnis      den Leseprozess       die den Leseprozess    großer
+                                                       Selbstkorrektur      beeinträchtigen          lich beeinträchtigen   Verständnis                                          Orthografie +                       aber nicht           stellenweise          stark behindern        Fehlerzahl
+                                                                                                                            weitgehend bzw.                                      Interpunktion                       beeinträchtigen      behindern                                    unverständlich
+                                                                                                                            fast ganz
+
+           V Aussprache und      kaum                  ein paar wahr-       deutlich wahrnehm-       wegen Aussprache       wegen starker                                                         Wird bei Aufgabe 1 ein Kriterium mit 0 Punkten bewertet,
+           Intonation            wahrnehmbarer         nehmbare Regel-      bare Abweichungen,       ist beim Zuhörer       Abweichungen von                                                      ist die Punktzahl für diese Aufgabe insgesamt 0.
+              Laute              fremdsprachlicher     verstöße, die aber   die das Verständnis      erhöhte Konzen-        der Standardsprache
+              Wortakzent         Akzent                das Verständnis      stellenweise             tration erforderlich   ist das Verständnis
+              Satzmelodie                              nicht                behindern                                       fast unmöglich
+                                                       beeinträchtigen
+                                                GOETHE-ZERTIFIKAT         C1                                                                        GOETHE-ZERTIFIKAT           C1
+                                                 Modellsatz · Kandidatenblätter                                                                        Modellsatz · Kandidatenblätter
+
+           Aufgabe 1                                                                      Mündliche Prüfung   Aufgabe 2                                                                     Mündliche Prüfung
+
+           Kandidat/-in 1
+                                                                                                              Kandidat/-in 1 und 2
+                       Immer mehr Menschen kommunizieren per E-Mail miteinander.
+                                                                                                                          Sie müssen aus beruflichen Gründen ein Praktikum in einer Firma
+                       Welche Vor- und welche Nachteile sehen Sie darin im Vergleich zu der normalen
+                                                                                                                          oder in einem Geschäft machen.
+                       Briefpost?
+
+                                                                                                                          Es gibt folgende Angebote:
+                       Halten Sie einen kurzen Vortrag (3 – 4 Minuten) und orientieren Sie sich an
+                       folgenden Punkten:
+
+
+                                                                                                                                     Vier Wochen in einer Bank
+
+                                                                                                                                     Sechs Wochen in einem Forschungslabor
+                              Beispiele für E-Mail (eigene Erfahrung?)
+                                                                                                                                     Jeweils nachmittags für acht Wochen in einer Buchhandlung
+                              Bedeutung von E-Mail in Ihrem eigenen Land
+                                                                                                                                     Zehn Stunden an zehn Wochenenden in einem Museum
+                              Argumente, die für diese Art der Kommunikation sprechen
+
+                              Argumente, die gegen diese Art der Kommunikation sprechen                                              Drei Wochen in einem Kaufhaus – zehn Stunden pro Tag
+
+                              Ihre persönliche Ansicht in dieser Sache                                                               Vier Wochen in einer Gärtnerei
+
+
+
+
+                                                                                                                               Vergleichen Sie die Angebote und begründen Sie Ihren Standpunkt.
+
+                                                                                                                               Gehen Sie auch auf Äußerungen Ihres Gesprächspartners/
+                                                                                                                               Ihrer Gesprächspartnerin ein.
+
+                                                                                                                               Am Ende sollten Sie zu einer Entscheidung kommen.
+
+
+
+Seite 43
+Seite 44
+                                                               061210
+
+
+
+
+                                                               C1_Handbuch_Pruefungsziele__15
+
+
+
+
+                                                                Felix Brandl | München
+
+
+
+
+© Goethe-Institut 2007
+
+4., überarbeitete Auflage Dezember 2010
+
+
+Materialien zu Goethe-Zertifikat C1
+– Modelltest                          ISBN 978-3-939670-07-0
+– Modelltest, Hörkassette             ISBN 978-3-939670-11-7
+– Modelltest, CD                      ISBN 978-3-939670-08-7
+– Prüfungsziele, Testbeschreibung     ISBN 978-3-939670-09-4
+

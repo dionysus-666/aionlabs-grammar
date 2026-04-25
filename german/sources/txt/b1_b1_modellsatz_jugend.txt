@@ -1,0 +1,2001 @@
+                                         GOETHE
+                                            ÖSD
+
+
+
+
+ZERTIFIKAT B1
+DEUTSCHPRÜFUNG FÜR
+JUGENDLICHE UND ERWACHSENE
+
+MODELLSATZ JUGENDLICHE
+
+
+A1     A2     B1     B2        C1   C2
+
+
+
+
+Ein Gemeinschaftsprodukt von
+Materialien zur Prüfung Goethe-Zertifikat B1
+
+Prüfungsziele, Testbeschreibung   ISBN 978-3-19-031868-1
+Modellsatz Erwachsene             ISBN 978-3-939670-88-9
+Modellsatz Jugendliche            ISBN 978-3-939670-89-6
+
+www.goethe.de/gzb1
+
+
+
+
+Impressum
+© Goethe-Institut · Österreichisches Sprachdiplom (ÖSD) · Universität Freiburg/Schweiz 2013
+
+1. überarbeitete Auflage Januar 2015
+
+Herausgeber:
+Goethe-Institut e.V.
+Bereich Sprachkurse und Prüfungen
+Dachauer Str. 122
+80637 München
+
+V.i.S.d.P.:        Dr. Ingrid Köster
+Gestaltung:        Felix Brandl Graphik-Design, München
+Druck:             Produkt 3 GmbH & Co. KG
+Audioproduktion:   Tonstudio MGP Production, Klagenfurt · Tonstudio Langer, Ismaning
+                            ZERTIFIKAT B1
+               MODELLSATZ JUGENDLICHE            INHALT
+
+
+
+
+                                      Inhalt
+
+
+                Vorwort                                    5
+                Das Zertifikat B1 im Überblick             6
+
+
+                Kandidatenblätter                          7
+                Lesen                                      7
+                Hören                                     17
+                Schreiben                                 23
+                Sprechen                                  25
+
+
+                Prüferblätter                             29
+                Lesen                                     30
+                    Antwortbogen                          30
+                    Lösungen                              31
+                Hören                                     32
+                    Antwortbogen                          32
+                    Lösungen                              33
+                    Transkriptionen                       34
+                Schreiben                                 38
+                    Antwortbogen                          38
+                    Bewertungskriterien                   42
+                    Bewertungsbogen                       43
+                    Leistungsbeispiele                    44
+                Sprechen                                  45
+                    Hinweise für Prüfende                 45
+                    Bewertungskriterien                   46
+                    Bewertungsbogen                       47
+
+
+
+
+Vs_04_070115
+                                      Seite 3
+ Vs_04_070115
+
+
+
+
+Seite 4
+                                        ZERTIFIKAT B1
+                          MODELLSATZ JUGENDLICHE            VORWORT
+
+
+
+               Vorwort
+
+
+
+
+               Die Prüfung Zertifikat B1 wurde in trinationaler Zusammenarbeit gemeinsam
+               vom Goethe-Institut/Deutschland, dem ÖSD/Österreich und der Universität
+               Freiburg/Schweiz neu entwickelt.
+               Die Prüfung wird weltweit nach einheitlichen Kriterien durchgeführt und
+               ausgewertet.
+               Die Prüfung Zertifikat B1 richtet sich an Jugendliche und Erwachsene.
+               Für das Zertifikat B1 für Jugendliche wird ein Alter ab 12 Jahren empfohlen
+               und für das Zertifikat B1 für Erwachsene ein Alter ab 16 Jahren.
+               Die Deutschprüfung dokumentiert die dritte Stufe – B1 – der im Gemein-
+               samen europäischen Referenzrahmen für Sprachen beschriebenen sechs-
+               stufigen Kompetenzskala. Die Stufe B bezeichnet die Fähigkeit zur selbst-
+               ständigen Sprachverwendung. Das Niveau wurde durch Experten aus ganz
+               Europa begutachtet und bestätigt.
+               Mit erfolgreichem Ablegen der Prüfung haben Teilnehmende nachgewiesen,
+               dass sie sich in allen wichtigen Alltagssituationen sprachlich zurechtfinden,
+               wenn die Gesprächspartner klare Standardsprache verwenden.
+
+               Sie können:
+                    die Hauptinformationen verstehen, wenn klare Standardsprache
+                    verwendet wird und wenn es um vertraute Dinge aus Arbeit, Schule,
+                    Freizeit usw. geht.
+                    die meisten Situationen bewältigen, denen man auf Reisen in
+                    deutschsprachigen Ländern begegnet.
+                    sich einfach und zusammenhängend über vertraute Themen und
+                    persönliche Interessensgebiete äußern.
+                    über Erfahrungen und Ereignisse berichten und Träume, Hoffnungen
+                    und Ziele beschreiben sowie kurze Begründungen oder Erklärungen
+                    geben.
+
+               Geprüft werden die vier Fertigkeiten Lesen, Hören, Schreiben und Sprechen.
+               Diese können einzeln abgelegt werden, also modular, oder wie gewohnt als
+               Ganzes zusammen.
+
+               In der Prüfung lassen sich maximal 100 Punkte pro Modul erreichen.
+               Die Bestehensgrenze liegt bei 60 Punkten, also 60 %.
+
+               Der vorliegende Modellsatz entspricht in Aufgabentypen, Itemzahl,
+               Zeitvorgaben den Originalaufgaben der Prüfung Zertifikat B1.
+               Sie können damit eine Prüfungssituation simulieren, wenn Sie die Aufgaben
+               wie unter echten Prüfungsbedingungen bearbeiten.
+
+               Wir wünschen den Teilnehmenden viel Erfolg bei der Vorbereitung.
+
+
+
+
+Vs_04_070115
+                                                  Seite 5
+                                                    ZERTIFIKAT B1
+                                        MODELLSATZ JUGENDLICHE          ÜBERBLICK
+
+
+
+               Das Zertifikat B1 im Überblick
+
+
+                Modul         Aufgabe                Prüfungsziel                        Aufgabentyp            Items    Zeit
+
+
+
+
+                                                                                                                              Insgesamt 65 Minuten
+                Lesen            1         Korrespondenz lesen                 Richtig/Falsch                    6
+                                 2         Information und Argumentation       Mehrfachauswahl (3-gliedrig)      6
+                                           verstehen
+                                 3         Zur Orientierung lesen              Zuordnung                         7
+                                 4         Information und Argumentation       Ja/Nein                           7
+                                           verstehen
+                                 5         Schriftliche Anweisung verstehen    Mehrfachauswahl (3-gliedrig)      4
+
+
+
+
+                Hören            1         Ankündigungen, Durchsagen und       Richtig/Falsch und                10
+
+
+
+
+                                                                                                                              Insgesamt 40 Minuten
+                                           Anweisungen verstehen               Mehrfachauswahl (3-gliedrig)
+                                 2         Als Zuschauer/Zuhörer               Mehrfachauswahl (3-gliedrig)      5
+                                           im Publikum verstehen
+                                 3         Gespräche zwischen                  Richtig/Falsch                    7
+                                           Muttersprachlern verstehen
+                                 4         Radiosendungen und                  Zuordnung                         8
+                                           Tonaufnahmen verstehen
+
+
+
+
+                Schreiben        1         Interaktion                         Freies Schreiben
+                                           Persönliche Mitteilung zur          (beschreiben, begründen,
+
+
+
+
+                                                                                                                              Insgesamt 60 Minuten
+                                           Kontaktpflege                       einen Vorschlag machen)
+                                 2         Produktion                          Freies Schreiben (beschreiben,
+                                           Persönliche Meinung zu einem        begründen, erläutern, verglei-
+                                           Thema äußern                        chen, Meinung äußern, usw.)
+                                 3         Interaktion                         Freies Schreiben
+                                           Persönliche Mitteilung zur          (sich entschuldigen,
+                                           Handlungsregulierung                um etwas bitten, o. Ä.)
+
+
+
+
+                Sprechen         1         Interaktion                         Teilnehmende planen etwas,
+
+
+
+
+                                                                                                                        Insgesamt 15 Minuten pro zwei
+                                           Gemeinsam etwas planen und          wobei sie sich an 4 Leitpunkte
+                                           aushandeln                          halten
+                                 2         Produktion                          Teilnehmende tragen eine
+                                           In einem Monolog ein Thema          Präsentation zu 5 vorgegebenen
+                                           präsentieren                        Folien vor
+                                 3         Interaktion                         Teilnehmende geben einander
+
+
+
+                                                                                                                                Teilnehmende
+                                           Situationsadäquat reagieren         Feedback zur Präsentation bzw.
+                                                                               reagieren darauf und stellen
+                                                                               einander je eine Frage bzw.
+                                                                               reagieren darauf
+
+
+
+
+Vs_04_070115
+                                                              Seite 6
+                          ZERTIFIKAT B1        LESEN
+               MODELLSATZ JUGENDLICHE          KANDIDATENBLÄTTER
+
+
+
+
+                            Kandidatenblätter
+
+                                   Lesen
+                                 65 Minuten
+
+
+                  Das Modul Lesen hat fünf Teile.
+                  Du liest mehrere Texte und löst Aufgaben
+                  dazu. Du kannst mit jeder Aufgabe
+                  beginnen.
+                  Für jede Aufgabe gibt es nur eine richtige
+                  Lösung.
+
+                  Vergiss bitte nicht, deine Lösungen
+                  innerhalb der Prüfungszeit auf den
+                  Antwortbogen zu schreiben.
+
+                  Bitte schreibe deutlich und verwende
+                  keinen Bleistift.
+
+                  Hilfsmittel wie z. B. Wörterbücher oder
+                  Mobiltelefone sind nicht erlaubt.
+
+
+
+
+Vs_04_070115
+                                     Seite 7
+                                                       ZERTIFIKAT B1        LESEN
+                                         MODELLSATZ JUGENDLICHE             KANDIDATENBLÄTTER
+
+
+
+               Teil 1        Arbeitszeit: 10 Minuten
+
+
+               Lies den Text und die Aufgaben 1 bis 6 dazu.
+               Wähle: Sind die Aussagen Richtig oder Falsch         ?
+
+
+
+
+                                  AnnasAlltagsBlog.de
+                Mittwoch, den 20. August
+                Hi liebe Blogleser,
+                tut mir leid, dass ich mich erst heute wieder melde; gestern bin ich leider nicht mehr zum Schreiben
+                gekommen – ich war einfach viel zu mü de! Ich war mit meiner Schwester Lisa und unseren Eltern in
+                einem Zoo in Leipzig. Lisa hatte schon mal einen Schulausflug dorthin gemacht, wollte aber zu ihrem
+                Geburtstag unbedingt nochmals hin … und jetzt weiß ich auch, weshalb …
+                In diesem Zoo gibt es nämlich eine Art kü nstlichen tropischen Regenwald, der ziemlich groß ist und
+                aus vielen Bäumen, Pflanzen und anderem Urwald-Grü nzeug besteht. Sogar ein Urwaldflü sschen
+                gibt’s, auf dem man eine kleine Bootstour machen kann … aber da meine Mutter so schnell seekrank
+                wird, ließen wir das dann lieber bleiben und hielten Ausschau nach den Tieren.
+                Leider haben wir kaum welche gesehen, was wohl daran liegt, dass viele von ihnen nachtaktiv sind
+                und tagsü ber irgendwo gut versteckt schlafen. Ganz anders die beiden Äffchen, die ü ber unseren
+                Köpfen herumturnten und sich immer wieder neugierig den Leuten näherten. Auch ein Krokodil, zwei
+                Wasserschildkröten und ein Nilpferd haben wir entdeckt. Die lagen aber nur recht mü de herum und
+                ließen sich von nichts und niemandem aus der Ruhe bringen …
+                Nach dem Dschungel haben wir uns auch noch die anderen Zootiere angesehen, z. B. die Giraffen,
+                Elefanten, Zebras, Löwen und Pinguine. Fasziniert sahen Lisa und ich zu, wie eine Tierpflegerin die
+                Pinguine fü tterte – in kü rzester Zeit waren alle Fische verschlungen! Aber am allertollsten fanden wir
+                eindeutig die Bären, besonders die kleinen, die einander hinterher liefen und miteinander spielten …
+                sooo sü ß! Denen hätte ich echt stundenlang zusehen können!
+                Insgesamt waren wir am Vor- und Nachmittag ü ber sechs Stunden im Zoo und sind davon sicherlich
+                etwa vier Stunden herumgelaufen. Am Schluss haben mir die Beine total wehgetan, und ich war
+                extrem froh, als wir auf dem Heimweg waren. Trotzdem war es ein genialer Tag!
+                Hoffentlich habt ihr auch alle so tolle Ferien wie ich! ☺
+                Tschü s fü r heute und bis morgen!
+                Anna
+
+
+
+
+Vs_04_070115
+                                                                  Seite 8
+                                                       ZERTIFIKAT B1        LESEN
+                                         MODELLSATZ JUGENDLICHE             KANDIDATENBLÄTTER
+
+
+
+               noch Teil 1
+
+
+
+
+                 Beispiel
+
+                 0    Anna entschuldigt sich fü r die Verspätung ihres Blog-Beitrages.         Richtig   Falsch
+
+
+
+                 1    Anna erzählt von einem Ausflug mit ihrer Familie.                         Richtig   Falsch
+
+
+
+
+                 2    Als Anna mit dem Boot fuhr, wurde ihr schlecht.                           Richtig   Falsch
+
+
+
+
+                 3    Die kleinen Affen interessierten sich fü r die Zoo-Besucher.             Richtig   Falsch
+
+
+
+
+                 4    Anna und Lisa durften die Pinguine fü ttern.                             Richtig   Falsch
+
+
+
+
+                 5    Anna beobachtete den ganzen Nachmittag die jungen Bären.                  Richtig   Falsch
+
+
+
+
+                 6    Anna wäre gerne länger im Zoo geblieben.                                  Richtig   Falsch
+
+
+
+
+Vs_04_070115
+                                                                  Seite 9
+                                                       ZERTIFIKAT B1       LESEN
+                                        MODELLSATZ JUGENDLICHE             KANDIDATENBLÄTTER
+
+
+
+               Teil 2        Arbeitszeit: 20 Minuten
+
+
+               Lies den Text aus der Presse und die Aufgaben 7 bis 9 dazu.
+               Wähle bei jeder Aufgabe die richtige Lösung a , b oder c .
+
+
+
+
+                   Rund vierzig Romane,
+                   Krimis, Sachbücher und
+                                                       „Leseﬁeber“:                          Und wie gehen die Rucksäcke
+                                                                                             auf die Reise? Das geht so:
+                   Comics in unterschiedlichen          Eine spannende Leseaktion            Jede Lehrperson wählt
+                   Schwierigkeitsgraden sollen                 für die Schule                – nach Zufallsprinzip – zwei
+                   dazu dienen, in einem Projekt Kinder und             Bücher aus den Rucksäcken aus, ohne den Schü-
+                   Jugendliche zum Lesen zu bringen.                    lern den Titel zu verraten. Am Ende der Projekt-
+                   Jedes Jahr werden ausgewählte, neu erschienene       wochen wird den Schülern gesagt, um welche
+                   Bücher in zwei gleichen Rucksäcken auf die           Bücher es sich handelt. Die zwei Kinder oder
+                   Reise zu zahlreichen Schulklassen geschickt. Die     Jugendlichen, welche als erste diese Bücher ge-
+                   Bücher-Rucksäcke bleiben etwa fünf Wochen in         lesen haben, sollen die Rucksäcke in die nächste
+                   jeder Klasse. Während der „Lesefieberwochen“         Klasse bringen. Die Lehrperson sucht den
+                   dürfen die Schülerinnen und Schüler die Bücher       Kontakt zu einer anderen Schulklasse und
+                   frei benutzen. Das heisst, sie sollen während des    verabredet einen Termin für die Übergabe.
+                   Unterrichts Zeit für die Lektüre erhalten und sie    Das Projekt, an dem Schulen kostenlos teilnehmen
+                   dürfen die Bücher auch nach Hause nehmen.            können, wird im ganzen Land mit zunehmendem
+                   Ziel ist es, den Schülerinnen und Schülern zu        Erfolg durchgeführt, seit es 2000 in der deutsch-
+                   zeigen, wie viel Spass Lesen machen kann.            sprachigen Schweiz von Lehrpersonen
+                                                                        gestartet wurde.
+
+                                                                                                       aus einer Schweizer Zeitung
+
+               Beispiel
+
+               0   Am Projekt nehmen …                                 a     Schulen aus deutschsprachigen Ländern teil.
+                                                                       b     Schulen gratis teil.
+                                                                       c     zweitausend Schulen teil.
+
+
+               7   In diesem Text geht es darum, das Schüler ...       a     Freude am Lesen bekommen sollen.
+                                                                       b     in anderen Schulklassen Bücher vorstellen.
+                                                                       c     neue Bücher geschenkt bekommen.
+
+
+
+               8   Die Lehrperson ...                                  a     bestimmt, welche Klasse als nächstes die Bücher
+                                                                             bekommt.
+                                                                       b     nennt zwei Bücher, die alle Schüler lesen müssen.
+                                                                       c     lässt die Schüler entscheiden, wer die Bücher weitergibt.
+
+
+
+               9   Die Bücher ...                                      a     müssen in der Schule gelesen werden.
+                                                                       b     sind aktuelle Neuerscheinungen.
+                                                                       c     werden vom Lehrer im Unterricht besprochen.
+
+
+
+
+Vs_04_070115
+                                                                Seite 10
+                                                        ZERTIFIKAT B1        LESEN
+                                         MODELLSATZ JUGENDLICHE              KANDIDATENBLÄTTER
+
+
+
+               noch Teil 2
+
+
+               Lies den Text aus der Presse und die Aufgaben 10 bis 12 dazu.
+               Wähle bei jeder Aufgabe die richtige Lösung a , b oder c .
+
+
+
+
+                      S    portunterricht mal anders erlebten die
+                           Schüler der siebten Klasse der Ferdinand-
+                                                                            bekommen, welche Leistungen behinderte
+                                                                            Sportler erbringen.
+                      Huttner-Schule beim Projekttag „Neue Sport-           In der größeren Turnhalle der Schule wird
+                      erfahrung“. Einen Vor-                                                     Fußball gespielt. Die
+                      mittag lang lernten sie              Projekttag                            meisten Schüsse der 14
+                      die Grundlagen von Roll-                                                   Spieler laufen allerdings
+                      stuhl-Basketball und              Behindertensport                         ins Leere. Den Ball zu
+                      Blinden-Fußball kennen.                                                    treffen, ist schließlich
+                      Im Basketball sind die Schüler eigentlich recht       ziemlich schwierig, wenn man nichts sieht.
+                      fit. Dribbeln, den Ball fangen und gezielt            Für das Blindenfußballtraining hat der
+                      werfen – alles kein Problem. Doch heute trifft        Lehrer große, mit dunkler Folie abgeklebte
+                      selten ein Schüler den Korb. Kein Wunder,             Skibrillen vorbereitet. Die ungewöhnliche
+                      denn im Rollstuhl übers Spielfeld zu fahren           Situation, plötzlich nichts mehr sehen zu
+                      und dabei den Ball unter Kontrolle zu                 können, ist für das Team völlig neu.
+                      halten, ist mühevoll und anstrengend für die          „Ihr musst genau hinhören. Sonst könnt ihr
+                      18 Jugendlichen.                                      den Ball nicht hören“, erklärt der Trainer
+                      Beim Projekttag der Schule steht genau diese          Tobias Heim. Er spielt als Blindenfußballer
+                      Erfahrung im Mittelpunkt. Man möchte, dass            in der Nationalmannschaft.
+                      die Jugendlichen ein Gefühl dafür
+
+
+                                                                                                          aus einer deutschen Zeitung
+
+
+
+
+               10 In diesem Text geht es darum, dass Schüler …          a      bei einem Projekt behinderte Sportler kennen lernen.
+                                                                        b      Sportarten für Behinderte ausprobieren.
+                                                                        c      zusammen mit Behinderten Sport machen.
+
+
+
+
+               11   Beim Projekttag haben Schüler ...                   a      kein Problem gehabt, im Rollstuhl Basketball zu spielen.
+                                                                        b      erlebt, wie Basketball für Behinderte ist.
+                                                                        c      schlecht gespielt, weil sie selten Sport machen.
+
+
+
+
+               12 Beim Fußballtraining ...                              a      bekommen die Schüler Tipps von einem Profi.
+                                                                        b      haben die Schüler Spaß daran, blind zu spielen.
+                                                                        c      spielen die Schüler in einer verdunkelten Turnhalle.
+
+
+
+
+Vs_04_070115
+                                                                 Seite 11
+                                                         ZERTIFIKAT B1        LESEN
+                                           MODELLSATZ JUGENDLICHE             KANDIDATENBLÄTTER
+
+
+
+               Teil 3          Arbeitszeit: 10 Minuten
+
+
+               Lies die Situationen 13 bis 19 und die Anzeigen A bis J aus verschiedenen deutschsprachigen Medien.
+               Wähle: Welche Anzeige passt zu welcher Situation? Du kannst jede Anzeige nur einmal verwenden.
+               Die Anzeige aus dem Beispiel kannst du nicht mehr verwenden. Für eine Situation gibt es keine passende
+               Anzeige. In diesem Fall schreibe 0.
+
+               Für die Sommermonate suchen Jugendliche passende Sport- und Freizeitmöglichkeiten.
+
+
+
+
+               Beispiel
+
+               0    Carmen (17) möchte verschiedene Sportarten kennen lernen.                                           Anzeige: b
+
+
+
+
+               13 Tierfreundin Lena (12) möchte ihren Urlaub wieder mit Pferden verbringen.                             Anzeige: _____
+
+               14 Paul (11) interessiert sich für Wandertouren und möchte auch klettern.                                Anzeige: _____
+
+               15 Jennifer (14) möchte Sport machen und ihre Englischkenntnisse verbessern.                             Anzeige: _____
+
+               16 Sandra (14) möchte in ihrer Freizeit anfangen, Italienisch zu lernen.                                 Anzeige: _____
+
+               17 Peter (14) verbringt heiße Sommertage am liebsten am Wasser.                                          Anzeige: _____
+
+               18 Christian (13) klettert am liebsten in Sporthallen.                                                   Anzeige: _____
+
+               19 Pia (12) möchte in den Sommerferien gerne tanzen lernen.                                              Anzeige: _____
+
+
+
+
+                                                                                           Sport kann dein Leben verändern
+                        Gemeinsam Natur und Berge erleben                             Du möchtest mehr Bewegung in deinen
+                        Wandern, Klettern, Waldabenteuer und mehr                     Alltag bringen und suchst eine neue
+                        Jugend-Alpinclub sucht erfahrene                              Herausforderung?
+                a       Camp-Leiter ab 18 Jahren                                      Dann komm am 1. Juli in die Sportarena             b
+                                                                                      Feldkirch!
+                        für Kinder und Jugendliche von 5 bis 12 Jahren
+                                                                                      Wir informieren ̈uber verschiedene Sportarten,
+                        Nichtraucher bevorzugt!                                       und du probierst sie gleich aus!
+                        Italienischkenntnisse von Vorteil                                           Nähere Infos unter:
+                        Melde dich bei: office@alpinclub.net                                   www.sportarena-feldkirch.net
+
+
+
+
+Vs_04_070115
+                                                                   Seite 12
+                                                              ZERTIFIKAT B1            LESEN
+                                              MODELLSATZ JUGENDLICHE                   KANDIDATENBLÄTTER
+
+
+
+               noch Teil 3
+
+
+
+
+                     Training für Körper und Geist                                                     Feriencamp am Mondsee
+                                                                                                           fü r Jugendliche von 14-18
+                     Wir bieten dir in einem 3-wöchigen Programm
+                     ein vielfältiges Sportangebot kombiniert mit                                      Segeln, Rudern, Mountain-Biken
+                     Englisch-, Italienisch und Französisch-Kursen                             und sogar Freestyle-Biken - erfahrene Trainer und
+                c                                                                                     Sportlehrer zeigen dir, wie es geht!             d
+                     Vormittags: Sprachunterricht (Mo-Fr, 9-12 Uhr)
+                     Achtung: Vorkenntnisse notwendig!
+                                                                                                   Termine im Juli und August auf Anfrage
+                     Nachmittags: Fahrradtouren, Tennis und Klettern
+                                                                                                              www.campferien.at
+                     Informiere dich unter +49 59 800 22
+
+
+
+
+                              Abenteuer in den Bergen                                                       Tanzstudio NalaMike
+                               Ein besonderes Erlebnis fü r                                                      Wir sind wieder da!
+                                  Kids von 8-14 Jahren                                           Kurse für Street Dance, Breakdance und Hip Hop.
+                e      Übernachtung in einer Berghütte, tägliche                               Sehr beliebt ist auch das Angebot für Ballett-Basics,   f
+                         Reitausflüge und Freizeitprogramm mit                                                Body Work und Afro Dance.
+                                  Lagerfeuer am Abend                                          Die Vielfalt ist groß. Komm und überzeug dich selbst!
+                       Gute Reitkenntnisse werden vorausgesetzt                                                 Kursbeginn: 15. Oktober
+                       E-Mail an: sandra.berger@reiterhofziller.at
+                                                                                                       Anmeldung: nala.mike@tanzstudio.net
+
+
+
+
+                    Erlebnisferien für junge Leute                                                Ramba Zamba für Mädchen und Jungs
+                                                                                                    Tanzen wie die Stars in den Musikvideos?
+                    Du suchst in deinen Ferien eine neue Heraus-                                    Wir zeigen dir, wie‘s geht!
+                g   forderung, bist sportlich und gerne draußen?                                    Von Hip-Hop bis Breakdance                         h
+                    Dann komm ins Abenteuer-Camp fü r 15-18-Jährige!                               (Anfänger bis Fortgeschrittene)
+                    Wir bieten dir Klettersteige verschiedener                                      2-wöchiger Tanzkurs im August
+                    Schwierigkeitsgrade und aufregende                                              Tagesprogramm mit Mittagssnack
+                    Schlauchboot-Fahrten auf der Insel.                                             Anmeldung unter: office@rambazamba.com
+                    Info unter: abenteuer@reisen.eu
+
+
+
+
+                             Spiel und Spaß beim Lernen –                                                Natur einmal ganz anders!
+                              Sprachenwoche in Salzburg
+                                                                                                Erlebnis „Wald und Berge“ für 6-12-jährige Buben
+                       Kinder und Jugendliche können bei uns                                    Abenteuer, Spiel und Bewegung an der frischen
+                i      Englisch, Italienisch und/oder Französisch lernen.
+                                                                                                                                                       j
+                       Gü nstige Wochenpauschale:                                              Luft sowie Tiere und Pflanzen in ihrer natürlichen
+                       6 Übernachtungen mit Vollpension                                         Umgebung erleben!
+                       5 Lerneinheiten pro Tag à 50 Minuten                                     Programm: Geländespiele, Kletterwand, Wandern
+                                  www.sprachferien.salzburg.at                                  Informationen unter: 0699/8003422
+
+
+
+
+Vs_04_070115
+                                                                            Seite 13
+                                                        ZERTIFIKAT B1        LESEN
+                                         MODELLSATZ JUGENDLICHE              KANDIDATENBLÄTTER
+
+
+
+               Teil 4         Arbeitszeit: 15 Minuten
+
+
+               Lies die Texte 20 bis 26. Wähle: Ist die Person für ein Verbot von Handys an Schulen?
+
+               In einem Internetforum liest du Kommentare zur Benutzung von Mobiltelefonen an Schulen.
+
+
+
+
+                Beispiel                                 20 Günther            Ja            Nein       24 Hannah          Ja           Nein
+                0 Sebastian       Ja           Nein      21 Corinne            Ja            Nein       25 Julia           Ja           Nein
+                                                         22 Rüdiger            Ja            Nein       26 Katja           Ja           Nein
+                                                         23 Max                Ja            Nein
+
+
+
+
+                                                                   LESERBRIEFE
+                 Beispiel Ich gehe selber noch zur Schule und meiner                wichtige Dinge entscheiden – und dann wollen uns die
+                 Meinung nach ist es so: Solange die Handys leise gestellt          Lehrer eine so einfache Sache wie das Handy verbieten?
+                 sind und die Schüler sich daran halten, sie während der            Wie sollen wir denn dann den richtigen Umgang damit
+                 Stunde nicht zu benutzen, ist alles in Ordnung.                    lernen? Vielleicht sollte man mal eine Umfrage unter
+                 Sebastian, 14, Erfurt                                              Schülern machen, was sie davon halten. Ob die meisten
+                                                                                    wohl für ein Verbot wären? Das möchte ich bezweifeln ...
+                 20 Es ist klar so, dass Handys im Unterricht stören, denn          Max, 15, Wien
+                 leider vergessen viele Schüler immer wieder, ihr Handy
+                 vor den Schulstunden auszuschalten. Deshalb finde ich,             24 Also, in der Schule braucht man das Handy doch gar
+                 die Schulen sollten die Regel einführen, dass Handys zu            nicht! Man kann ja zu Hause seinen Freunden SMS
+                 Hause bleiben müssen. So können sich die Kinder dann               schreiben und telefonieren. Und in der Schule sieht man
+                 auch viel besser aufs Lernen konzentrieren.                        sie ja sowieso. Die Schule ist zum Lernen da und nicht
+                 Günther, 52, Mannheim                                              zum Telefonieren!
+                                                                                    Hannah, 16, Salzburg
+                 21 Momentan scheint es so, als ob Handys bei Schülern
+                 ein Mittel sind, um bei anderen Eindruck zu machen.                25 Natürlich verstehe ich, dass es die Lehrer stört, wenn
+                 In dem Alter ist das aber keine gute Sache. In der Schule          im Unterricht mal ein Handy klingelt. Aber ich brauche
+                 sollte die Aufmerksamkeit dem Unterrichtsstoff gelten.             das Handy nicht zum Telefonieren, sondern um im Unter-
+                 Was die Kinder nach dem Unterricht machen, ist dann ihre           richt Wörter zu übersetzen oder Begriffe nachzuschauen.
+                 freie Entscheidung.                                                Man sollte nicht immer nur die Nachteile der Technik
+                 Corinne, 37, Zürich                                                sehen!
+                                                                                    Julia, 17, Chemnitz
+                 22 Es kommt ganz darauf an, manche machen ja viel
+                 Unsinn damit. Wenn ich aber eine ganze Stunde auf meine            26 Es gibt Schüler, die hören im Unterricht manchmal gar
+                 Tochter warten muss, weil sie das Handy in der Schule              nicht mehr richtig zu, weil sie mit ihrem Handy spielen.
+                 nicht einschalten darf, finde ich das nicht akzeptabel. Das        Irgendwie kann ich es ja nachvollziehen: Wenn der Unter-
+                 ist uns letztens so passiert. Da muss die Schule unbedingt         richt gerade nicht so spannend ist, habe ich auch manch-
+                 eine Lösung finden ...                                             mal Lust, auf dem Handy rumzuspielen. Aber es wäre
+                 Rüdiger, 47, Essen                                                 besser, wenn man gar nicht auf diese Idee kommen würde,
+                                                                                    weil man das Handy nicht dabei hat.
+                 23 Natürlich gehen wir zur Schule, um was zu lernen, und           Katja, 16, Luzern
+                 nicht, um SMS zu schreiben oder Handy-Videos auszutau-
+                 schen. Aber wir Schüler dürfen bald wählen und andere
+
+
+
+
+Vs_04_070115
+                                                                  Seite 14
+                                                        ZERTIFIKAT B1         LESEN
+                                         MODELLSATZ JUGENDLICHE               KANDIDATENBLÄTTER
+
+
+
+               Teil 5        Arbeitszeit: 10 Minuten
+
+
+               Lies die Aufgaben 27 bis 30 und den Text dazu.
+               Wähle bei jeder Aufgabe die richtige Lösung a , b oder c .
+
+               Du willst in den Ferien eine Woche in einem Zeltlager für Jugendliche in Salzburg verbringen.
+
+
+               27 Die Jugendlichen dürfen …                              a      das Camp nicht verlassen, ohne zu fragen.
+                                                                         b      Tiere ins Camp mitbringen.
+                                                                         c      ihre Handys jederzeit verwenden.
+
+
+               28 Die Campleitung weist darauf hin, dass die             a      keine elektronischen Geräte ins Camp bringen dürfen.
+                  Jugendlichen ...                                       b      kein Feuer im Camp machen dürfen.
+                                                                         c      nirgendwo auf dem Campgelände rauchen dürfen.
+
+
+               29 Die Campleitung verbietet …                            a      das Trinken von Alkohol.
+                                                                         b      mehrmaliges Duschen am Tag.
+                                                                         c      Lautsein zur Schlafenszeit.
+
+
+               30 Beim Essen …                                           a      können die Jugendlichen Reste in jeden Müllcontainer
+                                                                                werfen.
+                                                                         b      müssen die Jugendlichen die Verhaltensregeln beachten.
+                                                                         c      sollen die Jugendlichen keine Essensreste übrig lassen.
+
+
+
+                                                               C AMPORDNUNG
+                   Lieber Teilnehmer/Liebe Teilnehmerin!
+                   Du bekommst diese Campordnung zugeschickt, damit du dich schon jetzt über die Regeln unseres Zelt-Camps informieren
+                   kannst. Die Anweisungen der Campleitung sind unbedingt zu befolgen.
+                   Allgemeines
+                   Informiere die Campleitung immer, wenn du den Zeltplatz verlassen möchtest. Hilf mit, die Gemeinschaftszelte, Duschen
+                   und WCs sowie das gesamte Campgelände sauber zu halten. Schalte dein Mobiltelefon bei gemeinsamen Aktivitäten
+                   unbedingt aus. Vierbeinige Freunde müssen zu Hause bleiben.
+                   Leben und Verhalten im Camp
+                   Nimm Rücksicht auf andere Campbewohner. Betritt ein fremdes Zelt nur, wenn du eingeladen bist.
+                   Nachtruhe ist von 23.00 Uhr bis 7.00 Uhr. In dieser Zeit ist Spielen und Lärmen nicht erlaubt.
+                   Starke alkoholische Getränke sind im Camp generell verboten. Leichte alkoholische Getränke (wie Bier) dürfen nur über
+                   16-Jährige konsumieren.
+                   Achte bei den Mahlzeiten auf gutes Benehmen. Entsorge biologischen Abfall nur in den dafür vorgesehenen Behältern.
+                   Spare Wasser und Energie und schalte beim Verlassen der Gemeinschaftszelte immer das Licht aus.
+                   Besondere Hinweise
+                   Für den Verlust von Gegenständen oder für Schäden an mitgebrachten elektronischen Geräten (Handys, CD-Player etc.)
+                   übernimmt die Campleitung keine Haftung.
+                   Das Rauchen ist auf dem gesamten Campgelände streng verboten.
+                   Offenes Feuer ist nur an dafür vorgesehenen und speziell gekennzeichneten Stellen erlaubt.
+                   Bei groben Verletzungen der Campordnung kann dich die Campleitung nach Hause schicken.
+
+                   Wenn sich alle an diese Regeln halten, werden wir im Zelt-Camp eine schöne Zeit verbringen.
+                   Die Campleitung
+
+
+
+
+Vs_04_070115
+                                                                   Seite 15
+                         ZERTIFIKAT B1
+               MODELLSATZ JUGENDLICHE
+
+
+
+
+Vs_04_070115
+                                 Seite 16
+                          ZERTIFIKAT B1         HÖREN
+               MODELLSATZ JUGENDLICHE           KANDIDATENBLÄTTER
+
+
+
+
+                            Kandidatenblätter
+
+                                   Hören
+                                 40 Minuten
+
+
+                  Das Modul Hören besteht aus vier Teilen.
+                  Du hörst mehrere Texte und löst Aufgaben
+                  dazu.
+
+                  Lies jeweils zuerst die Aufgaben und höre
+                  dann den Text dazu.
+
+                  Für jede Aufgabe gibt es nur eine richtige
+                  Lösung.
+
+                  Vergiss bitte nicht, deine Lösungen auf den
+                  Antwortbogen zu übertragen.
+                  Dazu hast du nach dem Hörverstehen fünf
+                  Minuten Zeit.
+
+                  Hilfsmittel wie z. B. Wörterbücher oder
+                  Mobiltelefone sind nicht erlaubt.
+
+
+
+
+Vs_04_070115
+                                     Seite 17
+                                                    ZERTIFIKAT B1         HÖREN
+                                         MODELLSATZ JUGENDLICHE           KANDIDATENBLÄTTER
+
+
+
+               Teil 1
+
+
+               Du hörst nun fünf kurze Texte. Du hörst jeden Text zweimal. Zu jedem Text löst du zwei Aufgaben.
+               Wähle bei jeder Aufgabe die richtige Lösung.
+               Lies zuerst das Beispiel. Dazu hast du 10 Sekunden Zeit.
+
+
+               Beispiel
+               01 Frau Mayerhofer informiert über das neue                        Richtig         Falsch
+
+                   Sportprogramm.
+
+
+               02 Im Lehrerzimmer ...                                         a        kann man sich für das Sportfest anmelden.
+                                                                              b        bekommen die Gewinner einen Preis.
+                                                                              c        gibt es Informationen zum Sportfest.
+
+
+               Text 1
+               1   Jasmin ruft wegen der Party ihres Bruders an.                  Richtig          Falsch
+
+
+
+               2   Jasmin wird ...                                            a        einen Kuchen backen.
+                                                                              b        jemanden mitbringen.
+                                                                              c        später kommen.
+
+               Text 2
+               3   Du hörst das Wetter fü r die nächsten zwei Wochen.            Richtig          Falsch
+
+
+
+               4   Übermorgen ...                                             a        wird es heiß.
+                                                                              b        bleibt es kü hl.
+                                                                              c        wird es regnen.
+
+               Text 3
+               5   Thomas und Marc treffen sich in München.                       Richtig          Falsch
+
+
+
+               6   Thomas muss Geld mitbringen für ...                        a        den Eintritt zum Olympiapark.
+                                                                              b        eine Stadtrundfahrt.
+                                                                              c        Zugticket und Verpflegung.
+
+               Text 4
+               7   Heute gelten besondere Öffnungszeiten.                         Richtig          Falsch
+
+
+
+               8   Die Badegäste sollen ...                                   a        sich umziehen gehen.
+                                                                              b        das Restaurant verlassen.
+                                                                              c        vergessene Gegenstände abholen.
+
+               Text 5
+               9   „Song oder Gong“ ist eine Musiksendung.                        Richtig          Falsch
+
+
+
+               10 Wenn man den „Gong“ hört, ...                               a        bekommt man eine Aufgabe.
+                                                                              b        darf man sich ein Lied wünschen.
+                                                                              c        soll man im Studio anrufen.
+
+
+
+Vs_04_070115
+                                                               Seite 18
+                                                    ZERTIFIKAT B1        HÖREN
+                                        MODELLSATZ JUGENDLICHE           KANDIDATENBLÄTTER
+
+
+
+               Teil 2
+
+
+               Du hörst nun einen Text. Du hörst den Text einmal. Dazu löst du fünf Aufgaben.
+               Wähle bei jeder Aufgabe die richtige Lösung a , b oder c .
+               Lies jetzt die Aufgaben 11 bis 15. Dazu hast du 60 Sekunden Zeit.
+
+               Du nimmst an einer Wander-Tour teil und hörst die Informationen zu Beginn der Tour.
+
+
+
+
+               11   Am ersten Tag ...                               a      wird am Abend gemeinsam gegessen.
+                                                                    b      gibt es eine kurze Wanderung nach Altstätten.
+                                                                    c      geht die Gruppe zu einem Grillfest.
+
+
+
+
+               12 Wer keine Wanderschuhe hat, ...                   a      muss wieder nach Hause fahren.
+                                                                    b      darf einen Tag nicht mitwandern.
+                                                                    c      sollte sich Wanderschuhe kaufen.
+
+
+
+
+               13 Das Essen werden die Jugendlichen ...             a      morgens selber vorbereiten.
+                                                                    b      abends fü r den nächsten Tag bekommen.
+                                                                    c      fü r die ganze Woche in Eichberg erhalten.
+
+
+
+
+               14 Die Jugendlichen sollen ...                       a      beim Wandern gut auf ihre Rucksäcke
+                                                                           aufpassen.
+                                                                    b      sich beim Wandern nicht von der Gruppe
+                                                                           entfernen.
+                                                                    c      ihre Rucksäcke von Andy kontrollieren lassen.
+
+
+
+
+               15 Auf den Wanderungen sollen die                    a      Tiere und Pflanzen beobachten.
+                  Jugendlichen ...                                  b      ihr Handy ausschalten.
+                                                                    c      ihren Abfall mitnehmen.
+
+
+
+
+Vs_04_070115
+                                                              Seite 19
+                                                       ZERTIFIKAT B1       HÖREN
+                                         MODELLSATZ JUGENDLICHE            KANDIDATENBLÄTTER
+
+
+
+               Teil 3
+
+
+               Du hörst nun ein Gespräch. Du hörst das Gespräch einmal. Dazu löse sieben Aufgaben.
+               Wähle: Sind die Aussagen Richtig oder Falsch ?
+               Lies jetzt die Aufgaben 16 bis 22. Dazu hast du 60 Sekunden Zeit.
+
+               Du sitzt in der Straßenbahn und hörst, wie sich eine Schülerin und ein Schüler, Klara und Julian, unterhalten.
+
+
+
+
+               16 Julian interessiert sich fü r Sprachen.                                         Richtig        Falsch
+
+
+
+
+               17 Klara hat bei einem zweisprachigen Theaterstück mitgemacht.                      Richtig        Falsch
+
+
+
+
+               18 Die Klassen 9/1 und 9/2 waren mit Platz 25 zufrieden.                            Richtig        Falsch
+
+
+
+
+               19 Klara hat einer Mitschülerin mit dem Text geholfen.                              Richtig        Falsch
+
+
+
+
+               20 Klaras Klasse war viel besser als alle anderen Gruppen.                          Richtig        Falsch
+
+
+
+
+               21 Eine Klasse aus Hannover hatte wunderschöne Kostüme an.                          Richtig        Falsch
+
+
+
+
+               22 Klaras Klasse fährt diesen Sommer nach Spanien.                                  Richtig        Falsch
+
+
+
+
+Vs_04_070115
+                                                                Seite 20
+                                                      ZERTIFIKAT B1        HÖREN
+                                         MODELLSATZ JUGENDLICHE            KANDIDATENBLÄTTER
+
+
+
+               Teil 4
+
+
+               Du hörst nun eine Diskussion. Du hörst die Diskussion zweimal. Dazu löst du acht Aufgaben.
+               Ordne die Aussagen zu: Wer sagt was?
+               Lies jetzt die Aussagen 23 bis 30. Dazu hast du 60 Sekunden Zeit.
+
+
+               Die Moderatorin der Radiosendung „Pro und Kontra“ diskutiert mit dem Schulsprecher Andreas Firning
+               und der Mathematik- und Biologielehrerin Helena Dreuer über Schuluniformen.
+
+
+
+                                                                                                        er at
+                                                                                                   He         or
+                                                                                                      le na
+                                                                                                   An       Dr eu
+                                                                                                     dr  ea        er
+                                                                                               od           s Fi rnin
+                                                                                            M                         g
+
+               Beispiel
+               0   In den meisten Schulen gibt es keine Uniformen mehr.                        a       b     c
+
+
+
+
+               23 Die Schü ler des Boltzmann-Gymnasiums haben sich zu sehr mit                a       b     c
+
+                   Marken beschäftigt.
+
+
+               24 In Deutschland sind die Eltern fü r die Schulkleidung ihrer Kinder          a       b     c
+
+                   verantwortlich.
+
+
+               25 Mit einer Schuluniform kann man keinen eigenen Stil entwickeln.              a       b     c
+
+
+
+
+               26 Durch die Uniformen fühlen sich die Schüler als Gemeinschaft.                a       b     c
+
+
+
+
+               27 Schuluniformen kosten viel Geld.                                             a       b     c
+
+
+
+
+               28 Die Schüler sind stolz auf ihre Schulgemeinschaft.                           a       b     c
+
+
+
+
+               29 Die Schüler passen jetzt im Unterricht besser auf.                           a       b     c
+
+
+
+
+               30 Kleidung ist unter den Schülern kein so wichtiges Thema mehr.                a       b     c
+
+
+
+
+Vs_04_070115
+                                                                Seite 21
+                         ZERTIFIKAT B1
+               MODELLSATZ JUGENDLICHE
+
+
+
+
+Vs_04_070115
+                                 Seite 22
+                          ZERTIFIKAT B1         SCHREIBEN
+               MODELLSATZ JUGENDLICHE           KANDIDATENBLÄTTER
+
+
+
+
+                            Kandidatenblätter
+
+                                Schreiben
+                                60 Minuten
+
+
+                  Das Modul Schreiben besteht aus drei Teilen.
+
+                  In den Aufgaben 1 und 3
+                  schreibst du E-Mails.
+                  In Aufgabe 2
+                  schreibst du einen Diskussionsbeitrag.
+
+                  Du kannst mit jeder Aufgabe beginnen.
+                  Schreibe deine Texte auf die
+                  Antwortbogen.
+
+                  Bitte schreibe deutlich und
+                  verwende keinen Bleistift.
+
+                  Hilfsmittel wie z. B. Wörterbücher oder
+                  Mobiltelefone sind nicht erlaubt.
+
+
+
+
+Vs_04_070115
+                                     Seite 23
+                                                      ZERTIFIKAT B1         SCHREIBEN
+                                        MODELLSATZ JUGENDLICHE              KANDIDATENBLÄTTER
+
+
+
+
+               Aufgabe 1    Arbeitszeit: 20 Minuten
+
+
+               Letzte Woche fand an deiner Schule ein Sporttag statt.
+               Ein Schulfreund/eine Schulfreundin von dir konnte leider nicht dabei sein, weil er/sie krank war.
+               – Beschreibe: Wie war der Sporttag?
+               – Begründe: Was hat dir besonders gut gefallen?
+               – Mache einen Vorschlag fü r ein Treffen.
+
+                            Schreibe eine E-Mail (circa 80 Wörter).
+                            Schreibe etwas zu allen drei Punkten.
+                            Achte auf den Textaufbau (Anrede, Einleitung, Reihenfolge der Inhaltspunkte, Schluss).
+
+
+
+
+               Aufgabe 2    Arbeitszeit: 25 Minuten
+
+
+               Du hast in einer Online-Jugendzeitschrift einen Artikel zum Thema „Fertige Hausaufgaben aus dem
+               Internet?“ gelesen. Im Diskussionsforum der Zeitschrift findest du folgende Meinung:
+
+
+
+
+                                    www.diskussion-aktuell.de
+
+
+                                   Gästebuch
+                                   26.04. 21:30 Uhr
+                                   Kevin            Endlich eine tolle Möglichkeit, langweilige
+                                                    Schulaufgaben bequem zu erledigen. Gute
+                                                    Schü ler stellen oft ihre Texte zum kosten-
+                                                    losen Download ins Internet. Eine fertige
+                                                    Arbeit zu Goethes „Faust“ ist schnell
+                                                    gefunden und noch schneller ausgedruckt.
+                                                    Wär doch blöd, es nicht zu tun.
+                                   26.04. 21:42 Uhr
+
+
+
+                            Schreibe nun deine Meinung zum Thema (circa 80 Wörter).
+
+
+
+
+               Aufgabe 3    Arbeitszeit: 15 Minuten
+
+
+               Deine Sprachkursleiterin, Frau Wolmer, hat fü r die Gruppe einen Kinobesuch geplant.
+               Du kannst aber leider nicht mitkommen.
+
+               Schreibe an Frau Wolmer. Entschuldige dich höflich und berichte, warum du nicht mitkommen kannst.
+
+
+
+                            Schreibe eine E-Mail (circa 40 Wörter).
+                            Vergiss nicht die Anrede und den Gruß am Schluss.
+
+
+
+
+Vs_04_070115
+                                                                 Seite 24
+                          ZERTIFIKAT B1        SPRECHEN
+               MODELLSATZ JUGENDLICHE          KANDIDATENBLÄTTER
+
+
+
+
+                           Kandidatenblätter
+
+                               Sprechen
+                    15 Min. für zwei Teilnehmende
+
+
+                  Das Modul Sprechen besteht aus drei Teilen.
+
+                  In Teil 1 planst du etwas gemeinsam mit dei-
+                  nem Partner/deiner Partnerin
+                  (circa 3 Minuten).
+                  In Teil 2 präsentierst du ein Thema
+                  (circa 3 Minuten). Wähle ein Thema
+                  (Thema 1 oder Thema 2) aus.
+                  In Teil 3 sprichst du über dein Thema und
+                  das deines Partners/deiner Partnerin
+                  (circa 2 Minuten).
+
+                  Deine Vorbereitungszeit beträgt 15 Minuten.
+                  Du bereitest dch allein vor.
+                  Du darfst dir zu jeder Aufgabe Notizen
+                  machen. In der Prüfung sollst du frei
+                  sprechen.
+
+                  Hilfsmittel wie z. B. Wörterbücher oder
+                  Mobiltelefone sind nicht erlaubt.
+
+
+
+
+Vs_04_070115
+                                    Seite 25
+                                                     ZERTIFIKAT B1       SPRECHEN
+                                        MODELLSATZ JUGENDLICHE           KANDIDATENBLÄTTER
+
+
+
+               Teil 1 Gemeinsam etwas planen       Dauer: circa drei Minuten
+
+
+               Am Ende des Schuljahres möchte deine Klasse eine Party organisieren.
+               Da ein Mitschüler die Klasse verlässt, wollt ihr ihm ein Abschiedsgeschenk machen.
+
+               Sprich über die Punkte unten, mach Vorschläge und reagiere auf die Vorschläge deines
+               Gesprächspartners/deiner Gesprächspartnerin.
+               Plant und entscheidet gemeinsam, was ihr tun möchtet.
+
+
+
+
+                        Klassenparty planen und Geschenk organisieren
+                        – Wann? Wo?
+                        – Wen noch einladen? (Eltern, ...)
+                        – Essen, Getränke? (mitbringen, kaufen, ...)
+                        – Geschenk?
+                        – ...
+
+
+
+
+Vs_04_070115
+                                                              Seite 26
+                                                     ZERTIFIKAT B1        SPRECHEN
+                                        MODELLSATZ JUGENDLICHE            KANDIDATENBLÄTTER
+
+
+
+               Teil 2 Ein Thema präsentieren        Dauer: circa drei Minuten
+
+
+               Wähle ein Thema (Thema 1 oder Thema 2) aus.
+
+               Du sollst deinen Zuhörern ein aktuelles Thema präsentieren. Dazu findest du hier fünf Folien.
+               Folge den Anweisungen links und schreibe deine Notizen und Ideen rechts daneben.
+
+                                                    Thema 1
+
+               Stelle dein Thema vor.
+               Erkläre den Inhalt und
+               die Struktur deiner
+               Präsentation.
+
+
+
+
+               Berichte von deiner
+               Situation oder
+               einem Erlebnis im
+               Zusammenhang mit
+               dem Thema.
+
+
+
+               Berichte von der
+               Situation in deinem
+               Heimatland und gib
+               Beispiele.
+
+
+
+
+               Nenne die Vor- und
+               Nachteile und
+               sag dazu deine
+               Meinung.
+               Gib auch Beispiele.
+
+
+
+               Beende deine
+               Präsentation und
+               bedanke dich bei den
+               Zuhörern.
+
+
+
+
+               Teil 3 – siehe nächste Seite unten
+
+
+
+
+Vs_04_070115
+                                                               Seite 27
+                                                     ZERTIFIKAT B1        SPRECHEN
+                                        MODELLSATZ JUGENDLICHE            KANDIDATENBLÄTTER
+
+
+
+               Teil 2 Ein Thema präsentieren        Dauer: circa drei Minuten
+
+
+               Du sollst deinen Zuhörern ein aktuelles Thema präsentieren. Dazu findest du hier fünf Folien.
+               Folge den Anweisungen links und schreibe deine Notizen und Ideen rechts daneben.
+
+                                                    Thema 2
+
+               Stelle dein Thema vor.
+               Erkläre den Inhalt und
+               die Struktur deiner
+               Präsentation.
+
+
+
+
+               Berichte von deiner
+               Situation oder
+               einem Erlebnis im
+               Zusammenhang mit
+               dem Thema.
+
+
+
+               Berichte von der
+               Situation in deinem
+               Heimatland und gib
+               Beispiele.
+
+
+
+
+               Nenne die Vor- und
+               Nachteile und
+               sag dazu deine
+               Meinung.
+               Gib auch Beispiele.
+
+
+
+               Beende deine
+               Präsentation und
+               bedanke dich bei den
+               Zuhörern.
+
+
+
+
+               Teil 3 Über ein Thema sprechen
+
+               Nach deiner Präsentation:
+               Reagiere auf die Rückmeldung und auf Fragen der Prüfer/-innen und des Gesprächspartners/
+               der Gesprächspartnerin.
+
+               Nach der Präsentation deines Partners/deiner Partnerin:
+               a) Gib eine Rückmeldung zur Präsentation deines Partners/deiner Partnerin
+                  (z. B. wie dir die Präsentation gefallen hat, was für dich neu oder besonders interessant war usw.).
+               b) Stelle auch eine Frage zur Präsentation deines Partners/deiner Partnerin.
+
+
+Vs_04_070115
+                                                               Seite 28
+                        ZERTIFIKAT B1
+              MODELLSATZ JUGENDLICHE       PRÜFERBLÄTTER
+
+
+
+
+                            Prüferblätter
+
+
+                            Lesen
+                            Antwortbogen
+                            Lösungen
+
+                            Hören
+                            Antwortbogen
+                            Lösungen
+                            Transkriptionen
+
+                            Schreiben
+                            Antwortbogen
+                            Bewertungskriterien
+                            Bewertungsbogen
+                            Leistungsbeispiele
+
+                            Sprechen
+                            Hinweise für Prüfende
+                            Bewertungskriterien
+                            Bewertungsbogen
+
+
+
+
+Vs04_070115
+                                Seite 29
+Seite 30
+Seite 31
+Seite 32
+Seite 33
+                                                      ZERTIFIKAT B1         TRANSKRIPTIONEN
+                                        MODELLSATZ JUGENDLICHE              PRÜFERBLÄTTER
+
+
+
+              Hören Teil 1
+
+
+              Du hörst nun fünf kurze Texte. Du hörst jeden Text zweimal. Zu jedem Text löse zwei Aufgaben.
+              Wähle bei jeder Aufgabe die richtige Lösung.
+              Lies zuerst das Beispiel. Dazu hast du 10 Sekunden Zeit.
+
+
+              Beispiel                                                Nummer 3
+              Du hörst eine Durchsage in der Schule.                  Du hörst folgende Nachricht auf der Mobilbox
+              Guten Morgen, hier spricht Frau Mayerhofer! Hier        deines Telefons.
+              sind die wichtigsten Informationen für diese Schul-     Hallo Thomas! Hier spricht Marc. Ich ruf’ an, weil du
+              woche: die Breakdance-Gruppe und die Mädchen-           heute nicht in der Schule warst. Vergiss nicht,
+              Fußball-AG am Mittwoch fallen leider aus, weil Herr     morgen haben wir den Ausflug mit unserer Klasse.
+              Melder krank ist. Dafür ist Frau Lehmann wieder         Wir treffen uns um 07.45 Uhr am Bahnhof und
+              gesund. Das heißt, es haben alle zweiten Klassen        fahren mit dem Zug nach München. Am meisten
+              wieder ganz normal Sportunterricht. Und dann noch       freue ich mich auf den Olympiapark. Wir haben aber
+              eine Meldung an die Schüler, die beim Sportfest         auch 3 Stunden Zeit, um uns in der Stadt umzuschau-
+              letzte Woche einen ersten Platz gemacht haben:          en. Denk daran, 20 Euro für die Fahrt und das
+              ihr könnt euch nach der Schule euer Zertifikat im       Mittagessen mitzunehmen. Ruf an, falls du noch was
+              Lehrerzimmer abholen! Und auch ein kleiner Preis        wissen willst. Bis morgen!
+              wartet noch auf euch ... Nun aber allen einen
+              schönen neuen Schultag!                                 Nummer 4
+                                                                      Du hörst eine Durchsage im Schwimmbad.
+              Nummer 1                                                Achtung, liebe Badegäste, wir bitten um Ihre Auf-
+              Du hörst folgende Nachricht auf der Mobilbox            merksamkeit! Unser Bad schließt heute wegen des
+              deines Telefons.                                        Feiertags bereits um 19 Uhr. Wir bitten Sie deshalb,
+              Hallo, hier ist Jasmin! Ich rufe wegen deiner Party     die Schwimmbecken und das Schwimmareal nun
+              heute Abend an. Ich komme ganz bestimmt, werde          zu verlassen und sich zu den Umkleidekabinen zu
+              mich aber etwas verspäten, weil ich meinen Bruder       begeben. Bitte achten Sie darauf, dass Sie nichts
+              zum Bahnhof bringen muss. Ich freue mich schon          vergessen. Das Schwimmbad-Restaurant ist noch bis
+              sehr auf die Party. Soll ich etwas zum Essen mitbrin-   20 Uhr geöffnet. Wir danken Ihnen, dass Sie heute
+              gen? Ich könnte Brötchen machen. Kuchen geht            bei uns waren und hoffen, Sie bald wieder im Hallen-
+              leider nicht, denn Backen ist nicht so mein Ding, wie   bad Schönbühl begrüßen zu dürfen.
+              du ja weißt. Ach ja, ich hab noch Cola und Orangen-
+              saft zu Hause. Das bring ich auf jeden Fall mit. Also   Nummer 5
+              bis später! Tschüs!                                     Du hörst eine Ansage im Radio.
+                                                                      Wartest du schon lange darauf, dass mal wieder dein
+              Nummer 2                                                Lieblingslied im Radio kommt? Oder willst du lieber
+              Du hörst den Wetterbericht im Radio.                    um einen tollen Preis spielen? Bei unserem Zuhörer-
+              Das Wetter bleibt auch weiterhin unbeständig.           Spiel „Song oder Gong“ musst du dich entscheiden:
+              Wolken, Sonne und Regen wechseln sich diese Woche       Wählst du „Song“, erfüllen wir deinen Musikwunsch.
+              ab. Heute und morgen sind im Westen und Süden           Entscheidest du dich für „Gong“, kannst du einen
+              Gewitter möglich. Erst übermorgen bleibt es trocken,    super Preis gewinnen. Dazu musst du nach dem Gong
+              aber die Badehose muss auch dann noch im Schrank        nur eine einzige Aufgabe lösen: zum Beispiel hast
+              bleiben. Die Höchsttemperatur beträgt 13 Grad, im       du 30 Sekunden Zeit, fünf Tiere mit dem Anfangs-
+              Süden sind bis zu 16 Grad möglich. Erst im Laufe der    buchstaben „E“ zu nennen … Was wählst du also:
+              nächsten Woche bessert sich das Wetter und wir          Song oder Gong? Ruf uns JETZT im Studio an und
+              haben wieder heiße und sommerliche Temperaturen         sei dabei ...
+              mit bis zu 30 Grad.
+
+
+
+
+Vs04_070115
+                                                                 Seite 34
+                                                    ZERTIFIKAT B1        TRANSKRIPTIONEN
+                                       MODELLSATZ JUGENDLICHE            PRÜFERBLÄTTER
+
+
+
+              Hören Teil 2
+
+
+              Du hörst nun einen Text. Du hörst den Text einmal. Dazu löst du fünf Aufgaben.
+              Wähle bei jeder Aufgabe die richtige Lösung a , b oder c . Lies jetzt die Aufgaben 11 bis 15.
+              Dazu hast du 60 Sekunden Zeit.
+
+
+              Du nimmst an einer Wander-Tour teil und hörst die Informationen zu Beginn der Tour.
+
+              Hallo zusammen … ! Ja hallo … jetzt aber Ruhe bitte! Mein Name ist Andy, ich bin für die
+              nächsten fünf Tage euer Bergführer. Schön, dass ihr da seid, ich freu‘ mich auf die Woche
+              mit euch. Seid ihr denn bereit für unsere Tour? Ok. Zuerst bekommt ihr aber noch ein paar
+              wichtige Informationen von mir. Hört bitte gut zu, ich möchte nicht alles dreimal sagen.
+              Also, wir sind hier in Altstätten im Kanton Sankt Gallen, auf 465 Metern Höhe. Heute
+              werden wir erst mal nur eine kurze Strecke nach Eichberg wandern, das sind etwa einein-
+              halb Stunden. Dort werden wir dann abends gemeinsam grillieren, und wir haben dann
+              auch Gelegenheit, uns etwas kennenzulernen. Dann werden wir zum ersten Mal eine Nacht
+              im Heu schlafen, bevor es dann morgen richtig losgeht.
+
+              In den nächsten fünf Tagen werden wir jeden Tag etwa 5-6 Stunden wandern, übrigens
+              meist über Wiesen und feste Wege, aber hin und wieder wird der Weg auch sehr steil oder
+              etwas rutschig sein. Ich hoffe drum, dass ihr richtige Wanderschuhe von zu Hause mit-
+              gebracht habt? Wer nur Sportschuhe dabei hat, für den geht die Wanderung am dritten Tag
+              nicht. Der muss dann ein Busticket kaufen und zum nächsten Schlaflager fahren.
+              Ach ja, noch wegen dem Essen: Heute Abend werden wir in Eichberg unsere Rucksäcke
+              füllen. Ihr bekommt dort das Essen und die Getränke für morgen, dazu ein paar Süssig-
+              keiten und Pflaster für Notfälle. So machen wir das dann die ganze Woche: Das Essen und
+              die Getränke für den jeweils nächsten Tag bekommt ihr jeden Abend dort, wo wir schlafen.
+              Wer viel Hunger hat, kann sich morgens beim Frühstück auch noch zwei, drei Brote selber
+              machen. Wandern macht ja echt keinen Spass, wenn man ständig Hunger hat. Ja, und bitte,
+              kontrolliert vor und nach jeder Wanderung, dass ihr alles Wichtige in eurem Rucksack habt
+              und sagt mir, wenn euch etwas fehlt.
+
+              Ah ja, noch etwas Wichtiges: Ich denke, ich muss keinem von euch sagen, dass ihr bitte
+              aufpasst, wenn wir unterwegs sind: Schaut immer darauf, dass ihr bei der Gruppe bleibt!
+              Es wäre wirklich blöd, wenn wir jemanden suchen müssten.
+
+              Und – bevor ich’s vergesse: denkt daran, dass wir in der Natur unterwegs sind: laute Musik
+              von euren Handys und so weiter, das geht gar nicht, weil wir die Tiere und Pflanzen in
+              unserer Umgebung nicht stören wollen. Und bitte packt auch euren Abfall immer ein, wenn
+              wir gepicknickt haben. So, das war’s also an Infos, und nun kann’s losgehen.
+
+
+
+
+Vs04_070115
+                                                              Seite 35
+                                                        ZERTIFIKAT B1         TRANSKRIPTIONEN
+                                         MODELLSATZ JUGENDLICHE               PRÜFERBLÄTTER
+
+
+
+              Hören Teil 3
+
+
+              Du hörst nun ein Gespräch. Du hörst das Gespräch einmal. Dazu löse sieben Aufgaben.
+              Wähle: Sind die Aussagen richtig oder falsch?
+              Lies jetzt die Aufgaben 16 bis 22. Dazu hast du 60 Sekunden Zeit.
+
+
+              Du sitzt in der Straßenbahn und hörst, wie sich eine Schülerin und ein Schüler, Klara und Julian, unterhalten.
+
+
+              Julian:   Hey Klara!                                       Julian:   Aber du hast doch extrem viel geübt?
+              Klara:    Hey Julian! Hast du schon gehört? Wir haben      Klara:    Ja, ich weiß, aber so ist das nun mal. Weißt
+                        tatsächlich gewonnen!                                      du, wenn du plötzlich auf der Bühne stehst,
+              Julian:   Gewonnen? Was?                                             so ganz im Kostüm und so, und du spürst die
+              Klara:    Ach Mensch, das hab ich dir doch erzählt!                  Blicke der Jury, dann ist das ganz anders als
+                        Alle neunten Klassen haben beim Landes-                    auf dem Heimweg in der Straßenbahn oder –
+                        wettbewerb Fremdsprachen mitgemacht! Wir                   oder bei den Proben.
+                        haben doch schon ewig an diesem Theater-         Julian:   Na gut, das versteh ich. Und ihr habt echt
+                        stück auf Spanisch und Englisch geübt! Das                 gewonnen? 1. Platz und so?
+                        hab ich dir doch aber erzählt.                   Klara:    Ja! Irre, oder? Es war furchtbar knapp. Da
+              Julian:   Ach sooo. Aber ich kann nun mal kein                       war noch eine Klasse aus ähm … ich glaub
+                        Spanisch, und Englisch ist auch echt lang-                 aus Hannover oder so … ja und die haben
+                        weilig! Wenn du mir von „Jugend forscht“                   eine echt geniale Komödie auf Englisch
+                        erzählt hättest, dann …                                    und Italienisch gemacht. Sie haben das
+              Klara:    Haha, ihr und eure Naturwissenschaften.                    Engalienisch genannt!
+                        Dann erzähl ich dir eben nicht davon.            Julian:   Nicht sehr einfallsreich …
+              Julian:   Ach komm, war nur‘n Witz. Ich weiß schon:        Klara:    Naja … es passte schon, weil es irgendwie
+                        Theater, Englisch, Spanisch, du hast den                   auch um Engel ging und so. Also – echt süß.
+                        halben Text auf Spanisch geschrieben und                   Die Geschichte war eigentlich besser als un-
+                        dann aber lieber im englischen Teil mit-                   sere. Aber ihre Kostüme waren wohl irgend-
+                        gespielt. Siehst du? Ich hab dir zugehört! Und             wie auf der Reise nach Leipzig kaputt gegan-
+                        jetzt erzähl schon!                                        gen oder schmutzig geworden oder so, und
+              Klara:    Na gut … Wir waren echt aufgeregt. Die Leute               da mussten sie improvisieren. Das hat man
+                        von der 9/1 und 9/2 hatten ja so eine Art                  auch gesehen. Die waren irgendwie seltsam.
+                        Musiktheater auf Französisch geschrieben.                  Das hat sie dann Punkte gekostet, obwohl sie
+                        Musikalisch war das auch echt gut, aber naja,              sonst so gut waren wie wir. Oder vielleicht
+                        man hat kaum was von der Sprache verstan-                  sogar besser.
+                        den. Sind eben keine richtigen Sprachen-         Julian:   Aha. Und was habt ihr nun gewonnen?
+                        klassen. Sie haben aber trotzdem einen guten     Klara:    Ey, das ist das Beste: Erstens dürfen wir
+                        Platz gemacht und sich auch echt gefreut.                  beim Bundeswettbewerb teilnehmen, der ist
+              Julian:   Welchen denn?                                              irgendwann im Juli. Und wir können nächstes
+              Klara:    Den 25 Platz. Bei über 90 Teilnehmern                      Jahr eine Klassenreise nach Spanien machen!
+                        eigentlich nicht übel, oder? Und dann waren                Alles bezahlt! Wahnsinn, oder? – Au, hier ist
+                        wir dran. Mann, ich war so nervös, dass ich                meine Haltestelle, ich muss raus; bis bald!
+                        als allererstes mal meinen Text vergessen        Julian:   Tschüss Klara!
+                        habe. Aber Moni hat einfach meine Zeile
+                        mitgesprochen, und dann wusste ich es auch
+                        wieder und konnte weiter machen. Hey, sie
+                        hat mich echt gerettet.
+
+
+
+
+Vs04_070115
+                                                                   Seite 36
+                                                                         ZERTIFIKAT B1         TRANSKRIPTIONEN
+                                                          MODELLSATZ JUGENDLICHE               PRÜFERBLÄTTER
+
+
+
+                             Hören Teil 4
+
+
+                             Du hörst nun eine Diskussion. Du hörst die Diskussion zweimal. Dazu löse acht Aufgaben.
+                             Ordne die Aussagen zu: Wer sagt was?
+                             Lies jetzt die Aussagen 23 bis 30. Dazu hast du 60 Sekunden Zeit.
+
+                             Die Moderatorin der Radiosendung „Pro und Kontra“ diskutiert mit dem Schulsprecher Andreas Firning
+                             und der Mathematik- und Biologielehrerin Helena Dreuer über Schuluniformen.
+
+
+              Moderatorin:   Hallo und willkommen bei unserer heutigen Gesprächs-                        aussehen soll. Am Ende gab es einen Preis für den
+                             runde zum Thema „Schuluniformen“. Sie sind zwar in                          besten Vorschlag. Die Uniformen sehen jetzt eigentlich
+                             Deutschland selten geworden, werden aber jetzt wieder                       ganz gut aus.
+                             ganz heiß diskutiert. Dazu begrüße ich im Studio Frau        Fr. Dreuer:    Und darüber hinaus ist das Gefühl für die Gemeinschaft
+                             Helena Dreuer, Lehrerin am Boltzmann Gymnasium in                           in der Schule auf jeden Fall besser geworden. Diese
+                             Bremen, und Herrn Andreas Firning, den Schulsprecher                        Cliquen gibt es jetzt weniger. Dafür gibt es jetzt mehr
+                             dieses Gymnasiums. Frau Dreuer, an Ihrer Schule wurde                       Gruppen, die sich aus Freunden bilden und nicht auf-
+                             die Schuluniform vor zwei Jahren wieder eingeführt.                         grund des gleichen Kleidungsstils. Das Gemeinschafts-
+                             Was war dafür denn der Grund?                                               gefühl unter den Schülern ist jetzt stärker und in den
+              Fr. Dreuer:    Nun ja, wir hatte einige Problem mit Schülergruppen, wo                     Pausen gibt es deutlich weniger Ärger.
+                             es Konflikte gab, ausgelöst durch verschiedene Mode-         Moderatorin:   Das klingt ja richtig positiv. Nun sind aber Schul-
+                             trends oder Stile. Es gab verschiedene Schülergruppen                       uniformen nicht mal so billig, da kann so ein Projekt an
+                             ... da hat sich jede Gruppe mit einer anderen Marke oder                    einer Schule schon teuer werden. Vor allem an einer
+                             einem anderen Stil identifiziert. Die sind dann öfters an-                  öffentlichen Schule muss man ja ständig um finanzielle
+                             einandergeraten. Sowas ist ja nicht unüblich und gehört                     Mittel kämpfen. Wie wurde das an Ihrer Schule um-
+                             ja auch zur Entwicklung der Persönlichkeit von jungen                       gesetzt, Frau Dreuer?
+                             Menschen. Aber dann wurde es immer aggressiver und           Fr. Dreuer:    Also, da haben Sie Recht, das war nicht so einfach! Aber
+                             wir mussten einen Sicherheitsdienst für die Pausen-                         nicht nur die Schule, sondern auch die Eltern investieren
+                             aufsicht einstellen. Das war dann der Zeitpunkt, als wir                    einiges. Die Schule an sich bezahlt 30% der Ausgaben.
+                             mit den Eltern zusammen etwas dagegen unternehmen                           Das ist fast wie Werbung – wie beim Trikot einer Fuß-
+                             wollten, denn so ein starkes Markendenken hat einfach                       ballmannschaft.
+                             zu viele Probleme verursacht.                                Moderatorin:   Und spielen denn jetzt wirklich alle im selben Team,
+              Moderatorin:   Dann ist das also in Zusammenarbeit mit den Eltern ent-                     Herr Firning?
+                             standen, wenn ich Sie richtig verstanden habe, denn in       Andreas:       Naja, bei uns ist das ja eigentlich ein Handballteam,
+                             Deutschland darf ja die Schule selbst nicht vorschreiben,                   Fußball wird an unserer Schule nicht so viel gespielt.
+                             was Schüler anziehen müssen, Eltern dürfen das schon.                       Nein, aber im Ernst: Wenn zum Beispiel mehrere Schüler
+              Fr. Dreuer:    Genau, das war eine wichtige Zusammenarbeit, denn                           auf den Bus warten, bei einer Haltestelle; das sieht dann
+                             ohne die Zustimmung der Eltern wäre das nicht möglich                       jeder gleich, aha, die gehen aufs Boltzmann! Die Schüler
+                             gewesen. In anderen Ländern ist das wohl so üblich, also                    fühlen sich nicht mehr allein und viele sind sogar stolz
+                             in England zum Beispiel. England ist ja bekannt für seine                   auf ihre Schule.
+                             Schuluniformen. Aber in Deutschland ist das nicht so         Moderatorin:   Sieht man denn auch im Unterricht einen Unterschied zu
+                             einfach, so etwas einzuführen.                                              früher, als noch jeder Schüler und jede Schülerin anders
+              Moderatorin:   Frau Dreuer, es gab also häufig Konflikte, die zwischen                     ausgesehen haben, Frau Dreuer?
+                             den Schülern entstanden sind. Wie haben denn die             Fr. Dreuer:    Da hat sich schon einiges geändert, muss ich sagen.
+                             Schüler selbst das erlebt, Herr Firning?                                    Ich merke mir die Namen der Schüler nur noch schwer,
+              Andreas:       Das stimmt schon, das war oft ein Grund, warum jemand                       denn früher hatten sie eben noch unterschiedliche
+                             am Schulhof von einem anderen wegen seiner Marken-                          Kleidung an. Aber im Ernst: Ich glaube schon, dass die
+                             Jacke oder einer Marken-Hose angeredet wurde. Da ist                        Aufmerksamkeit im Unterricht besser wurde, die sind
+                             dann oft wirklich Streit entstanden. Und ein paarmal ist                    einfach nicht mehr so abgelenkt und können sich mehr
+                             das richtig ernst geworden und hatte auch Konsequen-                        konzentrieren – wenn sie wollen, natürlich!
+                             zen, mit Schulausschluss und so. Das ist jetzt viel besser   Andreas:       Ich glaube, im Unterricht hat sich da nicht so viel geän-
+                             geworden und am Pausenhof ist es auch viel ruhiger.                         dert, natürlich redet man jetzt eben über andere Sachen
+              Moderatorin:   Und wie haben dann die Schüler auf die Einführung der                       mehr als über Kleidung, mehr über Musik und Sport und
+                             Schuluniformen reagiert? Gab es da viele Proteste?                          so. Ich finde aber nicht, dass wir uns im Unterricht mehr
+              Andreas:       Viele sagen, dass eine Uniform langweilig aussieht und                      auf das Lernen konzentrieren, das hängt eher vom Alter
+                             viele möchten aber die eigene Persönlichkeit über die                       ab und vom Fach.
+                             Kleidung, den Stil ausdrücken– also diese Freiheit gibt es   Moderatorin:   Ich danke Ihnen beiden für das interessante Gespräch,
+                             nicht mehr, das fehlt dann schon. Viele dachten am An-                      das Thema Schuluniformen bleibt also weiter in der
+                             fang – glaube ich – sie müssen jetzt was richtig Konser-                    Diskussion, meine lieben Hörerinnen und Hörer! Damit
+                             vatives anziehen. Wir haben dann einen Ideenwettbe-                         noch einen schönen Nachmittag!
+                             werb in der Schule organisiert, also wie die Uniform
+
+
+
+
+Vs04_070115
+                                                                                    Seite 37
+Seite 38
+Seite 39
+Seite 40
+Seite 41
+                                                                                     ZERTIFIKAT B1       BEWERTUNGSKRITERIEN
+                                                                                      MODELLSATZ         PRÜFERBLÄTTER
+
+
+
+                                   Bewertungskriterien Schreiben
+
+
+                                                                         A                      B                      C                     D                  E
+
+
+
+
+              AUFGABE 1
+                          Erfüllung *    Inhalt, Umfang,        Alle 3 Sprachfunk-      2 Sprachfunktio-      1 Sprachfunktion      1 Sprachfunktion     Textumfang
+                                         Sprachfunktionen       tionen inhaltlich       nen angemessen        angemessen und        angemessen           weniger als 50 %
+                                         (z. B. jemanden        und umfänglich          oder                  1 teilweise oder      oder teilweise       der geforderten
+                                         einladen, Vor-         angemessen              1 angemessen und      alle teilweise                             Wortanzahl oder
+                                         schlag machen ...)     behandelt               2 teilweise                                                      Thema verfehlt
+
+                                         Textsorte              durchgängig             erkennbar             ansatzweise           kaum erkennbar
+                                                                umgesetzt                                     erkennbar
+
+                                         Register/              situations- und         noch weitgehend       ansatzweise           nicht mehr
+                                         Soziokulturelle        partneradäquat          situations- und       situations- und       situations- und
+                                         Angemessenheit                                 partneradäquat        partneradäquat        partneradäquat
+
+                          Kohärenz       Textaufbau             durchgängig und         überwiegend           stellenweise          kaum erkennbar       Text
+                                         (z. B. Einleitung,     effektiv                erkennbar             erkennbar                                  durchgängig
+                                         Schluss …)                                                                                                      unangemessen
+                                         Verknüpfung von        angemessen              überwiegend           teilweise             kaum angemessen
+                                         Sätzen, Satzteilen                             angemessen            angemessen
+
+                          Wortschatz     Spektrum               differenziert           überwiegend           teilweise angemes-    kaum vorhanden
+                                                                                        angemessen            sen oder begrenzt
+
+                                         Beherrschung           vereinzelte             mehrere Fehlgriffe    mehrere Fehlgriffe    mehrere Fehlgriffe
+                                                                Fehlgriffe beein-       beeinträchtigen       beeinträchtigen       beeinträchtigen
+                                                                trächtigen das          das Verständnis       das Verständnis       das Verständnis
+                                                                Verständnis nicht       nicht                 teilweise             erheblich
+
+                          Strukturen     Spektrum               differenziert           überwiegend           teilweise angemes-    kaum vorhanden
+                                                                                        angemessen            sen oder begrenzt
+                                         Beherrschung           vereinzelte             mehrere Fehlgriffe    mehrere Fehlgriffe    mehrere Fehlgriffe
+                                         (Morphologie,          Fehlgriffe beein-       beeinträchtigen       beeinträchtigen       beeinträchtigen
+                                         Syntax,                trächtigen das          das Verständnis       das Verständnis       das Verständnis
+                                         Orthografie)           Verständnis nicht       nicht                 teilweise             erheblich
+
+
+
+
+              AUFGABE 2
+                          Erfüllung *    Inhalt, Umfang,        Meinungsäußerung        überwiegend           teilweise             kaum angemessen      Wie Aufgabe 1
+                                         Meinungsäußerung       inhaltlich und          angemessen            angemessen
+                                                                umfänglich
+                                                                angemessen
+
+                                         Register/              situations- und         noch weitgehend       ansatzweise           nicht mehr
+                                         Soziokulturelle        partneradäquat          situations- und       situations- und       situations- und
+                                         Angemessenheit                                 partneradäquat        partneradäquat        partneradäquat
+                          Kohärenz
+                          Wortschatz
+                                                                                                     Wie Aufgabe 1
+                          Strukturen
+
+
+
+
+              AUFGABE 3
+                          Erfüllung *    Mitteilung, Inhalt     Mitteilung inhalt-      überwiegend           stellenweise          kaum angemessen      Wie Aufgabe 1
+                                         Register/              lich und soziokul-      angemessen            angemessen
+                                         Soziokulturelle        turell angemessen
+                                         Angemessenheit
+                          Kohärenz
+                                                                                                     Wie Aufgabe 1
+                          Wortschatz
+                          Strukturen
+
+
+                          * Wird das Kriterium „Erfüllung“ mit E (0 Punkten) bewertet, ist die Punktzahl für diese Aufgabe insgesamt 0 Punkte.
+
+
+Vs04_070115
+                                                                                              Seite 42
+Seite 43
+                                                       ZERTIFIKAT B1      LEISTUNGSBEISPIELE
+                                        MODELLSATZ JUGENDLICHE            PRÜFERBLÄTTER
+
+
+
+              Leistungsbeispiele Schreiben für das Niveau B1
+
+
+              Aufgabe 1 Schulsporttag
+
+
+                  Hallo Sara!
+
+
+                  Letzten Montag hatten wir an der Schule ein Sporttag. Es was super. Wir hatten viel Spaß. Am
+                  besten fande ich den Volley-ball turnier. Wir Mädchen haben die Jungs fur 10 pünkte
+                  geschlagen. Schade das du krank warst. Es würde dir echt gefallen. Ich hoffe du wirst bald
+                  gesund. Wir konnten am Samstag ins Kino gehen. Schreib mir wen du Zeit hast.
+
+
+                  Deine Anja
+
+
+
+
+              Aufgabe 2 Hausaufgaben aus dem Internet
+
+
+                  10.02. 16.10 Uhr
+                  Anton:
+
+
+                  Ja, ich finde das auch super, dass jeder Mensch kann fertige Hausaufgaben aus dem Internet
+                  downloaden. Sie sind sehr nützlich, wenn du, z. B., keine Zeit hast oder Probleme mit
+                  Verständnis von diesen Hausaufgaben hast. Aber das wird nicht von allem auf jeden benutzen,
+                  weil diese „Internetkenntnisse“ an der Prüfung nicht helfen können. Die Leute, die schlecht
+                  selber lernen, glauben, dass fertige H/A eine tolle Erfindung sind, machen nur sie. Aber diese
+                  Menschen eine große Fehler machen: niemand kann dir helfen, du musst alles selbst machen,
+                  mit kleine Hilfe aus dem Internet.
+
+
+
+
+              Aufgabe 3 Entschuldigung
+
+
+                  Frau Wolmer,
+
+
+                  entschuldigen Sie, bitte, aber ich kann leider nicht mit der Klasse ins Kino gehen. Meine jungere
+                  Schwester ist krank, und meine Eltern arbeiten zum 21:00 Uhr. Und ich möchte sie nicht allein
+                  lassen. Es tut mir leid, aber ich hoffe an Ihre Verständniss.
+                  Entschuldigung nochmal.
+
+
+                  Alexandra
+
+
+
+
+              Bei diesen Texten handelt es sich um authentische Beispiele von Deutschlernenden auf dem Niveau.
+              Fehler wurden nicht korrigiert.
+
+Vs04_070115
+                                                               Seite 44
+                                                  ZERTIFIKAT B1         HINWEISE PRÜFENDE
+                                    MODELLSATZ JUGENDLICHE              PRÜFERBLÄTTER
+
+
+
+              Hinweise zur Gesprächsführung und Moderation
+
+
+               Funktion                                            Transkript zur Moderation
+
+               Einführung        Herzlich willkommen zum Zertifikat B1.              Wie heißt du?/Wie ist dein Name?
+                                 Mein Name ist [Name Prüfer/-in 1] und das ist       Woher kommst du, …?
+                                 mein/-e Kollege/Kollegin [Name Prüfer/-in 2].       Wie lange lernst du schon Deutsch?
+                                 Guten Tag [Prüfer/-in 2].                           Und wie lange bist du schon hier in ...?
+                                                                                     Darf ich fragen: Wie gefällt es dir hier hier?
+                                                                                     (Die Teilnehmenden sprechen nacheinander)
+
+               Überleitung       Das ist schön zu hören.                             (Die Teilnehmenden sprechen miteinander)
+               zu Aufgabe 1      Beginnen wir nun mit der Prüfung. Das Modul         Habt ihr an alles gedacht? Dann ist die Planung
+                                 Sprechen hat drei Teile. Beginnen wir gleich mit    hiermit beendet. Vielen Dank.
+                                 dem ersten Teil.                                    Das war auch schon der erste Teil der Prüfung.
+                                 Ihr möchtet eine Abschiedsparty für eure Klasse
+                                 planen ...
+                                 Ihr habt hier ein paar Notizen. Bitte beginnt nun
+                                 mit der Planung.
+
+               Überleitung       Wir kommen nun zu Teil 2 und 3.                     Wer von euch möchte beginnen?
+               zu Aufgaben       In Teil 2 präsentiert ihr ein Thema.                An Prüfende und Teilnehmende/-n 2 gewandt:
+               2 und 3           Anschließend sprechen wir darüber.                  Dich darf ich bitten: Hör gut zu und überlege dir
+                                 Ihr habt vor der Prüfung ein Thema ausgewählt       eine Frage, die du stellen möchstest, wenn …
+                                 und vorbereitet.                                    fertig ist.
+                                 Bevor ihr beginnt, habe ich noch einen Tipp für     An Teilnehmende/-n 1 gewandt:
+                                 euch: Denkt bitte an eine passende Einleitung       Bitte beginne.
+                                 und einen Schluss. Und bitte versucht, nicht        (Teilnehmende/-r 1 präsentiert)
+                                 alles von euren Notizen abzulesen.                  Vielen Dank.
+
+               Überleitung       An Teilnehmende/-n 2 gewandt:                       An den/die zweite/-n Prüfende/-n gewandt:
+               zu Aufgabe 3      Darf ich dich jetzt bitten: Gib … eine              Mein/-e Kollege/Kollegin hat auch noch eine
+                                 Rückmeldung darüber, wie dir die Präsentation       Frage an dich.
+                                 gefallen hat. Und bitte stell auch eine Frage.      Prüfer/-in 2 stellt eine Frage zur Präsentation.
+                                 (Teilnehmende sprechen miteinander)                 (Prüfende/-r und Teilnehmende/-r 1 sprechen
+                                                                                     miteinander)
+                                                                                     Vielen Dank.
+
+               Erneute           An Teilnehmende/-n 2 gewandt:                       An Teilnehmende/-n 2 gewandt:
+               Überleitung zu    Kommen wir nun zu deiner Präsentation.              Bitte beginne.
+               Aufgabe 2 und 3   An Teilnehmende/-n 1 gewandt:                       (Teilnehmende/-r 2 präsentiert)
+                                 Und nun bitte ich dich: Hör gut zu und überlege     Vielen Dank.
+                                 dir eine Frage, die du stellen möchtest
+
+               Erneute           An Teilnehmende/-n 1 gewandt:                       An den/die zweite/-n Prüfende/-n gewandt:
+               Überleitung       Ich danke euch …                                    Mein/-e Kollege/Kollegin hat auch noch eine
+               zu Aufgabe 3      [Name Kandidat/-in 1], gib nun bitte auch eine      Frage an dich.
+                                 Rückmeldung darüber, wie dir die Präsentation       Prüfer/-in 2 stellt eine Frage zur Präsentation.
+                                 gefallen hat. Und stell dann noch eine Frage.       (Prüfende/-r und Teilnehmende/-r 2 sprechen
+                                 (Teilnehmende sprechen miteinander)                 miteinander)
+                                                                                     Danke schön.
+
+               Abmoderation      Wir sind am Ende der Prüfung angekommen.
+                                 Wir bedanken uns bei euch und verabschieden
+                                 uns hiermit. Auf Wiedersehen.
+                                 Auf Wiedersehen. [Prüfer/-in 2]
+
+
+
+Vs04_070115
+                                                             Seite 45
+                                                                                               ZERTIFIKAT B1           BEWERTUNGSKRITERIEN
+                                                                                                 MODELLSATZ            PRÜFERBLÄTTER
+
+                                  Bewertungskriterien Sprechen
+
+                                                                                  A                      B                       C                       D                E
+
+
+
+                                                  Sprachfunktionen       Sprachfunktionen       überwiegend             teilweise             kaum                 Gesprächsanteil
+
+
+
+              AUFGABE 1
+                                   Erfüllung*
+                                                  (Vorschlag,            in Inhalt und Um-      angemessen              angemessen            angemessen           nicht bewertbar
+                                                  Zustimmung …)          fang angemessen
+                                                                         behandelt
+                                                  Inhalt
+                                                  Umfang
+
+                                   Interaktion    Das Gespräch           angemessen             überwiegend             teilweise             kaum
+                                                  beginnen, in Gang                             angemessen              angemessen            angemessen
+                                                  halten, beenden
+                                                  Reaktionsfähigkeit
+
+                                   Wortschatz     Register               situations- und        noch weitgehend         ansatzweise           nicht mehr           Äußerung
+                                                                         partneradäquat         situations- und         situations- und       situations- und      größtenteils
+                                                                                                partneradäquat          partneradäquat        partneradäquat       unverständlich
+
+                                                  Spektrum               differenziert          überwiegend             teilweise angemes-    kaum vorhanden
+                                                                                                angemessen              sen oder begrenzt
+
+                                                  Beherrschung           vereinzelte Fehl-      mehrere Fehlgriffe      mehrere Fehlgriffe    mehrere Fehlgriffe
+                                                                         griffe beeinträch-     beeinträchtigen         beeinträchtigen       beeinträchtigen
+                                                                         tigen das              das Verständnis         das Verständnis       das Verständnis
+                                                                         Verständnis nicht      nicht                   teilweise             erheblich
+
+                                   Strukturen     Spektrum               differenziert          überwiegend             teilweise angemes-    kaum vorhanden
+                                                                                                angemessen              sen oder begrenzt
+
+                                                  Beherrschung           vereinzelte Fehl-      mehrere Fehlgriffe      mehrere Fehlgriffe    mehrere Fehlgriffe
+                                                  (Morphologie,          griffe stören nicht    stören nicht            stören teilweise      stören erheblich
+                                                  Syntax)
+
+                                   Erfüllung      Vollständigkeit        Alle 5 Folien in       3-4 Folien in Inhalt    2 Folien in Inhalt    1 Folie in Inhalt
+
+
+
+              AUFGABE 2
+                                                                         Inhalt und Umfang      und Umfang ange-        und Umfang ange-      und Umfang ange-
+                                                                         angemessen             messen behandelt        messen behandelt      messen behandelt
+                                                  Inhalt                 behandelt                                      oder alle Folien zu                        Präsentation
+                                                  Umfang                                                                knapp                                      nicht bewertbar
+
+                                   Kohärenz       Verknüpfung von        angemessen             überwiegend             teilweise             kaum
+                                                  Sätzen und                                    angemessen              angemessen            angemessen
+                                                  Satzteilen
+                                                  nachvollziehbarer
+                                                  Gedankengang
+                                   Wortschatz
+                                   Strukturen                                                                Wie Aufgabe 1
+
+
+
+                                   Erfüllung      Sprachfunktionen       Sprachfunktionen       überwiegend             teilweise             kaum                 nicht bewertbar
+
+
+
+              AUFGABE 3
+                                                  (Rückmeldung,          in Inhalt und Um-      angemessen              angemessen            angemessen
+                                                  Frage stellen,         fang angemessen
+                                                  beantworten)           behandelt
+                                                  Inhalt
+                                                  Umfang
+
+
+
+
+                AUFGABE 1, 2, 3
+                                                                                                Wahrnehmbare            Abweichungen          Abweichungen         nicht mehr
+                                   Aussprache     Satzmelodie            Keine auffälligen      Abweichungen be-        beeinträchtigen       beeinträchtigen      verständlich
+                                                  Wortakzent             Abweichungen           einträchtigen das       das Verständnis       das Verständnis
+                                                  Einzelne Laute                                Verständnis nicht       stellenweise          erheblich
+
+
+
+                                   *Wird das Kriterium „Erfüllung“ mit E (0 Punkten) bewertet, ist die Punktzahl für diese Aufgabe insgesamt 0 Punkte.
+
+Vs04_070115
+                                                                                                       Seite 46
+Seite 47
+                        ZERTIFIKAT B1
+              MODELLSATZ JUGENDLICHE       NOTIZEN
+
+
+
+
+Vs04_070115
+                                Seite 48
+                        ZERTIFIKAT B1
+              MODELLSATZ JUGENDLICHE       NOTIZEN
+
+
+
+
+Vs04_070115
+                                Seite 49
+                        ZERTIFIKAT B1
+              MODELLSATZ JUGENDLICHE       NOTIZEN
+
+
+
+
+Vs04_070115
+                                Seite 50
+                                                B1_Modellsatz_Jugendliche_04 070115
+
+
+
+
+                                                Felix Brandl | München
+
+
+
+
+                                                Mat.-Nr.: 13045
+Goethe-Institut e.V.
+Dachauer Straße 122
+80637 München          ISBN 978-3-939670-89-6
+

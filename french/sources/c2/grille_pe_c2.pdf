@@ -1,0 +1,1133 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr" prefix="og: https://ogp.me/ns#">
+<head>
+  <meta charset="utf-8" />
+<link rel="canonical" href="https://www.france-education-international.fr/document/grille-pe-c2" />
+<meta name="Generator" content="Drupal 10 (https://www.drupal.org)" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="twitter:image" content="https://www.france-education-international.fr/themes/custom/fei/assets/images/france-education-international.png" />
+<meta name="og:image" content="https://www.france-education-international.fr/themes/custom/fei/assets/images/france-education-international.png" />
+<link rel="icon" href="/themes/custom/fei/favicon.ico" type="image/vnd.microsoft.icon" />
+
+  <title>Erreur 403 | France Education international</title>
+  <link rel="stylesheet" href="https://use.typekit.net/cwb5rwo.css">
+  <link rel="stylesheet" media="all" href="/sites/default/files/css/css_mcsVBrPpthgN40im1ZiBtjzGqKoeMjTDJjVVU4yQ2P4.css?delta=0&amp;language=fr&amp;theme=fei&amp;include=eJxLS83UT8_JT0rM0S0uqczJzEvXSUvNjC9JLCpJTSxNziwpys_TxxDRQ-HpFFcWl6Tm6iclFqcCAAJ0H-U" />
+<link rel="stylesheet" media="all" href="/sites/default/files/css/css_TXZyJJJLdPIpzMOyLh5SSGXCh4g_twdcg4EzNGhAFz0.css?delta=1&amp;language=fr&amp;theme=fei&amp;include=eJxLS83UT8_JT0rM0S0uqczJzEvXSUvNjC9JLCpJTSxNziwpys_TxxDRQ-HpFFcWl6Tm6iclFqcCAAJ0H-U" />
+<link rel="stylesheet" media="print" href="/sites/default/files/css/css_zFw3T90LbUQ18KnWatpus_kdLAmlP_0K5Td2zScXp8w.css?delta=2&amp;language=fr&amp;theme=fei&amp;include=eJxLS83UT8_JT0rM0S0uqczJzEvXSUvNjC9JLCpJTSxNziwpys_TxxDRQ-HpFFcWl6Tm6iclFqcCAAJ0H-U" />
+
+  
+</head>
+<body class="path-document">
+  <!-- Matomo -->
+  <script type="text/javascript">
+    var _paq = window._paq = window._paq || [];
+    /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+    _paq.push(['trackPageView']);
+    _paq.push(['enableLinkTracking']);
+    (function () {
+      var u = "https://matomo.france-education-international.fr/";
+      _paq.push(['setTrackerUrl', u + 'matomo.php']);
+      _paq.push(['setSiteId', '1']);
+      var d = document, g = d.createElement('script'), s = d.getElementsByTagName('script')[0];
+      g.type = 'text/javascript';
+      g.async = true;
+      g.src = u + 'matomo.js';
+      s.parentNode.insertBefore(g, s);
+    })();
+  </script>
+  <noscript><p><img src="https://matomo.france-education-international.fr/matomo.php?idsite=1&amp;rec=1" style="border:0;" alt="" /></p></noscript>
+  <!-- End Matomo Code -->
+<a href="#main-content" class="visually-hidden focusable skip-link">
+  Aller au contenu principal
+</a>
+
+  <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+    <div class="layout-container">
+
+  <header role="banner">
+      <div class="region region-header">
+    <div class="lien-logo block block-fei-common block-fei-common-logos-header" id="block-feilogoheader">
+  
+    
+      <a href="/"><img class="logo republique-francaise" src="/themes/custom/fei/assets/images/logo-republique-francaise.svg" alt="République Française - Liberté, égalité, fraternité" />
+<img data-normal="/themes/custom/fei/logo.svg" data-sticky="/themes/custom/fei/logo-mobile.svg" src="/themes/custom/fei/logo.svg" alt="France Éducation international, retour à l&#039;accueil" />
+</a>
+  </div>
+<nav role="navigation" aria-labelledby="block-fei-navigationprincipale-menu" id="block-fei-navigationprincipale" class="block block-menu navigation menu--main">
+            
+  <h2 class="visually-hidden" id="block-fei-navigationprincipale-menu">Navigation principale</h2>
+  
+
+        
+
+  <ul class="menu menu-level-0">
+          
+      <li class="menu_principal menu-item menu-item--expanded">
+                            <a href="#" class="menu-item-nolink" aria-expanded="false">Services</a>
+                      
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-0 menu-type-default">
+              
+  <ul class="menu menu-level-1">
+          
+      <li class="menu-item menu-item--collapsed">
+                          <a href="/hub/formation" class="menu-link" aria-expanded="false"> <span class="menu-title"> Formation </span> 
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+            <div class="field field--name-field-picto field--type-entity-reference field--label-hidden field__item">  <img loading="lazy" src="/sites/default/files/styles/thumbnail_small/public/medias/image/2021/04/picto_services_formations_0.jpg.webp?itok=vmJVFSI7" width="52" height="52" alt="" class="image-style-thumbnail-small" />
+
+
+</div>
+      
+            <div class="clearfix text-formatted field field--name-field-resume field--type-text field--label-hidden field__item"><p>BELC, formation à distance, offre de formation en langue française...</p>
+</div>
+      
+      </div>
+
+
+</a>              </li>
+          
+      <li class="menu-item menu-item--collapsed">
+                          <a href="/hub/diplomes-tests" class="menu-link" aria-expanded="false"> <span class="menu-title"> Diplômes et tests </span> 
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+            <div class="field field--name-field-picto field--type-entity-reference field--label-hidden field__item">  <img loading="lazy" src="/sites/default/files/styles/thumbnail_small/public/medias/image/2021/04/picto_services_diplomes-tests_0.jpg.webp?itok=9iwFCktU" width="52" height="52" alt="" class="image-style-thumbnail-small" />
+
+
+</div>
+      
+            <div class="clearfix text-formatted field field--name-field-resume field--type-text field--label-hidden field__item"><p>Certifications de langue française (DILF, DELF, DALF, TCF) ; test de positionnement Ev@lang ; examen civique</p>
+</div>
+      
+      </div>
+
+
+</a>              </li>
+          
+      <li class="menu-item menu-item--collapsed">
+                          <a href="/hub/offres-diplomantes" class="menu-link" aria-expanded="false"> <span class="menu-title"> Offre diplômante </span> 
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+            <div class="field field--name-field-picto field--type-entity-reference field--label-hidden field__item">  <img loading="lazy" src="/sites/default/files/styles/thumbnail_small/public/medias/image/2021/05/repertoire-masters-fle_0.jpg.webp?itok=TU51M88W" width="52" height="52" alt="" class="image-style-thumbnail-small" />
+
+
+</div>
+      
+            <div class="clearfix text-formatted field field--name-field-resume field--type-text field--label-hidden field__item"><p>Diplômes universitaires (D.U.)</p>
+</div>
+      
+      </div>
+
+
+</a>              </li>
+          
+      <li class="menu-item menu-item--collapsed">
+                          <a href="/hub/reconnaissance-de-diplomes" class="menu-link" aria-expanded="false"> <span class="menu-title"> Reconnaissance de diplôme </span> 
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+            <div class="field field--name-field-picto field--type-entity-reference field--label-hidden field__item">  <img loading="lazy" src="/sites/default/files/styles/thumbnail_small/public/medias/image/2021/04/picto_services_diplomes-etrangers_0.jpg.webp?itok=ozbBkjqS" width="52" height="52" alt="" class="image-style-thumbnail-small" />
+
+
+</div>
+      
+            <div class="clearfix text-formatted field field--name-field-resume field--type-text field--label-hidden field__item"><p>Demande d'attestation, procédures d’évaluation des diplômes, passeport européen des qualifications des réfugiés (EQPR)</p>
+</div>
+      
+      </div>
+
+
+</a>              </li>
+          
+      <li class="menu-item menu-item--collapsed">
+                          <a href="/hub/partir-letranger" class="menu-link" aria-expanded="false"> <span class="menu-title"> Partir à l&#039;étranger </span> 
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+            <div class="field field--name-field-picto field--type-entity-reference field--label-hidden field__item">  <img loading="lazy" src="/sites/default/files/styles/thumbnail_small/public/medias/image/2021/05/depart_1.jpeg.webp?itok=f8GnKsHa" width="52" height="52" alt="" class="image-style-thumbnail-small" />
+
+
+</div>
+      
+            <div class="clearfix text-formatted field field--name-field-resume field--type-text field--label-hidden field__item"><p>Assistant de langue française, séjours professionnels, CODOFIL, stage de perfectionnement linguistique, pédagogique et culturel</p>
+</div>
+      
+      </div>
+
+
+</a>              </li>
+          
+      <li class="menu-item menu-item--collapsed">
+                          <a href="/venir-en-france" class="menu-link" aria-expanded="false"> <span class="menu-title"> Venir en France </span> 
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+            <div class="field field--name-field-picto field--type-entity-reference field--label-hidden field__item">  <img loading="lazy" src="/sites/default/files/styles/thumbnail_small/public/medias/image/2021/04/picto_services_venir-en-france_0.jpg.webp?itok=oEVomKYQ" width="52" height="52" alt="" class="image-style-thumbnail-small" />
+
+
+</div>
+      
+            <div class="clearfix text-formatted field field--name-field-resume field--type-text field--label-hidden field__item"><p>Assistant de langue en France, séjours professionnels, Label Qualité FLE, accueil de lycéens suédois</p>
+</div>
+      
+      </div>
+
+
+</a>              </li>
+          
+      <li class="menu-item menu-item--collapsed">
+                          <a href="/hub/organiser-des-seminaires" class="menu-link" aria-expanded="false"> <span class="menu-title"> Organiser des séminaires </span> 
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+            <div class="field field--name-field-picto field--type-entity-reference field--label-hidden field__item">  <img loading="lazy" src="/sites/default/files/styles/thumbnail_small/public/medias/image/2021/04/picto_services_seminaires_0.jpg.webp?itok=bIg3YdvI" width="52" height="52" alt="" class="image-style-thumbnail-small" />
+
+
+</div>
+      
+            <div class="clearfix text-formatted field field--name-field-resume field--type-text field--label-hidden field__item"><p>Accueil de séminaire, colloque, conférence ou forum.</p>
+</div>
+      
+      </div>
+
+
+</a>              </li>
+      </ul>
+
+
+
+        <button class="hamburger-submenu" title="Fermer menu" aria-label="Fermer menu">
+    </button>
+  </div>
+
+
+
+                        </li>
+          
+      <li class="menu_principal menu-item menu-item--expanded">
+                            <a href="#" class="menu-item-nolink" aria-expanded="false">Expertises</a>
+                      
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-0 menu-type-default">
+              
+  <ul class="menu menu-level-1">
+          
+      <li class="menu-item">
+                          <a href="/article/accueil-des-delegations-etrangeres" class="menu-link" aria-expanded="false"> <span class="menu-title"> Accueil de délégations étrangères </span> 
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+            <div class="field field--name-field-picto field--type-entity-reference field--label-hidden field__item">  <img loading="lazy" src="/sites/default/files/styles/thumbnail_small/public/medias/image/2021/05/accueil-delegations-etrangeres_0.png.webp?itok=38jMU7r6" width="52" height="52" alt="" class="image-style-thumbnail-small" />
+
+
+</div>
+      
+            <div class="clearfix text-formatted field field--name-field-resume field--type-text field--label-hidden field__item"><p>Élaborer les programmes de visites de délégations étrangères en France dans le domaine de l’éducation et de la formation.</p>
+</div>
+      
+      </div>
+
+
+</a>              </li>
+          
+      <li class="menu-item menu-item--collapsed">
+                          <a href="/hub/cooperation-education" class="menu-link" aria-expanded="false"> <span class="menu-title"> Coopération en éducation </span> 
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+            <div class="field field--name-field-picto field--type-entity-reference field--label-hidden field__item">  <img loading="lazy" src="/sites/default/files/styles/thumbnail_small/public/medias/image/2021/04/cooperation-en-education_0.jpg.webp?itok=5a1r5YRv" width="52" height="52" alt="" class="image-style-thumbnail-small" />
+
+
+</div>
+      
+            <div class="clearfix text-formatted field field--name-field-resume field--type-text field--label-hidden field__item"><p>Contribuer à l’amélioration de la qualité de l’éducation dans le monde</p>
+</div>
+      
+      </div>
+
+
+</a>              </li>
+          
+      <li class="menu-item menu-item--collapsed">
+                          <a href="/expertises/langue-francaise" class="menu-link" aria-expanded="false"> <span class="menu-title"> Langue française </span> 
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+            <div class="field field--name-field-picto field--type-entity-reference field--label-hidden field__item">  <img loading="lazy" src="/sites/default/files/styles/thumbnail_small/public/medias/image/2021/05/langue-francaise.jpg.webp?itok=1B4f11pt" width="52" height="52" alt="" class="image-style-thumbnail-small" />
+
+
+</div>
+      
+            <div class="clearfix text-formatted field field--name-field-resume field--type-text field--label-hidden field__item"><p>Œuvrer à l’international pour la promotion et la diffusion du français.</p>
+</div>
+      
+      </div>
+
+
+</a>              </li>
+          
+      <li class="menu-item">
+                          <a href="/hub/mobilite-internationale" class="menu-link" aria-expanded="false"> <span class="menu-title"> Mobilité internationale </span> 
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+            <div class="field field--name-field-picto field--type-entity-reference field--label-hidden field__item">  <img loading="lazy" src="/sites/default/files/styles/thumbnail_small/public/medias/image/2021/05/mobilite-internationale.jpeg.webp?itok=8-Ka1Laf" width="52" height="52" alt="" class="image-style-thumbnail-small" />
+
+
+</div>
+      
+            <div class="clearfix text-formatted field field--name-field-resume field--type-text field--label-hidden field__item"><p>Mettre en œuvre des programmes de mobilité à destination des lycéens, des étudiants et des enseignants</p>
+</div>
+      
+      </div>
+
+
+</a>              </li>
+          
+      <li class="menu-item menu-item--collapsed">
+                          <a href="/expertises/enic-naric" class="menu-link" aria-expanded="false"> <span class="menu-title"> Centre ENIC-NARIC France </span> 
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+            <div class="field field--name-field-picto field--type-entity-reference field--label-hidden field__item">  <img loading="lazy" src="/sites/default/files/styles/thumbnail_small/public/medias/image/2021/05/enic-naric.jpeg.webp?itok=1z1Tjqc_" width="52" height="52" alt="" class="image-style-thumbnail-small" />
+
+
+</div>
+      
+            <div class="clearfix text-formatted field field--name-field-resume field--type-text field--label-hidden field__item"><p>Faciliter la mobilité internationale par la reconnaissance des diplômes.</p>
+</div>
+      
+      </div>
+
+
+</a>              </li>
+          
+      <li class="menu-item menu-item--collapsed">
+                          <a href="/hub/le-numerique-educatif-france-education-international" class="menu-link" aria-expanded="false"> <span class="menu-title"> Numérique éducatif </span> 
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+            <div class="field field--name-field-picto field--type-entity-reference field--label-hidden field__item">  <img loading="lazy" src="/sites/default/files/styles/thumbnail_small/public/medias/image/2021/05/numerique-educatif_0.png.webp?itok=iL8MchVi" width="52" height="52" alt="" class="image-style-thumbnail-small" />
+
+
+</div>
+      
+            <div class="clearfix text-formatted field field--name-field-resume field--type-text field--label-hidden field__item"><p>Valoriser à l’international les réalisations et projets français dans le domaine du numérique éducatif.</p>
+</div>
+      
+      </div>
+
+
+</a>              </li>
+          
+      <li class="menu-item menu-item--collapsed">
+                          <a href="/article/evaluation-langue-etrangere-certification-langue-francaise" class="menu-link" aria-expanded="false"> <span class="menu-title"> Évaluation des langues étrangères et certifications de langue française </span> 
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+            <div class="field field--name-field-picto field--type-entity-reference field--label-hidden field__item">  <img loading="lazy" src="/sites/default/files/styles/thumbnail_small/public/medias/image/2021/05/picto-expertise.png.webp?itok=mjZ2HFgQ" width="52" height="52" alt="" class="image-style-thumbnail-small" />
+
+
+</div>
+      
+            <div class="clearfix text-formatted field field--name-field-resume field--type-text field--label-hidden field__item"><p>Concevoir et diffuser des examens et tests de langues étrangères.</p>
+</div>
+      
+      </div>
+
+
+</a>              </li>
+          
+      <li class="menu-item">
+                          <a href="/article/les-campus-professionnels-franco-etrangers" class="menu-link" aria-expanded="false"> <span class="menu-title"> Les centres d&#039;excellence en formation technique à l&#039;étranger </span> 
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+            <div class="field field--name-field-picto field--type-entity-reference field--label-hidden field__item">  <img loading="lazy" src="/sites/default/files/styles/thumbnail_small/public/medias/image/2021/11/cefte.jpg.webp?itok=v2uxS6CO" width="52" height="52" alt="" class="image-style-thumbnail-small" />
+
+
+</div>
+      
+      </div>
+
+
+</a>              </li>
+      </ul>
+
+
+
+        <button class="hamburger-submenu" title="Fermer menu" aria-label="Fermer menu">
+    </button>
+  </div>
+
+
+
+                        </li>
+          
+      <li class="menu_principal menu-item menu-item--expanded">
+                            <a href="#" class="menu-item-nolink" aria-expanded="false">Actions dans le monde</a>
+                      
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-0 menu-type-default">
+              
+  <ul class="menu menu-level-1">
+          
+      <li class="menu-item">
+                          <a href="/centres-d-examen/carte" class="menu-link" aria-expanded="false"> <span class="menu-title"> Centres d&#039;examen et de passation </span> 
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+            <div class="field field--name-field-picto field--type-entity-reference field--label-hidden field__item">  <img loading="lazy" src="/sites/default/files/styles/thumbnail_small/public/medias/image/2021/04/picto_services_ecoles-fle-centres-examen_0.jpg.webp?itok=NLZ4SK2L" width="52" height="52" alt="" class="image-style-thumbnail-small" />
+
+
+</div>
+      
+            <div class="clearfix text-formatted field field--name-field-resume field--type-text field--label-hidden field__item"><p>Les centres d'examen DELF-DALF, DILF et les centres de passation TCF et Examen civique dans le monde</p>
+</div>
+      
+      </div>
+
+
+</a>              </li>
+          
+      <li class="menu-item">
+                          <a href="/tous-les-pays/carte" class="menu-link" aria-expanded="false"> <span class="menu-title"> Fiches pays </span> 
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+            <div class="field field--name-field-picto field--type-entity-reference field--label-hidden field__item">  <img loading="lazy" src="/sites/default/files/styles/thumbnail_small/public/medias/image/2021/05/zoom-carte-1.jpg.webp?itok=aGC26z2B" width="52" height="52" alt="" class="image-style-thumbnail-small" />
+
+
+</div>
+      
+            <div class="clearfix text-formatted field field--name-field-resume field--type-text field--label-hidden field__item"><p>Une vision synthétique des activités de France Éducation international pays par pays.</p>
+</div>
+      
+      </div>
+
+
+</a>              </li>
+          
+      <li class="menu-item">
+                          <a href="/projets-de-cooperation/carte" class="menu-link" aria-expanded="false"> <span class="menu-title"> Projets de coopération </span> 
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+            <div class="field field--name-field-picto field--type-entity-reference field--label-hidden field__item">  <img loading="lazy" src="/sites/default/files/styles/thumbnail_small/public/medias/image/2021/05/cooperation-en-education.jpg.webp?itok=zNAx52Xe" width="52" height="52" alt="" class="image-style-thumbnail-small" />
+
+
+</div>
+      
+            <div class="clearfix text-formatted field field--name-field-resume field--type-text field--label-hidden field__item"><p>Une cartographie des projets menés en faveur de la qualité de l’éducation dans les pays partenaires.</p>
+</div>
+      
+      </div>
+
+
+</a>              </li>
+          
+      <li class="menu-item">
+                          <a href="/postes-assistants-langue/carte" class="menu-link" aria-expanded="false"> <span class="menu-title"> Assistants de langue </span> 
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+            <div class="field field--name-field-picto field--type-entity-reference field--label-hidden field__item">  <img loading="lazy" src="/sites/default/files/styles/thumbnail_small/public/medias/image/2021/05/assistants.png.webp?itok=aUXY0z3B" width="52" height="52" alt="" class="image-style-thumbnail-small" />
+
+
+</div>
+      
+            <div class="clearfix text-formatted field field--name-field-resume field--type-text field--label-hidden field__item"><p>Les pays partenaires pour les postes d'assistants de langue en France et d'assistants de langue française à l'étranger</p>
+</div>
+      
+      </div>
+
+
+</a>              </li>
+          
+      <li class="menu-item">
+                          <a href="/universites-regionales-belc/carte" class="menu-link" aria-expanded="false"> <span class="menu-title"> Universités BELC régionales </span> 
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+            <div class="field field--name-field-picto field--type-entity-reference field--label-hidden field__item">  <img loading="lazy" src="/sites/default/files/styles/thumbnail_small/public/medias/image/2021/05/universites-regionales.jpg.webp?itok=_pmeMBeG" width="52" height="52" alt="" class="image-style-thumbnail-small" />
+
+
+</div>
+      
+            <div class="clearfix text-formatted field field--name-field-resume field--type-text field--label-hidden field__item"><p>Un aperçu des dernières universités BELC régionales.</p>
+</div>
+      
+      </div>
+
+
+</a>              </li>
+      </ul>
+
+
+
+        <button class="hamburger-submenu" title="Fermer menu" aria-label="Fermer menu">
+    </button>
+  </div>
+
+
+
+                        </li>
+          
+      <li class="menu_principal menu-item menu-item--expanded">
+                            <a href="#" class="menu-item-nolink" aria-expanded="false">Publications et ressources</a>
+                      
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-0 menu-type-default">
+              
+  <ul class="menu menu-level-1">
+          
+      <li class="menu-item">
+                          <a href="/article/bibliotheque" class="menu-link" aria-expanded="false"> <span class="menu-title"> Bibliothèque </span> 
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+            <div class="field field--name-field-picto field--type-entity-reference field--label-hidden field__item">  <img loading="lazy" src="/sites/default/files/styles/thumbnail_small/public/medias/image/2021/04/picto_crid.jpg.webp?itok=awC3optc" width="52" height="52" alt="" class="image-style-thumbnail-small" />
+
+
+</div>
+      
+            <div class="clearfix text-formatted field field--name-field-resume field--type-text field--label-hidden field__item"><p>Fonds documentaire d'actualité dans les politiques éducatives et de référence en français langue étrangère</p>
+</div>
+      
+      </div>
+
+
+</a>              </li>
+          
+      <li class="menu-item">
+                          <a href="https://liseo.france-education-international.fr/" class="menu-link" aria-expanded="false"> <span class="menu-title"> LISEO </span> 
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+            <div class="field field--name-field-picto field--type-entity-reference field--label-hidden field__item">  <img loading="lazy" src="/sites/default/files/styles/thumbnail_small/public/medias/image/2021/05/liseo.jpg.webp?itok=SHmFpg8Q" width="52" height="52" alt="" class="image-style-thumbnail-small" />
+
+
+</div>
+      
+            <div class="clearfix text-formatted field field--name-field-resume field--type-text field--label-hidden field__item"><p>Le portail documentaire de France Éducation international</p>
+</div>
+      
+      </div>
+
+
+</a>              </li>
+          
+      <li class="menu-item menu-item--collapsed">
+                          <a href="/hub/ries" class="menu-link" aria-expanded="false"> <span class="menu-title"> Revue internationale d&#039;éducation de Sèvres </span> 
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+            <div class="field field--name-field-picto field--type-entity-reference field--label-hidden field__item">  <img loading="lazy" src="/sites/default/files/styles/thumbnail_small/public/medias/image/2021/04/picto_ries.jpg.webp?itok=FrvNlXuX" width="52" height="52" alt="" class="image-style-thumbnail-small" />
+
+
+</div>
+      
+      </div>
+
+
+</a>              </li>
+          
+      <li class="menu-item">
+                          <a href="/article/les-carnets-de-lexpertise" class="menu-link" aria-expanded="false"> <span class="menu-title"> Charte et Carnets de l&#039;expertise </span> 
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+            <div class="field field--name-field-picto field--type-entity-reference field--label-hidden field__item">  <img loading="lazy" src="/sites/default/files/styles/thumbnail_small/public/medias/image/2021/05/charte-carnet-expertise.jpeg.webp?itok=J-Bb6Bu5" width="52" height="52" alt="" class="image-style-thumbnail-small" />
+
+
+</div>
+      
+      </div>
+
+
+</a>              </li>
+          
+      <li class="menu-item menu-item--collapsed">
+                          <a href="/hub/nos-lettres-dinformation" class="menu-link" aria-expanded="false"> <span class="menu-title"> Lettres d&#039;information </span> 
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+            <div class="field field--name-field-picto field--type-entity-reference field--label-hidden field__item">  <img loading="lazy" src="/sites/default/files/styles/thumbnail_small/public/medias/image/2021/05/picto-lettre-informations.jpg.webp?itok=gSpTRWi_" width="52" height="52" alt="" class="image-style-thumbnail-small" />
+
+
+</div>
+      
+      </div>
+
+
+</a>              </li>
+          
+      <li class="menu-item">
+                          <a href="http://lefilplurilingue.org/" class="menu-link" aria-expanded="false"> <span class="menu-title"> Le fil plurilingue </span> 
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+            <div class="field field--name-field-picto field--type-entity-reference field--label-hidden field__item">  <img loading="lazy" src="/sites/default/files/styles/thumbnail_small/public/medias/image/2021/06/fil-plurilingue.jpg.webp?itok=UCpe3Vp5" width="52" height="52" alt="" class="image-style-thumbnail-small" />
+
+
+</div>
+      
+            <div class="clearfix text-formatted field field--name-field-resume field--type-text field--label-hidden field__item"><p>Le site des sections bilingues francophones dans le monde</p>
+</div>
+      
+      </div>
+
+
+</a>              </li>
+          
+      <li class="menu-item">
+                          <a href="/article/lettre-fei/2026-01/repertoire-master-fle" class="menu-link" aria-expanded="false"> <span class="menu-title"> Répertoire des masters de FLE </span> 
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+            <div class="field field--name-field-picto field--type-entity-reference field--label-hidden field__item">  <img loading="lazy" src="/sites/default/files/styles/thumbnail_small/public/medias/image/2021/05/repertoire-masters-fle_0.jpg.webp?itok=TU51M88W" width="52" height="52" alt="" class="image-style-thumbnail-small" />
+
+
+</div>
+      
+            <div class="clearfix text-formatted field field--name-field-resume field--type-text field--label-hidden field__item"><p>Ce répertoire recense les masters de FLE proposés par les universités françaises</p>
+</div>
+      
+      </div>
+
+
+</a>              </li>
+          
+      <li class="menu-item menu-item--collapsed">
+                          <a href="/article/cecrl" class="menu-link" aria-expanded="false"> <span class="menu-title"> Cadre européen commun de référence pour les langues (CECRL) </span> 
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+            <div class="field field--name-field-picto field--type-entity-reference field--label-hidden field__item">  <img loading="lazy" src="/sites/default/files/styles/thumbnail_small/public/medias/image/2021/06/cecrl_1.jpg.webp?itok=j-eifdGA" width="52" height="52" alt="" class="image-style-thumbnail-small" />
+
+
+</div>
+      
+      </div>
+
+
+</a>              </li>
+          
+      <li class="menu-item">
+                          <a href="/article/memoires-du-belc" class="menu-link" aria-expanded="false"> <span class="menu-title"> Mémoire(s) du BELC </span> 
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+            <div class="field field--name-field-picto field--type-entity-reference field--label-hidden field__item">  <img loading="lazy" src="/sites/default/files/styles/thumbnail_small/public/medias/image/2021/05/memoires-belc_0.jpg.webp?itok=I0lyZ_yb" width="52" height="52" alt="" class="image-style-thumbnail-small" />
+
+
+</div>
+      
+            <div class="clearfix text-formatted field field--name-field-resume field--type-text field--label-hidden field__item"><p>France Éducation international a numérisé les documents essentiels qui ont fait la renommée du BELC</p>
+</div>
+      
+      </div>
+
+
+</a>              </li>
+      </ul>
+
+
+
+        <button class="hamburger-submenu" title="Fermer menu" aria-label="Fermer menu">
+    </button>
+  </div>
+
+
+
+                        </li>
+          
+      <li class="menu-item menu-item--expanded">
+                            <a href="#" class="menu-item-nolink" aria-expanded="false">Notre actualité</a>
+                      
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-0 menu-type-default">
+              
+  <ul class="menu menu-level-1">
+          
+      <li class="menu-item">
+                          <a href="/actualites" class="menu-link" aria-expanded="false"> <span class="menu-title"> Actualité </span> 
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+      </div>
+
+
+</a>              </li>
+          
+      <li class="menu-item menu-item--collapsed">
+                          <a href="/espace-presse" class="menu-link" aria-expanded="false"> <span class="menu-title"> Presse </span> 
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+      </div>
+
+
+</a>              </li>
+      </ul>
+
+
+
+        <button class="hamburger-submenu" title="Fermer menu" aria-label="Fermer menu">
+    </button>
+  </div>
+
+
+
+                        </li>
+          
+      <li class="menu-item menu-item--expanded">
+                            <a href="#" class="menu-item-nolink" aria-expanded="false">Nous découvrir</a>
+                      
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-0 menu-type-default">
+              
+  <ul class="menu menu-level-1">
+          
+      <li class="menu-item menu-item--collapsed">
+                          <a href="/hub/qui-sommes-nous" class="menu-link" aria-expanded="false"> <span class="menu-title"> Qui sommes-nous ? </span> 
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+      </div>
+
+
+</a>              </li>
+          
+      <li class="menu-item">
+                          <a href="/centre-local-reunion" class="menu-link" aria-expanded="false"> <span class="menu-title"> Centre local à La Réunion </span> 
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+      </div>
+
+
+</a>              </li>
+          
+      <li class="menu-item">
+                          <a href="/qui-sommes-nous/80-ans" class="menu-link" aria-expanded="false"> <span class="menu-title"> 80 ans de France Éducation international </span> 
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+      </div>
+
+
+</a>              </li>
+          
+      <li class="menu-item">
+                          <a href="/article/le-jardin-japonais" class="menu-link" aria-expanded="false"> <span class="menu-title"> Le jardin japonais </span> 
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+      </div>
+
+
+</a>              </li>
+          
+      <li class="menu-item">
+                          <a href="/article/developpement-durable" class="menu-link" aria-expanded="false"> <span class="menu-title"> Développement durable </span> 
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+      </div>
+
+
+</a>              </li>
+      </ul>
+
+
+
+        <button class="hamburger-submenu" title="Fermer menu" aria-label="Fermer menu">
+    </button>
+  </div>
+
+
+
+                        </li>
+          
+      <li class="menu-item menu-item--expanded">
+                          <a href="/hub/travailler-avec-nous" class="menu-link" aria-expanded="false"> <span class="menu-title"> Travailler avec nous </span> 
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-0 menu-type-default">
+              
+  <ul class="menu menu-level-1">
+          
+      <li class="menu-item">
+                          <a href="/travailler-avec-nous/recrutement/postes-a-pourvoir" class="menu-link" aria-expanded="false"> <span class="menu-title"> Postes à pourvoir </span> 
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+      </div>
+
+
+</a>              </li>
+          
+      <li class="menu-item">
+                          <a href="/travailler-avec-nous/recrutement/offres-stages-apprentissage" class="menu-link" aria-expanded="false"> <span class="menu-title"> Offres d&#039;apprentissage et de stages </span> 
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+      </div>
+
+
+</a>              </li>
+          
+      <li class="menu-item">
+                          <a href="/hub/concours-itrf-2026" class="menu-link" aria-expanded="false"> <span class="menu-title"> Concours ITRF 2026 </span> 
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+      </div>
+
+
+</a>              </li>
+          
+      <li class="menu-item">
+                          <a href="/recrutement/postes-experts" class="menu-link" aria-expanded="false"> <span class="menu-title"> Recrutement d&#039;experts </span> 
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+      </div>
+
+
+</a>              </li>
+          
+      <li class="menu-item">
+                          <a href="/article/indicateurs-des-ecarts-de-remuneration-hf-au-titre-de-lannee-2024" class="menu-link" aria-expanded="false"> <span class="menu-title"> Indicateurs des écarts de rémunération H/F - 2024 </span> 
+  
+  <div class="menu_link_content menu-link-contentmain view-mode-default menu-dropdown menu-dropdown-1 menu-type-default">
+              
+      </div>
+
+
+</a>              </li>
+      </ul>
+
+
+
+        <button class="hamburger-submenu" title="Fermer menu" aria-label="Fermer menu">
+    </button>
+  </div>
+
+
+</a>              </li>
+      </ul>
+
+
+  </nav>
+<div id="block-feiheadersocial" class="block block-fei-common block-fei-common-header-social">
+  
+    
+      <div class="wrapper-social"><div class="title">Suivre France Éducation international</div>
+<div class="item-list"><ul><li><a href="https://www.facebook.com/FEI.sevres/" class="link-social link-social-facebook" target="_blank" data-custom-title="Facebook de France Éducation international">facebook</a></li><li><a href="https://twitter.com/FEI_sevres" class="link-social link-social-x" target="_blank" data-custom-title="X (ex-Twitter) de France Éducation international">x</a></li><li><a href="https://www.youtube.com/channel/UCNbFgnDsoWTL4jG9LGoPE8A" class="link-social link-social-youtube" target="_blank" data-custom-title="Chaîne Youtube de France Éducation international">youtube</a></li><li><a href="https://www.linkedin.com/company/1222312/" class="link-social link-social-linkendin" target="_blank" data-custom-title="LinkedIn de France Éducation international">linkendin</a></li><li><a href="https://www.instagram.com/france_education_international/" class="link-social link-social-instagram" target="_blank" data-custom-title="Instagram de France Éducation international">instagram</a></li><li><a href="https://podcast.ausha.co/france-education-international-l-education-ici-et-ailleurs" class="link-social link-social-podcast" target="_blank" data-custom-title="Podcast - L&#039;éducation ici et ailleurs">podcast</a></li><li><a href="https://bsky.app/profile/franceeducation.bsky.social" class="link-social link-social-bluesky" target="_blank" data-custom-title="Bluesky de France Éducation international">bluesky</a></li></ul></div></div>
+
+  </div>
+<div role="search" id="block-feiformulaireverslarecherche" class="block block-fei-search block-fei-search-search-form">
+  
+    
+      <button class="search-loop" aria-label="Recherche">Recherche</button>
+<div id="search_form_display"><button class="search-close" aria-label="Fermer la recherche">Fermer</button>
+<div class="search-form-wrapper" role="dialog" aria-label="Rechercher sur le site"><form class="ows-search-views-keyword-form" data-drupal-selector="ows-search-views-keyword-form" role="search" action="/recherche" method="get" id="ows-search-views-keyword-form" accept-charset="UTF-8">
+  <h2 class="titre-search-form">Que recherchez-vous ?</h2>
+<div class="js-form-item form-item js-form-type-search form-type-search js-form-item-text form-item-text">
+      
+        <label for="edit-text">Rechercher sur le site</label>
+<input placeholder="" data-drupal-selector="edit-text" type="search" id="edit-text" name="text" value="" size="60" maxlength="128" class="form-search" />
+
+        </div>
+<div data-drupal-selector="ows-edit-actions" class="form-actions js-form-wrapper form-wrapper" id="ows-edit-actions"><input data-drupal-selector="ows-edit-submit" type="submit" id="ows-edit-submit" value="Rechercher" class="button js-form-submit form-submit" />
+</div>
+
+</form>
+<div class="mise-en-avant search-form-block"><p class="links-mise-en-avant"><div class="item-list"><ul><li><a href="/hub/diplomes-tests">DELF</a></li><li><a href="/hub/diplomes-tests">TCF</a></li><li><a href="/hub/reconnaissance-de-diplomes">Reconnaissance de diplômes</a></li><li><a href="/partir-letranger/devenir-assistant-de-langue-francaise-letranger">Assistants de langue française</a></li></ul></div></p>
+<p class="title-mise-en-avant">Les sujets les plus recherchés :</p>
+</div>
+</div>
+</div>
+
+  </div>
+<div class="langues-structurelles block block-fei-common block-fei-langues-structurelles-block" id="block-feilanguagesstructurelles">
+  
+    
+      <div class="item-list"><ul><li><a href="/" class="is-active">fr</a></li><li><a href="/en/document/grille-pe-c2">en</a></li><li><a href="/es/document/grille-pe-c2">es</a></li></ul></div>
+  </div>
+
+    <button class="sommaire side-menu-button" aria-label="Sommaire" aria-expanded="false">
+      Sommaire
+    </button>
+    <button class="filtres side-menu-button" aria-label="Filtres" aria-expanded="false">
+      Filtres
+    </button>
+    <div class="hamburger-icon">
+      <button class="hamburger" aria-label="Menu" title="Menu">
+        Menu
+      </button>
+    </div>
+
+    <div class="hamburger-icon">
+      <button class="hamburger hamburger-close" aria-label="fermer menu" title="fermer menu">
+        Fermer menu
+      </button>
+    </div>
+  </div>
+
+  </header>
+
+    <div class="region region-primary-menu">
+    <div class="lien-logo block block-fei-common block-fei-common-logos-header" id="block-logos-print">
+  
+    
+      <a href="/"><img class="logo republique-francaise" src="/themes/custom/fei/assets/images/logo-republique-francaise.svg" alt="République Française - Liberté, égalité, fraternité" />
+<img data-normal="/themes/custom/fei/logo.svg" data-sticky="/themes/custom/fei/logo-mobile.svg" src="/themes/custom/fei/logo.svg" alt="France Éducation international, retour à l&#039;accueil" />
+</a>
+  </div>
+<div class="mise-en-avant mise-en-avant-block block block-fei-search block-fei-reseaux-mise-en-avant" id="block-feimiseenavant">
+  
+    
+      <div><p class="title-mise-en-avant">Les sujets les plus recherchés :</p>
+<p class="links-mise-en-avant"><a href="/hub/diplomes-tests">DELF</a><a href="/hub/diplomes-tests">TCF</a><a href="/hub/reconnaissance-de-diplomes">Reconnaissance de diplômes</a><a href="/partir-letranger/devenir-assistant-de-langue-francaise-letranger">Assistants de langue française</a></p>
+</div>
+
+  </div>
+
+  </div>
+
+  
+
+  
+
+    <div class="region region-highlighted">
+    <div data-drupal-messages-fallback class="hidden"></div>
+
+  </div>
+
+
+  
+
+  <main role="main">
+    <a id="main-content" tabindex="-1"></a>
+    <div class="layout-content">
+        <div class="region region-content">
+    <div id="block-fei-content" class="block block-system block-system-main-block">
+  
+    
+      <div class="page-403"><h1 class="page-title">Nous sommes désolé, mais vous n'avez pas accès à cette page.</h1>
+<p class="code-error">Code erreur : 403</p>
+<p class="texte">Voici quelques liens utiles à la place :</p>
+<div class="item-list"><ul><li><a href="/" class="link link-cta">Accueil</a></li><li><a href="/recherche" class="link link-cta">Rechercher</a></li><li><a href="/" class="link link-cta">Aide</a></li></ul></div></div>
+
+  </div>
+
+  </div>
+
+    </div>
+    
+    
+  </main>
+
+  <footer role="contentinfo">
+    
+          <div class="prefooter">
+          <div class="region region-prefooter">
+    <div class="wrapper-contact block block-fei-common block-fei-contact-block" id="block-feicontactblock">
+  
+    
+      <div><h2 class="title">Nous contacter</h2>
+<div class="text"><p>France&nbsp;Éducation international</p><p>1 avenue Léon Journault</p><p>92318 Sèvres cedex</p><p>&nbsp;</p><p>Tél +33(0)1 45 07 60 00</p><p>&nbsp;</p><p><strong>&gt; </strong><a href="/article/contacts"><strong>Nous écrire</strong></a></p></div>
+</div>
+
+  </div>
+<div id="block-feireseauxsociauxblock" class="block block-fei-common block-fei-reseaux-sociaux-block">
+  
+    
+      <div class="wrapper-social"><h2 class="title">Nous suivre</h2>
+<div class="item-list"><ul><li><a href="https://www.facebook.com/FEI.sevres/" class="link-social link-social-facebook" target="_blank" data-custom-title="Facebook de France Éducation international">facebook</a></li><li><a href="https://twitter.com/FEI_sevres" class="link-social link-social-x" target="_blank" data-custom-title="X (ex-Twitter) de France Éducation international">x</a></li><li><a href="https://www.youtube.com/channel/UCNbFgnDsoWTL4jG9LGoPE8A" class="link-social link-social-youtube" target="_blank" data-custom-title="Chaîne Youtube de France Éducation international">youtube</a></li><li><a href="https://www.linkedin.com/company/1222312/" class="link-social link-social-linkendin" target="_blank" data-custom-title="LinkedIn de France Éducation international">linkendin</a></li><li><a href="https://www.instagram.com/france_education_international/" class="link-social link-social-instagram" target="_blank" data-custom-title="Instagram de France Éducation international">instagram</a></li><li><a href="https://podcast.ausha.co/france-education-international-l-education-ici-et-ailleurs" class="link-social link-social-podcast" target="_blank" data-custom-title="Podcast - L&#039;éducation ici et ailleurs">podcast</a></li><li><a href="https://bsky.app/profile/franceeducation.bsky.social" class="link-social link-social-bluesky" target="_blank" data-custom-title="Bluesky de France Éducation international">bluesky</a></li></ul></div></div>
+
+  </div>
+<div id="block-feimenusitesannexesfooter" class="block block-fei-common block-fei-common-menu-sites-annexes">
+  
+    
+      <h2 class="titre">Sites et portails</h2>
+<nav>
+
+  <ul class="menu menu-level-0">
+          
+      <li class="menu-item">
+                          <a href="https://plus.france-education-international.fr" class="menu-link" aria-expanded="false"> <span class="menu-title"> FEI+ </span> 
+  
+  <div class="menu_link_content menu-link-contentsites-annexes view-mode-default menu-dropdown menu-dropdown-0 menu-type-default">
+              
+            <div class="clearfix text-formatted field field--name-field-sites-annexes-resume field--type-text field--label-hidden field__item"><p>La plateforme de formation en ligne de France Éducation international</p>
+</div>
+      
+      </div>
+
+
+</a>              </li>
+          
+      <li class="menu-item">
+                          <a href="https://liseo.france-education-international.fr/" class="menu-link" aria-expanded="false"> <span class="menu-title"> LISEO </span> 
+  
+  <div class="menu_link_content menu-link-contentsites-annexes view-mode-default menu-dropdown menu-dropdown-0 menu-type-default">
+              
+            <div class="clearfix text-formatted field field--name-field-sites-annexes-resume field--type-text field--label-hidden field__item"><p>Portail documentaire de France Education international</p>
+</div>
+      
+      </div>
+
+
+</a>              </li>
+          
+      <li class="menu-item">
+                          <a href="http://www.cned.fr/inscription/8PFLEDIX" class="menu-link" aria-expanded="false"> <span class="menu-title"> PROFLE+  </span> 
+  
+  <div class="menu_link_content menu-link-contentsites-annexes view-mode-default menu-dropdown menu-dropdown-0 menu-type-default">
+              
+            <div class="clearfix text-formatted field field--name-field-sites-annexes-resume field--type-text field--label-hidden field__item"><p>Un outil complet pour les enseignants de professionnalisation en français langue étrangère</p>
+</div>
+      
+      </div>
+
+
+</a>              </li>
+          
+      <li class="menu-item">
+                          <a href="https://www.france-education-international.fr/evalang" class="menu-link" aria-expanded="false"> <span class="menu-title"> Ev@lang </span> 
+  
+  <div class="menu_link_content menu-link-contentsites-annexes view-mode-default menu-dropdown menu-dropdown-0 menu-type-default">
+              
+            <div class="clearfix text-formatted field field--name-field-sites-annexes-resume field--type-text field--label-hidden field__item"><p>Le site du test de positionnement qui permet de connaître son niveau en français, anglais ou arabe.</p>
+</div>
+      
+      </div>
+
+
+</a>              </li>
+          
+      <li class="menu-item">
+                          <a href="http://www.qualitefle.fr/" class="menu-link" aria-expanded="false"> <span class="menu-title"> Label Qualité français langue étrangère </span> 
+  
+  <div class="menu_link_content menu-link-contentsites-annexes view-mode-default menu-dropdown menu-dropdown-0 menu-type-default">
+              
+            <div class="clearfix text-formatted field field--name-field-sites-annexes-resume field--type-text field--label-hidden field__item"><p>Apprendre le français en France. Tous les centres labellisés Qualité français langue étrangère.</p>
+</div>
+      
+      </div>
+
+
+</a>              </li>
+          
+      <li class="menu-item">
+                          <a href="http://parlons-francais.tv5monde.com/webdocumentaires-pour-apprendre-le-francais/p-1-lg0-Accueil.htm" class="menu-link" aria-expanded="false"> <span class="menu-title"> Parlons français, c&#039;est facile ! </span> 
+  
+  <div class="menu_link_content menu-link-contentsites-annexes view-mode-default menu-dropdown menu-dropdown-0 menu-type-default">
+              
+            <div class="clearfix text-formatted field field--name-field-sites-annexes-resume field--type-text field--label-hidden field__item"><p>Le site gratuit d’initiation à la langue française</p>
+</div>
+      
+      </div>
+
+
+</a>              </li>
+          
+      <li class="menu-item">
+                          <a href="http://lefilplurilingue.org/" class="menu-link" aria-expanded="false"> <span class="menu-title"> Le fil plurilingue </span> 
+  
+  <div class="menu_link_content menu-link-contentsites-annexes view-mode-default menu-dropdown menu-dropdown-0 menu-type-default">
+              
+            <div class="clearfix text-formatted field field--name-field-sites-annexes-resume field--type-text field--label-hidden field__item"><p>Le site des sections bilingues francophones dans le monde</p>
+</div>
+      
+      </div>
+
+
+</a>              </li>
+      </ul>
+
+</nav>
+
+  </div>
+<nav role="navigation" aria-labelledby="block-fei-pieddepage-menu" id="block-fei-pieddepage" class="block block-menu navigation menu--footer">
+            
+  <h2 class="visually-hidden" id="block-fei-pieddepage-menu">Pied de page</h2>
+  
+
+        
+              <ul class="menu">
+                    <li class="menu-item">
+        <a href="/article/contacts" data-drupal-link-system-path="node/114">Contact</a>
+              </li>
+                <li class="menu-item">
+        <a href="/espace-presse" data-drupal-link-system-path="node/186">Presse</a>
+              </li>
+                <li class="menu-item">
+        <a href="/hub/travailler-avec-nous" data-drupal-link-system-path="node/2661">Recrutement</a>
+              </li>
+                <li class="menu-item">
+        <a href="/article/delegations-de-signature" data-drupal-link-system-path="node/372">Délégations de signature</a>
+              </li>
+                <li class="menu-item">
+        <a href="/plan-du-site" data-drupal-link-system-path="sitemap">Plan du site</a>
+              </li>
+                <li class="menu-item">
+        <a href="/mentions-legales" data-drupal-link-system-path="node/238">Mentions légales</a>
+              </li>
+                <li class="menu-item">
+        <a href="/article/politique-de-confidentialite-des-donnees" data-drupal-link-system-path="node/338">Données personnelles</a>
+              </li>
+                <li class="menu-item">
+        <a href="/" class="tarteaucitronOpenPanel" data-drupal-link-system-path="&lt;front&gt;">Gestion des cookies</a>
+              </li>
+                <li class="menu-item">
+        <a href="/article/accessibilite" data-drupal-link-system-path="node/745">Accessibilité : partiellement conforme</a>
+              </li>
+        </ul>
+  
+
+
+  </nav>
+
+  </div>
+
+      </div>
+    
+              <div class="region region-footer">
+    <div class="wrapper-logos block block-fei-common block-fei-footer-logos-block-right" id="block-feifooterlogos">
+  
+    
+      <div><div class="wrapper-left"><img class="logo republique-francaise" src="/themes/custom/fei/assets/images/logo-republique-francaise.svg" alt="République Française - Liberté, égalité, fraternité" />
+<img class="logo france-education" src="/themes/custom/fei/assets/images/logo-france-education.svg" alt="France Éducation international" />
+</div>
+<div class="wrapper-right"><img class="logo universite-sorbonne" src="/themes/custom/fei/assets/images/logo-universite-sorbonne.svg" alt="Université de la Sorbonne" />
+<p class="txt">France Éducation international est membre de l'Alliance Sorbonne Université</p>
+</div>
+</div>
+
+  </div>
+
+  </div>
+
+      </footer>
+
+</div>
+  </div>
+
+
+<script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"document\/grille-pe-c2","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"fr"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"ajaxPageState":{"libraries":"eJxLS83UT8_JT0rM0S0uqczJzEvXSUvNjC9JLCpJTSxNziwpys_TxxDRA4roFFcWl6Tm6iclFqcCANDGG5Q","theme":"fei","theme_token":null},"ajaxTrustedUrl":{"\/recherche":true},"user":{"uid":0,"permissionsHash":"ae90e676c5aa2f1578a1a5fb1f1d132a4d6be358ca35aa6088a5da7068dbf7db"}}</script>
+<script src="/sites/default/files/js/js_nO2oyIIpeIwSuYJHy_Zw08XiqjSGEJx-wJPEMLeTj8c.js?scope=footer&amp;delta=0&amp;language=fr&amp;theme=fei&amp;include=eJxLS83UT8_JT0rM0S0uqczJzEvXSUvNjC9JLCpJTSxNziwpys_TxxDRA4oAAJ9zFvk"></script>
+<script src="/modules/custom/fei_tarteaucitron/js/tarteaucitron/tarteaucitron.js?td7ysv"></script>
+<script src="/modules/custom/fei_tarteaucitron/js/tarteaucitron.services.js?td7ysv"></script>
+<script src="/sites/default/files/js/js__yPzEUTqqa6zwiSHAXzemb7eXAhRtBVmlIb74xkykfc.js?scope=footer&amp;delta=3&amp;language=fr&amp;theme=fei&amp;include=eJxLS83UT8_JT0rM0S0uqczJzEvXSUvNjC9JLCpJTSxNziwpys_TxxDRA4oAAJ9zFvk"></script>
+
+      </body>
+</html>
